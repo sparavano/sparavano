@@ -11,10 +11,10 @@
         %--=+====++****#######****#        Locale:    es_AR · en_US
         --======+++**##########****#
        *:-----==+++***#########*****       Packages:  MSc Ethical AI Governance (UPSA, 2026)
-       +:::---=++***#############***@                 Cybersecurity Diploma, 200h (UBP)
-       +::-----:---=+*#######*++++**%                 AI Powered Security C1 (Ekoparty, 2026)
-     #*=:---: ..:.. .:-=+*+=:.:--==*%      Upgrading: BSc in Information Systems (UBP)
-    %.:::---:.....-+-:.=*#*-:..---+*#+%               Postgrad, AI for Government (UBA IALAB)
+       +:::---=++***#############***@                 Postgrad, AI for Government (UBA IALAB, 2026)
+       +::-----:---=+*#######*++++**%                 Cybersecurity Diploma, 200h (UBP)
+     #*=:---: ..:.. .:-=+*+=:.:--==*%                 AI Powered Security C1 (Ekoparty, 2026)
+    %.:::---:.....-+-:.=*#*-:..---+*#+%    Upgrading: BSc in Information Systems (UBP)
     %-- :--======++*++-=*#***+++++**#+*    Queued:    MSc in Information Security (UBA, 2027)
     %-:.----=+******+--=**##########**%    Processes: Lecturer, AI Ethics (BSc in AI)
      =-::----=++***+::::=******####***                Tutor, Data Privacy (Digital Law program)
