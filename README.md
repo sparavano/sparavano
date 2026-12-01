@@ -15,7 +15,7 @@
        +::-----:---=+*#######*++++**%                 AI Powered Security C1 (Ekoparty, 2026)
      #*=:---: ..:.. .:-=+*+=:.:--==*%      Upgrading: BSc in Information Systems (UBP)
     %.:::---:.....-+-:.=*#*-:..---+*#+%               Postgrad, AI for Government (UBA IALAB)
-    %-- :--======++*++-=*#***+++++**#+*    Queued:    MSc in AI (Universidad Austral, 2027)
+    %-- :--======++*++-=*#***+++++**#+*    Queued:    MSc in Information Security (UBA, 2027)
     %-:.----=+******+--=**##########**%    Processes: Lecturer, AI Ethics (BSc in AI)
      =-::----=++***+::::=******####***                Tutor, Data Privacy (Digital Law program)
      %+---:::-=+***=::..:===**+******#                Course author, InfoSec · Ethics & Law (UBP)
@@ -38,6 +38,9 @@
 
 ## Proyectos
 
+- [Evaluación de seguridad de un asistente LLM bancario ficticio](https://github.com/sparavano/fintech-llm-security-assessment): modelo de amenazas, registro de riesgos y controles mapeados a OWASP LLM Top 10 2026, NIST AI RMF, ISO/IEC 42001 y la guía de IA del BCRA.
+- [Clasificador de riesgo según el Reglamento Europeo de IA](https://github.com/sparavano/eu-ai-act-risk-classifier): herramienta de línea de comandos que clasifica casos de uso de IA, con rangos de incertidumbre y 12 casos razonados y con fuentes.
+- [Crosswalk ISO/IEC 42001 ↔ NIST AI RMF](https://github.com/sparavano/ai-governance-crosswalk): correspondencia de trabajo entre ambos marcos, desde la práctica de GRC.
 - [Analizador de correos de phishing](projects/phishing-email-analyzer/README.md): laboratorio educativo en Python v0.2, con explicaciones opcionales de IA, datos minimizados, validación local de respuestas y evaluación sintética de sus límites. Incluye un asistente manual para Windows, 65 pruebas automatizadas y documentación de la integración opcional. [Ver el recorrido de demostración](projects/phishing-email-analyzer/docs/RECORRIDO_DEMO.md).
 
 *Reflexión personal, académica y de divulgación. No representa la posición de ningún organismo o institución en la que me desempeñe o haya desempeñado funciones (Ley 25.188).*
