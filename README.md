@@ -14,7 +14,7 @@
        +:::---=++***#############***@                 Postgrad, AI for Government (UBA IALAB, 2026)
        +::-----:---=+*#######*++++**%                 Cybersecurity Diploma, 200h (UBP)
      #*=:---: ..:.. .:-=+*+=:.:--==*%                 AI Powered Security C1 (Ekoparty, 2026)
-    %.:::---:.....-+-:.=*#*-:..---+*#+%    Queued:    PhD in Law: cybersecurity governance & AI risk (UBP, 2027)
+    %.:::---:.....-+-:.=*#*-:..---+*#+%    Queued:    MSc in Information Security (UBA, 2027)
     %-- :--======++*++-=*#***+++++**#+*    Queued:    BSc in Cyberdefense (UNDEF, 2027)
     %-:.----=+******+--=**##########**%    Processes: Lecturer, AI Ethics (BSc in AI)
      =-::----=++***+::::=******####***                Tutor, Data Privacy (Digital Law program)
