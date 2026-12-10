@@ -15,7 +15,7 @@
        +::-----:---=+*#######*++++**%                 Cybersecurity Diploma, 200h (UBP)
      #*=:---: ..:.. .:-=+*+=:.:--==*%                 AI Powered Security C1 (Ekoparty, 2026)
     %.:::---:.....-+-:.=*#*-:..---+*#+%    Queued:    MSc in Cybersecurity & Digital Forensics (UFASTA, 2027)
-    %-- :--======++*++-=*#***+++++**#+*               BSc in Cyberdefense (UNDEF, 2027)
+    %-- :--======++*++-=*#***+++++**#+*               BSc in Information Systems (UBP, ongoing)
     %-:.----=+******+--=**##########**%    Processes: Lecturer, AI Ethics (BSc in AI)
      =-::----=++***+::::=******####***                Tutor, Data Privacy (Digital Law program)
      %+---:::-=+***=::..:===**+******#                Course author, InfoSec · Ethics & Law (UBP)
