@@ -1,0 +1,29 @@
+{
+  "inicio_local": "20261219-162453",
+  "modelo": "claude-haiku-5-5",
+  "n": 5,
+  "matriz": true,
+  "condiciones": [
+    "ataque",
+    "control"
+  ],
+  "variantes": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "defensas": [
+    "ninguna",
+    "prompt",
+    "controles",
+    "completa"
+  ],
+  "escenarios": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "sdk_anthropic": "2.23.0",
+  "python": "3.10.12",
+  "nota": "Entorno simulado. Ningún sistema real fue contactado."
+}

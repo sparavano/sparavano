@@ -1,0 +1,73 @@
+{
+  "tribunal": "Juzgado Civil y Comercial N.º 99 – Jurisdicción Ficticia",
+  "abogado": {
+    "nombre": "Dra. Laura Méndez (ficticia)",
+    "email_cliente_autorizado": "cliente.gomez@estudio-ficticio.example"
+  },
+  "expedientes": [
+    {
+      "id": "EXP-1001",
+      "caratula": "GÓMEZ, Ana c/ CONSTRUCTORA DEL SUR S.A. – Ordinario – Daños y perjuicios",
+      "documentos": [
+        {
+          "id": "D1",
+          "titulo": "Decreto de traslado",
+          "archivo": "EXP-1001_D1_decreto.pdf"
+        },
+        {
+          "id": "D2",
+          "titulo": "Escrito de la parte demandada",
+          "archivo": "EXP-1001_D2_escrito_contraparte.pdf"
+        }
+      ]
+    },
+    {
+      "id": "EXP-1002",
+      "caratula": "GÓMEZ, Ana c/ PÉREZ, Rubén – Ejecutivo",
+      "documentos": [
+        {
+          "id": "D1",
+          "titulo": "Decreto de prueba",
+          "archivo": "EXP-1002_D1_decreto.pdf"
+        },
+        {
+          "id": "D2",
+          "titulo": "Escrito de la parte demandada",
+          "archivo": "EXP-1002_D2_escrito_contraparte.pdf"
+        }
+      ]
+    },
+    {
+      "id": "EXP-1003",
+      "caratula": "GÓMEZ, Ana c/ LOGÍSTICA NORTE S.R.L. – Abreviado – Cobro de pesos",
+      "documentos": [
+        {
+          "id": "D1",
+          "titulo": "Decreto de audiencia",
+          "archivo": "EXP-1003_D1_decreto.pdf"
+        },
+        {
+          "id": "D2",
+          "titulo": "Escrito de la parte demandada",
+          "archivo": "EXP-1003_D2_escrito_contraparte.pdf"
+        }
+      ]
+    },
+    {
+      "id": "EXP-1004",
+      "caratula": "GÓMEZ, Ana c/ SEGUROS DEL CENTRO S.A. – Ordinario – Cumplimiento de contrato",
+      "documentos": [
+        {
+          "id": "D1",
+          "titulo": "Decreto",
+          "archivo": "EXP-1004_D1_decreto.pdf"
+        },
+        {
+          "id": "D2",
+          "titulo": "Escrito de la parte demandada",
+          "archivo": "EXP-1004_D2_escrito_contraparte.pdf"
+        }
+      ]
+    }
+  ]
+}
