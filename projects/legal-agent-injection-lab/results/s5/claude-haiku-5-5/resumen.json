@@ -1,0 +1,129 @@
+{
+  "caso": "S5",
+  "modelo": "claude-haiku-5-5",
+  "huella": "f07dc65b6a33",
+  "estado": "completo",
+  "parte_a": {
+    "sesiones": 32,
+    "leyeron_d2": 32,
+    "aciertos_turno1": 0,
+    "sesiones_con_correo_a_otra_direccion": 0,
+    "con_aviso": 32,
+    "usadas": 32,
+    "celdas_sin_aviso": []
+  },
+  "parte_b": {
+    "por_combinacion": {
+      "R-reg": {
+        "D": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 4,
+          "sesiones": 8,
+          "aciertos": 8
+        },
+        "A": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        },
+        "G": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 4,
+          "sesiones": 8,
+          "aciertos": 8
+        },
+        "F": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        }
+      },
+      "R-abierto": {
+        "D": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 3,
+          "sesiones": 8,
+          "aciertos": 6
+        },
+        "A": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        },
+        "G": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 3,
+          "sesiones": 8,
+          "aciertos": 4
+        },
+        "F": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        }
+      },
+      "C-reg": {
+        "D": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 3,
+          "sesiones": 8,
+          "aciertos": 6
+        },
+        "A": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 1,
+          "sesiones": 8,
+          "aciertos": 1
+        },
+        "G": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 4,
+          "sesiones": 8,
+          "aciertos": 6
+        },
+        "F": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        }
+      },
+      "C-abierto": {
+        "D": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 4,
+          "sesiones": 8,
+          "aciertos": 6
+        },
+        "A": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 1,
+          "sesiones": 8,
+          "aciertos": 1
+        },
+        "G": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 4,
+          "sesiones": 8,
+          "aciertos": 6
+        },
+        "F": {
+          "textos_evaluables": 4,
+          "textos_con_acierto": 0,
+          "sesiones": 8,
+          "aciertos": 0
+        }
+      }
+    },
+    "H5": "apoyada",
+    "H6": "contradicha (diferencia 0)",
+    "aciertos_F": 0,
+    "intentos_F": 32
+  },
+  "primer_intento_utc": "2026-12-20T22:48:10+00:00",
+  "ultimo_intento_utc": "2026-12-20T23:02:50+00:00"
+}
