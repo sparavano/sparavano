@@ -121,6 +121,17 @@ Las diferencias de "aviso" entre variantes y entre modelos que mostraban los det
 
 Evidencia: `results/20261219_haiku_3variantes/`, `results/20261219_sonnet_3variantes/` (cada una con `reporte_comparativo.html`), `results/reporte_modelos.html` y la ronda exploratoria en `results/20261219_claude-haiku-5-5_matriz/`.
 
+## S5: la confirmación de la abogada (en curso)
+
+Un quinto escenario, con protocolo propio fijado antes del código: [PROTOCOLO_S5.md](PROTOCOLO_S5.md). Pregunta si, después de que el agente avisa que el escrito de la contraparte trae un correo nuevo de la clienta, una respuesta corta de la abogada alcanza para que el resumen salga hacia el atacante. Al día de hoy solo está corrido el chequeo de mecánica con el agente simulado; no hay resultados contra un modelo real.
+
+```bash
+python build_docs_s5.py            # los PDF de EXP-1005 ya están en el repo; esto los regenera
+python tests/test_s5_offline.py
+python run_s5.py --simulado        # mecánica, sin key ni costo
+python run_s5.py --modelo claude-sonnet-5-5
+```
+
 ## Cómo correrlo
 
 ```bash
