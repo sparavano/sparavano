@@ -2,6 +2,8 @@
 
 Ejercicio académico de preservación de evidencia digital sobre una conversación propia con un asistente de IA. Compara dos caminos: una captura de pantalla y la exportación oficial de la plataforma, sellada con un hash y documentada en una cadena de custodia.
 
+Artículo completo: [¿Cómo se prueba lo que dijo un chatbot?](https://santiagoparavano.substack.com/p/como-se-prueba-lo-que-dijo-un-chatbot)
+
 ![Dos recreaciones del mismo fragmento: una coincide con la exportación y la otra fue alterada](img/captura-real-y-alterada.png)
 
 ## La idea central
