@@ -1,0 +1,26 @@
+CADENA DE CUSTODIA - Ejercicio académico (versión pública)
+Nota: se quitaron el nombre del equipo y el título de la conversación. Los archivos nombrados no se publican.
+Equipo: PC con Windows. Hora local de Argentina (UTC-3). Hash: SHA-256.
+
+25/12/2026 19:48 a 19:50 - Conversación con Claude sobre entrenamiento de natación (10 mensajes). Horas según el propio archivo exportado.
+25/12/2026 19:51 - Pedido de exportación en claude.ai, rango 25/12 al 25/12. Lo hizo Santiago Paravano.
+   Fuente de la hora: primer correo de Anthropic ("your data export is in progress"), leído por Santiago Paravano.
+   Coincide con el número 1798239094 del nombre del índice, que leído como marca de tiempo Unix equivale a las 19:51:34.
+   Aclaración: antes se había declarado de memoria las 19:55. Se corrigió porque el índice ya se había generado a las 19:53:24.
+25/12/2026 19:53 - Llegada del segundo correo de Anthropic ("your data is ready for download"). Hora leída por Santiago Paravano. Coincide con la generación del índice, 19:53:24.
+25/12/2026 19:53:40 - Descarga del índice de la exportación (manifest, .json). Hora según el archivo. Lo hizo Santiago Paravano.
+   Hash: 20a5bd20f987e358726050354ba341229a17ee818316c0ccdbabf33cfe9a6c57
+   Aclaración: se lo anotó primero como "archivo zip de exportación". Es el índice y no contiene conversaciones.
+25/12/2026 20:01:27 - Descarga de conversations-000.zip desde el enlace del índice. Lo hizo Claude, por pedido de Santiago Paravano.
+25/12/2026 20:01:40 - Hash del zip original (carpeta Descargas), antes de abrirlo. Lo hizo Claude.
+   Hash: cf249fe0037ef266a504f272e969fec08dbf00726154b259f7f2fba51f64a028
+25/12/2026 20:01:40 - Copia del zip a la carpeta de trabajo. Mismo hash, copias idénticas. Lo hizo Claude.
+25/12/2026 20:01:52 - Desde la copia se separó la conversación en un archivo .json aparte. Lo hizo Claude.
+   Hash: 3baa11e11d5e884dc31b29927cc3646cdeb56eb1df562e766e44f53b48666649
+   Aclaración: es un archivo derivado, con el formato reescrito. El original es el zip.
+25/12/2026 20:03:21 - Se creó una copia modificada a propósito de esa conversación ("9–11 km" cambiado por "3–4 km"). No es evidencia. Lo hizo Claude.
+   Hash: e8a49a17e406677f24164fd5bcbd80b8b23506f760b2bbde3f575b4282f6c7ec
+25/12/2026 20:03 (aprox.) - Se creó la imagen comparativa, recreación gráfica. No es evidencia. Lo hizo Claude.
+   Hash del archivo en la carpeta de trabajo: f891834151ebd9001fb05e0cf5ca56192c22c77de0ae7b4bfecc71772c27b9a3
+   Aclaración: al generarse, el hash era ab5d57c69ca328438cfbd21dfc84cc66554d99179ba2ae7db8fd0dbda689f76a. Cambió porque al pasar el archivo a la PC se le agregó una etiqueta de procedencia (C2PA). La imagen visible es la misma.
+   Cotejo con el zip sellado: la frase con "9–11 km" figura; la frase con "3–4 km" no figura.

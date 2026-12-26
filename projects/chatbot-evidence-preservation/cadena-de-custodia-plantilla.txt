@@ -1,0 +1,25 @@
+CADENA DE CUSTODIA
+Caso o ejercicio: [describir]
+Equipo usado: [tipo de equipo y sistema operativo]
+Zona horaria: [por ejemplo, hora de Argentina, UTC-3]
+Algoritmo de hash: SHA-256
+
+Cómo anotar cada paso:
+[fecha] [hora] - [qué se hizo]. Lo hizo [quién].
+   Fuente de la hora: [reloj del equipo, correo, propiedades del archivo]
+   Hash: [pegar el hash completo, si corresponde]
+   Aclaración: [errores, correcciones o dudas; no se borra nada]
+
+Pasos mínimos:
+[fecha] [hora] - Conversación con [plataforma]. Lo hizo [quién].
+[fecha] [hora] - Pedido de exportación de datos a la plataforma. Lo hizo [quién].
+[fecha] [hora] - Descarga del archivo de exportación. Lo hizo [quién].
+[fecha] [hora] - Hash del archivo original, antes de abrirlo. Lo hizo [quién].
+   Hash:
+[fecha] [hora] - Copia de trabajo. Se verificó que el hash sea igual al del original. Lo hizo [quién].
+[fecha] [hora] - [cada análisis o archivo derivado, con su hash y la aclaración de que no es el original]
+
+Reglas:
+- El original no se abre ni se mueve. Se trabaja sobre la copia.
+- Los errores se corrigen con una aclaración. No se borra lo anotado.
+- Si una hora se dice de memoria, se anota que es de memoria.
