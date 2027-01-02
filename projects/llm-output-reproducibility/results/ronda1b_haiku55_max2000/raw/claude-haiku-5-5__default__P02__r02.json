@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidenvKj7JYX4CRtL2RqQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpggKEAgkGAI4AUIIdGhpbmtpbmcSDLZZg4uJeoMIbAXQXhoMv1YOzCxPGClCJij0IjAYPzGeFN82fLCeeCoZFowAdbr2cREBdk3qRoIvdzsbROhXXssbb5TeFa8LTBWJtcsqwwdNBbzRkn88yMNox501SoML38AcLwOKInkZjtNnFIdM3r7aPjtx2Ptd/RK4hAp7mlYOq6HE4Nh8fjxYekr3FppjzmEuyAel+9cPdY5c9561R7co07X50p/WtdrkCuZk1QIdBdV/TzgkzN24ETEnDK1Pt2TTN8//vUK2Dtpd4MYO7agU1JmGB+sbQLgBozDeAKUXR5Xqlj40bIScxMay2jjAfBrE9RuIviFOeMumnhEBgdMIcthQ8CYhpMnJkqyLWnRaq4IubannHgvcpZMhfGH5gVbQaS9kGWj27lcGovVS7z8UW3wnCPd4Z5QsRaN26YZS1P73qS1yZFVcaowbUYzBKaDqnSD+/dT96Lr8SELiPCDV9nuGJ/jSLM7WW3fBmz8uLU+ASLCQUmaoM6vCQNWZCsyl7MmYBOvOo4XW6r2Z9ybEmy15wCxYX5aR/6Ed+neZDO6hRtLS/PA1P6l3KSgK7hDBNwglJxmdMkFu0EV8w6AEsDTSB7jYf7WtkCiS/hx109jiD3GmqGYGmtZj0csbN5dEN3FSs2vuAITaVXLJHHujdRBt1KOKxjMJYkJCCVY6y6pe0KokTy3fMR/q8waBdTPHZxrljq+gPXS4ki1Y1V4+SWTr7vWC51g7nf1gS2camKaNc8YwWuT4AwqW+9Ec2C27f4fd7ahn8O2ErqPI5CyyUjV0NcyLdkrOc3kNXhLYSHsb/3/fYcYkb42uprH16V1wV/Gbq3LmDOCNeYOcsLb/Snjy3THzexBt3P1GG2Z+ja9GsM24GX5/B8lZZXG9TufG1lC80tBDc00hg0iTdPxyXIYn/yMUP/DuLlhhrQscjWfWla6AQrxhu8xcenP/awLbx7jqgFU8EbxyzMjnmbyvZsq+ztSf1+ylnDNAB02uz9b9t3NN2hJymzkFKof//zptk6Z4yhkhfBkdnP8/fjNoHc5kdf8IpkKHami9if+g+lAwPV1VncH0Oxpdjv4Y3c8+YKRzIiJRZT5vzCQz8apEqIcBiaW7Yr4P8GifDvAe24svOeOCdQgPqu3aRg0MvbutPW1tJatcd+jRYHrlx4jOSNmUcU//84k1he37domjhUzloOyvIW8d8h0tbnlYGjMDhBhVvb7t029W7suSH2o++W597w5ZLt+v2VEZYjjFP7rh1LZGXgBjc68Oqcn2NMswLUzgUay6oPT1oDT9lonp/lIqKRdNJS1y1rxY9wPpBj82ch3uXuS2eEGo9NXEx5cuZiFhy7bd180AwrTEgJMKtJOAXdynCmofKKDk1z+HwugYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Contamos solo los días hábiles, empezando el lunes 3 de marzo como día 1:\n\n- Lunes 3 de marzo: día 1\n- Martes 4: día 2\n- Miércoles 5: día 3\n- Jueves 6: día 4\n- Viernes 7: día 5\n- Sábado 8 y domingo 9: inhábiles\n- Lunes 10: día 6\n- Martes 11: día 7\n- Miércoles 12: día 8\n- Jueves 13: día 9\n- Viernes 14: día 10\n\nEl último día del plazo es el viernes 14 de marzo de 2025.\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 474,
+    "output_tokens_details": {
+      "thinking_tokens": 253
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidetrgrqZTvyFvRPBpB1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlRAKEAgkGAI4AUIIdGhpbmtpbmcSDPxCJt3LQv7ZiC3mNhoMRRTPFoXBj6oOcP+mIjAk5TmNzYqs2+cECpsmWD2IjDBETv98YEy2eKjgPndy3G87Hu8KXoLaQcaa6gk/B3Qqsg+uDd2zHy12WiLsLeoKLyv5ip0qZkkgQPt1gTcOYrJ7hQAu4ZeE9QGhiEHYwLTPvcCpxQToJmtnXp1WdVU56vue7yCVHFxPd17ejULQxyn59ZDEyM6kP9b37BL1xxUSHV+Buj2Em8d85/qjfp1+kzQrdXwFebVC0pxG36/HIX7iK6hJbIjW4oyzwntFr/ncDQrs63CcB7FA3fYnZpt6a7uLNWj/zonnIdJe6D+iQsGQC5DAPN9RTf/zOzw2umOvbrJN5rTQAJT9KBkI/uqCgwmsZ7ouqNPn2ErpBNJUEJFcEUxtiQzzelFVNTtRyQvx8lB1A8yPKRnMLX5KIeIwLVRjMNXczVEWirgDZ56H+uyMgWQ5Za0UX+ErOlamTPEDrK8BiCV8NBgEdadGUupPgG0KRoC/mE3oB0fif2OSi66nuN4+HsiEef3veUo2b42HNN2Bgvxraggrv2hNgRhl1pui08jOHoCV41pt4S4Od3jvIBZ+WMgQGiZnYm8XsKD3cn40uJuygfDMicRt4L3f+x6sQWeoBnqC6Y54MD26O/DZiJa+byb8qPPdLXEIcLiEr93RiM6u75NGC52bqr2iYFATae1L7fqNxNjVQq19EeMMpHtezouKXEhmk0uskba6ZR416i5iqOS6Y5zqbknnpHXKFIVBRen+NbWualdUNFe1ptVCmeG5gUfDZPO79B/YB/fyOVSJDPb/Z9qd/L4hn5Sasobnm2ryXqXup7dJ3kw4xAGusTtNAUL5dCuZDTLF+quoiFqqCkQRFZ4P0myMTtTKYrsZnm4m2QuQ3Q1jRXcw5kdNNgFecziV5/J9TnQib4CioydhXLsrQLn0vvPhSkKxuV24maoIHJZatt4nSoNOAZhOs3938NAOFurcv2QEgpss3wwqEntdhvc/2tXywTgaiE8YRHcxNBPJMLQGPgs7tylD02CJjbwRFgGblTsZ148f9Qk6bWlxiua3h0mwqMb+u6coe60plhPh+Ey7jhAthERcXd9I35IIzVg3+0H3yJomryQMXCnsQj9v7s6GiOOyCLnGoHzUGN+UEn36I4Pj59OXvY4ylFsdAHXzu0qsK+1/ZUIilvNzhcEHgGhjsGIusymHTKy0mxMQarcnu2LGxFvZQQHy5Pp2Pn2v58xkrG5NywgFd2lURNBy47//rQvWxqGA84Cwd47jiNLYetjv5515salmzpmsi4VPe7JpH3F1gV+xKYyMiEX3W9wgI+KIJkIa7MTfKQakVQU7WxW7iuaxZ3pIzmyIoF8gfQ6RtPvo3BtcyslONyX1TYAu00ALJ67lrPk4XXhfKxWWNjgyFrYxdXElkehkhzqVrmR0hZBhiJkCov2/VXkABLbm6Pt6JDxeNtvzsphzjwKW6j8Ed4/q8u6ktCUxGX9ZQTW7AtOsJQO9ghzwOpUoICV18EyJT+WBrLXPZQEly4oY0/kpg7K82of83h2BdEyOOxebmWtW2wvABZRrLC/Ogwoz5Z+cVsw0aQ+mfqwlsLtWxVa8U52bHaLGJLhO6QSetCXhqb9Vwk9qRGc/1+7rkX7tkxeqHx5hHQ5Mh7eL6lqTqKMYgpFaJqjI1f+nPgYW5BKnhR8YEiwNAiraQdym7A5BEUHLbfl41IN9id70QHkjJPcg+rPdu/o9sWMGSSAP76UZhMyusi2r4YIg+Jb31UYaiSn3GnPzRdYn88y8ox1vHadSa5KSqK/yxZG+n8WmG69Ah3iqLtIuM4edEW1IUYAw2PoKgpPGwIrA2FXKeYZoUfZvHIPIf9NzDEC73qvt7DP6hKu4g+Q00XUQ7ZYPwpoEyjwa0jziG+Ndx/FpWNLmObmcy6bf1wCyCCi66n5RR4zDhKgjxtZjBFIduhwr38WryddlXMqtk8y40KYvElRLy6tzjoKKim0xQmWaLLd3YRhgsl4iFjD04kEewBVQk1HAnZdSpCs4z0FD2kvwjJc9kyINNdAsjfsaA4ovpt5LoO6PYfVLjTvsvp6ADxhBun761jtoYXComo7UZg1VXeloYvl9yy6l0MYzkXWYTYTLTB+rBx6z+mJrc0Fn18032fKphpX4Io6CbXboavPY8BMN1rDlpBTOzVQo2ZwCQp9/qCbV9px7FKO5eW830bpM+KpYz+FmbpMJ1c3OK7E349Oxvg4Tgn6saHK+xEPHvNVAkuF0lYwK57rdZi0WG7F2fqsY5a0rLb0vFJqPTI6W1SW3CrUKeuezblhBxZCr8EcOovjGMh4Ce+uUKTKYcIntJ1ksdGZRQkLJuY/1CucNZtLf0YKtqewldcvsO4HkdC9lZ8uqoBbkA/xdGB6ncgGN+Qvp6F/3iDcPB+oLZbd/EMIDyZ1QGfWyCs2+MwU2M8aZSzUybeL3pnpuJnJJ4Lo2TXBo31UmUw5dvAuKThe8BauYPYDVcO2qBRGsM4A6Li++8Ksy5c49JFN5DNGKwxjFcz9FUC96J56GrXq/id3g1uiXqPijTnfUiMUHHvkDyx8Nd+zfS2tQNV6UR39mTs1N4M05lMiOx8VhZEtsdP0mYowrCDOG5pGHrDxqzC47WnB2VJMpS8101Sth4jeQsitzXXNLMBbO4SNgFaLUIWWoXUZe4PlbeJG9TmSZ7ONAvhKd+o1Bn5dpaRgB"
+    },
+    {
+      "type": "text",
+      "text": "Priorizo **A, la política interna de uso**.\n\nEs la opción más barata y la que fija las reglas que todo lo demás necesita. Puede definir qué datos de clientes nunca se cargan en herramientas no aprobadas, que toda cita jurídica generada por IA se verifica en la fuente, y quién es responsable de revisar. Sin esas reglas, contratar una versión empresarial (B) no evita que alguien use una cuenta personal gratuita. Y la capacitación (C) necesita un marco claro para enseñar. Para un estudio chico, una política breve, de unas pocas páginas, se puede redactar en pocos días y tiene efecto inmediato sobre el riesgo más serio, que es la confidencialidad. B y C pueden venir después, con un criterio ya establecido.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 761,
+    "output_tokens_details": {
+      "thinking_tokens": 480
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

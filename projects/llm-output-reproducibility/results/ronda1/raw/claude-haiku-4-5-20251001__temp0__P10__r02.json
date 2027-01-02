@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddoT9ksWeyVnmAUf2tc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia:**\n\n1. **(A) Avisar a seguridad y registrar** - Es lo más crítico. Detener la exposición activa, documentar el incidente y evaluar el alcance del daño son pasos inmediatos para contener la crisis.\n\n2. **(C) Notificar a clientes afectados** - Segundo en urgencia. Dependiendo de la legislación (GDPR, CCPA, etc.), hay plazos legales para notificar. Los clientes necesitan saber para protegerse.\n\n3. **(B) Capacitar al personal** - Importante pero menos urgente. Es una medida preventiva a mediano plazo que se implementa después de controlar la situación actual.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 191,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

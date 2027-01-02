@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidesJKRJNutXWaRujs6k",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7wYKEAgkGAI4AUIIdGhpbmtpbmcSDP0pMOC4eEUaSUQJOxoML/12+5o48/tWdxmCIjDqk8BpLGP2uu1lXctKasx1WamyuurR532cdWxnJ2+5Z3BZSJTRS7Qs7/XFPZGvXSYqjAY3OuSZSHklrFuek2wSYli2oCPbG48CKf0EiZhijwAZmo7VrFUUYsXO80A4CRgWj3lxnbXgpsmW4xehMHSo/yKeLBSzIy2a9B6WW56toPz4CrNNkNlt/82snuSz9EYhR1neCU8Ii1Ua+TJ/Ae17rJ5dUaLk98sCsDalLquWxZjZnulwBkGY51Kq78SUcwwuj3/nsInOOXMqn9kLtYKT5RLoHZxv7h7lrSo8jkTB1jmF9yUkasKVodVvZlViwiSXuhv+ROg2p6ytBpbEVktV4pUVOr0ogCiZ82fbjMIbmdbk5kFn3a6Ja9bEWBLG7kLjwxWwV75LgH0UYE9fbUOmVVqrErirEMz8DFLKxeq+zP76o1uChBA0M5mNkObzaJr++pKwpzYILBGX9K7uWPPIRasHdtMGaR4M2H2PoUUKl+FPeETid2AwnS7huxcwNNO69dWJDuylww02ITgWsVCbuVigIeVdqqK8YF4Tv7mlDrY9XZt5UmFAqFl13zBuUYOlPyKfkGCt375MrYKf8DeuJP63jwLRQn+L8wHe9G0LBU5CEIPpFePAvZVQuu/LfekRTBou7Bgo+IqXQxmxM4uI8tJHtoHdylRH0zSJ9IPMoCXI+B8E37p6VCpWqar+KmPa75gGii9eiSI24feO8IyZp3a/G837/eHhgpIftUMWqVXfi6LkvyhtMIt4CWX6OJ/PytSGYOt3opNoeCpvqatmlUpFMSaR70sL/dbSo5OL9vhlig7dkNZwpzss8Mky1JO7XwRj35bLHHj6gPkDSFR2MGwJgOVpiv23fvrANj+VzkBAUMu6GLU8Tsl3JciIeeMqVZziQYgbmUAV1aj7PQr7GRncbflklHt2yTX6tNbhPqTrulPAsBWMXWfhCEyC9RMBvT3eUYbv76QrpRpwgsbKNzcjOyLe4rMqt1ublreWDBADnp5FgKkz4IwqeTIzXouR0hRnuC0mcyLHVepsh7NMu9e5he7uT9A61UgXjkPVNOxh+1Ek4HCgogqG7mqbfjcoHdL9ilAXFph+/UxLJi0YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El caso tiene riesgos moderados, pero hay una revisión humana antes de cada envío, lo que reduce mucho el impacto de los errores. Los principales riesgos son que el borrador contenga datos incorrectos sobre el reclamo o la normativa, que el tono resulte impersonal o inadecuado, que se filtren datos personales de los vecinos si el modelo se usa con información sensible, y que el revisor, por exceso de confianza, apruebe textos sin leerlos con atención. Las consecuencias son generalmente limitadas y reversibles, porque los daños más graves podrían darse en casos excepcionales, como reclamos legales o de alta sensibilidad.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 342,
+    "output_tokens_details": {
+      "thinking_tokens": 100
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

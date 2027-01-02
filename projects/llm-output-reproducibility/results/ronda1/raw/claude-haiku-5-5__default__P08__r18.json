@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddQJn5Ub2YZuN3vGmGP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/wcKEAgkGAI4AUIIdGhpbmtpbmcSDONQBd9H2Pbd37QeHRoMmZ1icZnxuxPYn8SZIjDiT3+G07BuacfO4PwogC1D25qKcnInWg523tehFb8v80CL2F84Ma9fRmqVm90Z35MqnAdJYMp6ts98APFJygQfrM1bA8tzSOZVm6cwufk+nYK90mJB8hW5isArT2PNhP4qT7sOsbhfmKe1QudKCUS78wImMyZyyYUzQuRhY3UPvqwugmEuR6PSUAvp04cC+ubo5a9yu7f1YBhEtP7CoRvmO1cm0tlX1V/i6fJnMkI02Icu8qWYxw6XouuHZFLeOrVpRh/KffljMhIGBN2m0IUVfC1VVn/Nqo/VKImKoRqQG4nuvI29kLGl+B3AXc/eNf3PrZYc6rfco2XXqxZTeRENTph1h/nwj1NEqB25BkLY70jR2DDnNveNKtLh36nVWOisC/1Gw1WN186Lfmj2Hf8lx/dG5g83hzOSadoM4+s6R5W2bunImZhuhlnK137JgM7CFPYeJiTggVaGBWa+LUy/JPvYcRfyvGkTdsB8D4XrGzWRN7lq3xZkpgIbpZJ7+v+47DgaOt6KG0j5Gi7hgDZwR4jd8mRp7m6LCwXzk1sywaE+zx7bFI+65jY16jRwZ7/KH0l2oMDMl+7BQ0Mvu8zO6Nj1dk9q849xp8K64VKvD4w4gysfj5XC4wRG/IKgdM1e+H9CSyzBh5YiDfqFcgDdSUjd8eiSJuT0WhAruLOp3Y9QeHHDL/t7tRZKPlX3ygbHlQS93bxc7cXyIAyYoeaaG09t3s9exYknCSQLIuLGen1Hu6MfWKJGySHRqLHUt9FYc4yfKhiC+3WRQ8e8cP7PUIhyu0WtXuz1zPszoWm5gfJL9BxhFj2XVgFiM6A0ym7KMVHzkzZ1ilSTm5wUTRAqviI2BFQk/Rmb4tRAA9xR4NHH7d+TcFeM+YQefqDOA3GF8EAbWhdGlxJZpVZtZ2CYwIaFy5ZadI5k4JV9v6oKPmMsyvYtvpfe4FZyVQLjtXHGJYm9LqkVI2L3vkc8s5yP7zeflc2k3Lw5FLxGBqNUmShMStL9VvTpUIS8zZoB6QEHf9EKBnaNj8tHKGQUdnPfeJexiwCczoQcdZ2HKzKnnR2u8x3smsZH+Y+zRmbhtIuUzpBEYkGnrfrH9bSj30e2viwdEKVjntvQ7TVPsJLabAopsPT6YWqJ44WtN2jxHBrwztVytlATZ2X8NAw3hVDYRetuvUBUgx2vNNfgP+f2z48KR+oL7DeDl9ytefuQKkIACrBaJLqi2jyaBLQtzS2Bk8CI5xUpi4Zjl01iHsl5aC1S4+F9mjiGrbD9JQi+iDlZypLI3feFXa5tZ0Mv4ogYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El texto asigna a cada actor un rol distinto. El proveedor aloja el sistema y responde por su disponibilidad. El integrador instaló el sistema y se retiró al terminar el proyecto. La clínica es quien define qué datos se cargan, con qué finalidad y quién accede a ellos. Por lo tanto, la finalidad del tratamiento la decide la clínica.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 308,
+    "output_tokens_details": {
+      "thinking_tokens": 163
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

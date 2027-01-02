@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidepV2GDofDNLUzZB7tU",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "El correo no pide claves, no trae enlaces ni adjuntos, y dirige al cliente a la app oficial, lo que reduce el riesgo. Pero el dominio `mi-banco-clientes.example` es genérico y no corresponde a una entidad identificable, y el saludo \"Estimado cliente\" es impersonal. Además, la \"actualización normativa\" es un pretexto habitual en campañas de ingeniería social. Sin verificar el remitente por un canal oficial, no puede confirmarse que sea legítimo, aunque tampoco hay señales claras de fraude.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 549,
+    "output_tokens_details": {
+      "thinking_tokens": 337
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

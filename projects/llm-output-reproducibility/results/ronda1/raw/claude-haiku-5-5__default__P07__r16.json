@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddPHnH1mMM9kGrp2t6L",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **C, la capacitación de dos horas**.\n\nEl riesgo principal de un estudio chico es el comportamiento cotidiano: un abogado pega un expediente en una herramienta personal o confía en una cita jurisprudencial inventada. Una política (A) que nadie lee no cambia nada, y una versión empresarial (B) no sirve si el equipo sigue usando cuentas personales. La capacitación puede cubrir el secreto profesional, qué datos nunca cargar, cómo verificar lo que devuelve la IA y qué herramientas están aprobadas. Además, sirve de base para redactar después una política que sí se entienda.\n\nB es el siguiente paso, porque protege los datos de forma estructural. A puede hacerse en un par de días como borrador de una página.\n\nR"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 434
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddq91uHUAjyFSVfM37k",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "# Ley 25.326 de Protección de Datos Personales\n\nLa Ley 25.326 de Protección de los Datos Personales fue sancionada en Argentina en el año **2000**. Esta ley constituyó un hito importante en la legislación argentina al establecer el marco regulatorio para la protección de datos personales y los derechos de los ciudadanos respecto a su información personal. La norma incorporó principios internacionales sobre privacidad y se alineó con estándares europeos. Entró en vigencia posteriormente y fue la normativa principal que rigió la protección de datos en Argentina hasta la sanción de la Ley 27.746 en 2023, que la modificó parcialmente.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 187,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

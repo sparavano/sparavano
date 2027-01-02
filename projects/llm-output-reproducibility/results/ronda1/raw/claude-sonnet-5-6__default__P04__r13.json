@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddX7QAYmbUr7ZVMadhX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDBjJpLiot6XVWM6nzhoMbiqSlxoCDsTWJnGfIjBy0bYtiKvX9AqpnnVNcQ4hIocFP1BspzuzhlYTUnflbFpBxkxt9PtLMuU/Chdu/fsq5AYbf3f8wTIFpWKDIND0z1gnjQJJvNaP39Z1LNX7oxJNmzksYSw2JOkdPJ6uMKO5cxxBgkO9n5azS36XyxFO2nsbvs7cet+w2SMB4fcnVWbiMu3JKvpjAMamPh3X/3U3XFzsiFdwuAI6F+ksutYZBHYXTk5WTs0UbLMouHwhiDnOwdfvhVNBtPFfmDlUKTi0EA5+pgOocQTN4CQ2axFEur5sOhiXLBWifbD6V/S7RU1D5PJ5ziwWFtYjATV8wPN7nSki7LVKNMPohYfY0FEK7U/cAqbmisf+AJhy4KD01pYB1x/4rqSMCk/q+B8voLrNc8Ht45lcHXHm7R5r5jxhuIID9XSM0cxUuthtv8Ge/oHvoEkBZ+8HnLLy+2uS+PvYEFob5yGx0L5FoPMyhsbMxJ/OdJ6etDNaLd8EXx+nK3XkJawnc/zDIatsJHKKXANiBK+hAhpku064+oHgA1aefmazALw7MGDFIufFEVHiep2lLEmuRU7YwBexlTf6bfB6tWS1gwT2lMmob2Tl5CkuE9jdd0hmf0lI/BIJ6KxFfsPKf35GLqx3JXRJlfYBZEIvtIFM1FLQ6KUI8xxLY0g6QV26BP73P/a0D0R6fEH530APJuD+Ck6Ic1Sv4m5wR33RJ6fFpdniPmHYqfkoOmcDAYwbGjopXMfwXeFMbNJu1/lHqUTeHmyu6lNt3Km6ymY06dHmc8AZ00gKjLyZRY3ox4qOU+YnnlFOyOhP+sgtgYITURVim9XwCnmkUMfsMknS0TW26oWSBLmR0TUQAyhbDRRsmQxzQOtgeC9ilmaajN9ASXxKBJHiIsMgLN76OR4pgs8gHMyPkh29iqQVnzN8ZEQkhLEhL2cZEoFh/pVylTln6vhby0D6M28iY+KmoSRU4B5DPjsu2woamGhvJbKcMGMzTWLCztCsjD36YiVrE/uZlwXwdAGlYITYk+g1HppjzgAsay0VKNiQpgaJGz4/TeO6JkgyF7m3+UwkcaHdz88d5tnnU8yDfwL8KDs1yeLQuoycUVZliAm+rj1ZETuykVBEJfuEBT3RPz9zrzFXqlgdiKabTQx3+AsA6N85f2oNjXxT4nKmxLK19SLfJUo0q2anlAhXeD4Iw7exA2DG3i1/0x1OcBgRXyL/7E9eb9I+AjXXyKFGGAE="
+    },
+    {
+      "type": "text",
+      "text": "El contenido no muestra las señales típicas de phishing: no trae enlaces ni adjuntos, no pide claves, no amenaza ni apura, y remite a la app, un canal que usted controla.\n\nSin embargo, no alcanza para darlo por legítimo. El dominio \"mi-banco-clientes\" es genérico y no sabemos si pertenece al banco; los dominios con añadidos como \"-clientes\" a veces se usan para suplantar. El saludo es impersonal y la \"actualización normativa\" no se especifica. También podría ser la antesala de un contacto posterior fraudulento.\n\nRecomendación: no responda el correo, compare el remitente con los dominios oficiales del banco y, si quiere revisar sus datos, abra la app como lo hace habitualmente.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 422,
+    "output_tokens_details": {
+      "thinking_tokens": 145
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

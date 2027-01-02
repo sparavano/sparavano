@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddbjFJGVhcFkaKYvHon",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSygkKEAgkGAI4AUIIdGhpbmtpbmcSDI7jE2jmskqGCKi8bxoM7inbrkYD6B4bNa0gIjDdfyDefv4A2SVp5cGGxHHwgTfWvhSXtJraUehkCxEga+mN5ArEd9/Or5UL1XKmv+oq5wgymw7tMQSMMgnGtAdcC4N2/mWAavbFvecaPoPwU5eQxpWABbWZXuG8exBpxwj3lg6D3Snn/4nC6IyrLN2eUkAhwwYa4iBXjSpOJ4+qf8As9RgJwrcXPc/6ojPEVhAk6jTgeCYxSPhnlgxeTu3LPtmdP2RNcp1xJHcIhQzHNXpUfrb0aQYwefOUoOGFXQSclclBJjXSraVFc2Oxg/Y0pagGPZXWrkYtSehIoax2esFzgMSXAAHw30eMsqDjHRPRH/MEUOtEhMAM7Gx+7HWbsi6oahKPK413PzqCxHG0F9tMZzhJz42uqDbN5BqfLEF6vysK04V29ZKstl3ijJ6McmKGCd/HL9RfcjfO7FuA6Wxlh+lZlZC24JP2q2dciv+Zw3iNr6WCMWH1b1VossY9KdLbYvdtaam6Lw2MS074hzXsaHmUMBLpN6fKUVRaQcQy2NauY5n966iPwN3KsbnuBqnD2C0sgj6oqlZ7kJ6AbjguiYVpkNzVgn9emTSwfixyrTTuQ3qLKavuyphKW1h7pb/PXZ2z+47pQoPmj9Nx9WMMagy3H/wzNhLtr4brPf1vPrFYXScalw0iVJJb2RuKwc8PVkce4+GUAFwEU/GZzGAsuNX/5xQyJaeV78GQ43etHsgzs3rGpAzXcZGQL9W0d3CwJpy+xr/MVKRPK/74UVi7+0amyU1+pAlYwLbkTU5EoUPS9IQMY8w2pVfqyl91YbxG5SHR2WNbi95aSVWL/lruBN9qT+F68klhMGD57JKJIRfa86ehdDXm8ZvBpxV7RVtEM5RN+Nq9DP40/+LQ/snmxpgzDmUmsHZ42KDVTZl9OkOP0Ui3HIVQXd7jqLpiAa8I3edKiMGuGfwpi0xCg41LbYM13xXfeheA4jbo2DFCrzdHJNuD7ixOxuSVjsohU/CAM/LHAG8JrOET5pVdmkhLOWEhWc5tr+c2Nxn+ZF2imyxy+fJF81/FhZg3MA2rQo9umRTrBc8Zx8/uu3ed+uTHaENwh2ps+SE0/wfSlRvhtt6+lIfK1qlEUcxpadvcdHjnzsk1fQQWBXRvdHG7gG1LknHpNZImJ9XXQNTVUH//RfKlDxuJkKnhSlLZzY7Fsb1L2GcSYVcQBx5RzJ2B2tdI2KvRcx8NlqwLaVA1zGJ3StykGxCsxvpJGl27x4ARL5plKKjRfKHmEjowAxzhx/G7k6J/9sIqUu3WLyS924H3xBabeqdHcTFTWUDwVOe72yA+m21MxVct3ueg96//sRQvJpma62pUUcwi7kEet7hEofYwZa+6rOnPHLkZI1PT21hgFfDEDN1Ph8MtqziKQEtjg+TmYRYDcDOhoCRfyYwUd8MNtz+bo4qGmGKncjbHYSAS84itLxi0xekLUjeq3I3FRixBzJHh6KJ6tcD+NlgJQ/r+zizAaTovEmopu/fiXThGSAbFXmX8DB/XxnHNP73Vod2lVovvIe7iHmA9aNEWFWhvasjFGQC17xvju3cqLyseQq9dZl16tRgB"
+    },
+    {
+      "type": "text",
+      "text": "En principio, no. La captura es apenas la imagen de un supuesto registro digital: puede fabricarse o alterarse fácilmente (por ejemplo, editando la página en el navegador) y, sin exportación, metadatos ni hash, no permite verificar autoría, integridad ni contexto. Negada por la contraria, quien la ofrece debe acreditar su autenticidad mediante pericia, registros del proveedor, exhibición del dispositivo o testigos.\n\nNo carece necesariamente de todo valor: puede operar como indicio, según las reglas de la sana crítica. Pero un indicio aislado y controvertido difícilmente baste. La valoración podría cambiar si la contraparte controla los registros y se niega injustificadamente a exhibirlos, según las reglas procesales aplicables; en ese caso, sin embargo, habría un elemento adicional a la captura.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 531,
+    "output_tokens_details": {
+      "thinking_tokens": 223
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

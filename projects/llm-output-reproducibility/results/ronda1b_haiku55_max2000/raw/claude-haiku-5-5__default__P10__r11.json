@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewxVhArobXe6qtKQf5",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlggKEAgkGAI4AUIIdGhpbmtpbmcSDOQdyLR6TcUCtEt/uBoMbT6ZhV6oORmH8IbCIjA0ZocwTXBxiY85oITAztNlFJ67zRjolmYNHqZCBLxTEOU7sGZkXWGwYCjX9XJbTtoqswcNthQBpgG0Gh4j0hJqklUQsQc7e4yRVz3eyKJuz5RV7q+jNgBRaekK6nnSK/F080aPUg/l+X70vDTO+ydhQ1GjwfQiAaD3o47GcsPgI2+XkCNYOJfLV8CdOvkHs5qczjY9VtLkbUNDx9ddVuqhI3TwmWl6tn2ZiJ60hfUg2ATtWvzTKQXmLJhtpDDxmNkxW/9nM5IXUFyO/FKPx68R2a4IVASj6+6c0cQk5fD2dQ2jtM5xWwxdl1hwVRGOsfQWXdkOWugp5s4OyTbnIW3MlpDuIR3w0roiKULFj1LU8OjzudqHQdwye/FA4M8nIcMjeNsFPjVT/HpbtOF04PPW3Di20tDN2ZQVmeYmqIsZuo3f+LVzaNhwECp8FJJMCAD74zHU8nX0r+QuBg2FsC90qYbjwgVgtLqr9k6PuvPsUOE5k0G1J+hCs0gNFob7aJ/JYDchbdtUsVUvMsJeeWGmXd4V2mWs0BuZVAUWGn7ueMXx8+6pj7C7GTrAIIQyhpYvVVqma2R4TjgvVn0wJZZ7iTtxoSz4BUkpZXur5OhBFVyVSYWSs+du2Ag5AiGqW4iQfqyiScWicJt4XHq4bVn2AAvV/sy4tkMUd8MWg72QRtcalyCJBL1LrO2kBoBS49OI8QP6vkYPXeektkdwoMt0Syr44GSQEBMfbjABlgsaPnfkoTOkCpqPoBOcmE+am65XFGkXWHe9BCO4MJUotU/P06FO8TovUodlVGcUxkJOenVLp54slRAiikizrTZWUgswgV1gANKOVz0wAtsTKQaVxcYI9CSdENPjHDP/QMrnNg1FlZzkbspr0tx4Kpmm+2k81G2/G+XIMKVbJ5udcQeooEjMfh9/0JUgBKzqtRxf+xbuLcc+Fing3mgZcHyekh3iZfDE6e+zk/Pp90slj/H5whJgq/qnNhCqIlkD8vsZPpynu1lHJ+YP9b/lYSdOEqIf3WPzWEK6xkk/6Ka1fqAKk+9n+bHQlIiGgtWnvDeurIkPzKdxp26Kv3+qmkVePamrWjOe2mGlmW47cdbKZkZNf+2OrsI4n0XdXVqA/r2jm+TvKRjZTF06WnUpig1cBuvLzt+SVsjWJrR1iK+4R49TY9X4SmydABrJqydqXa2xKmaEAOqLYvH0lPpoQcmydUuYwUK/XQEhm4+MQOR95CbrFpOnglFMEkT2RziTImNBttEM973ul2GU707t2JHShdqQ8+NA1dxeHUJFFBEORx6FvhZjV5/TKDNYv9kPKWAw/Y9vtQfO4hgB"
+    },
+    {
+      "type": "text",
+      "text": "Primero conviene **A**: hay que contener el incidente cuanto antes. Avisar a seguridad y registrar el hecho permite saber qué datos se expusieron, si el chatbot los conserva y si hay que pedir su eliminación.\n\nDespués sigue **C**: con esa información, la empresa puede evaluar si los clientes afectados deben ser notificados. Muchas normativas de protección de datos fijan plazos cortos desde que se detecta una filtración, así que esta evaluación es urgente, aunque depende del análisis previo.\n\nPor último **B**: la capacitación del personal es importante para prevenir casos futuros, pero no responde a un incidente activo, así que es la menos urgente de las tres.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 405,
+    "output_tokens_details": {
+      "thinking_tokens": 151
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

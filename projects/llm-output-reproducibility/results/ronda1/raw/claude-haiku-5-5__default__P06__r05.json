@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddMRYJCC6nUUGgroZ95",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSwgcKEAgkGAI4AUIIdGhpbmtpbmcSDPnt/02iSNBjStjvIhoMg0X+rDlcflrkEA7oIjAuRKw0vBLfQnbhYalgvPTAd4DfhivboMUiCyYmswIno6E8oYHOrl1u8KUBVLs4IMMq3wa9I2Eue/wj6KybnsIw0VMeMT+karlmIThM2A5mh7b7QWWPf+2nej1+wd2dBN3HCU7i7fDkskwpnnpWwodPZWeMriu2fKb5uuVP734JO7Xxls7u173j2mo4JTBuaxDHbyHzS8Y3MU5r3rqCtUhNJbXRHfqHkdV3HmWbYaB10hO0uF0p2E851Fa7d6HZUMwryxH6G7Rjh/5nH16bdnDinKRZ/e1CNDecms/bXNL9MHezG2DTyfjUT7WhsFz94FvXXwBdqdpNSsYj21PMuRfWOILwmrdq/vhCEEYp6PbUBm362zK6jU3d4B1TBlhYqKcnHulYP5aqfeZ6e5g8pKxeFFE/tQwt1GOyreT/gGVu5kmtXKicq5LGTdkrNRgZ7R9IMLT6/fIkycTcczVao2105R/1igcBhj4hyMfNKwnfBGAHAXLKI2myTCSjau0Ke4jxanW3rPgjO5yPNV2oO7kBKNPTTLZIuy88uD+0Pm8Vlzb4HO45ae3eDVJ0uAWm+Un0ANpPtvZ9n6JHNCVgW57nzzZWYu57OeQkWj8gs0TNDyFcIm+rd7L0/fn4KiuUI1LwUCpZ9VOZHyjG5mepltbOvFfoSQEfiPyuoJqf6ihDydVGhozK8gpHlbZcj18hAWNP1VdwM+Q/vYppA+/A0ZnPMzvpFtD+bgZ2w1nyDDnZ8JS25GxpCZo+LIY2Tyx6XWzDYOxgQY5UXHIs+8IpGXMrevT8e0tDD1FbdGOK1MUolcJ6NecMSU99DKfrMBJXtxF9qGcdkKZ8arhXKlWwOIHlvMXDMFiFuIm45kucYrtJfifRv5xPPAZyMXfvEFaaZsAKTLdwjxP4BAY8QgssKfmER2AJokkpS3iClIyhgbDAxIm3gQ9mZlG24E0tq0b56LYrq6cCBTDd9fO21plU+G4aCD8lIXCIGFOD7/sg4s72wanMSHUbTJNbhJ7XmOb8lE9lQ7Z6zBGlabmVSHCeO98bmAAjmlK5ubuRhva4Bo6EwdLE+uMK0aKZC7Btg8AYcNQx1+nRENuGgk1jcPU6p8aOCpBHCdGiD/e/ZK2RKhF2QWS4O/huEA7CbnYdtbbVtuNE8N4mtmg0jx0JYE0c+E3dbwxBOOqW68xvX9ysjDVDx60/oDMkUarZhxSY+Jq8c/2uXhgB"
+    },
+    {
+      "type": "text",
+      "text": "Un modelo que redacta borradores que una persona revisa antes de enviar tiene salvaguardas claras, así que el riesgo es bajo, aunque no nulo. Los principales factores son: posibles errores factuales o normativos en respuestas oficiales, que pueden generar consecuencias jurídicas; filtración de datos personales de vecinos si el sistema procesa información sensible; tono inadecuado o sesgos en la comunicación con ciudadanos; y el riesgo de \"sesgo de automatización\", es decir, que el revisor apruebe textos sin leerlos con atención al acumular volumen. Ninguno de estos factores es catastrófico, y la revisión humana mitiga gran parte de ellos. El riesgo se reduce aún más con capacitación del personal, plantillas validadas y registro de cambios.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 416,
+    "output_tokens_details": {
+      "thinking_tokens": 125
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

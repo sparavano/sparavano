@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CidePdBhdGRBh4nUTzz2z",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Datos:**\n- Capital (C) = 850.000\n- Tasa mensual (i) = 4% = 0,04\n- Tiempo (t) = 7 meses\n\n**Fórmula de interés simple:**\nM = C × (1 + i × t)\n\n**Cálculo:**\nM = 850.000 × (1 + 0,04 × 7)\nM = 850.000 × (1 + 0,28)\nM = 850.000 × 1,28\nM = 1.088.000\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 117,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 153,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

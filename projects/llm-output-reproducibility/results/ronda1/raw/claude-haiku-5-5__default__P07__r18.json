@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddPVoaSZbywxb2NFkna",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **B**, la versión empresarial sin entrenamiento con sus datos.\n\nEl riesgo más serio para un estudio es la filtración de información protegida por secreto profesional. Si no hay una herramienta aprobada, es probable que los abogados usen cuentas gratuitas personales con datos de clientes. Contratar una versión empresarial reduce ese riesgo de inmediato y le da"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 565
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

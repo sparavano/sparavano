@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHEXu5pKTcoSuxZZrG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmgcKEAgkGAI4AUIIdGhpbmtpbmcSDP+/hMA34WEXTX+LHBoMDm0LCDQzLL9HRCdyIjBzodRgjsWnazIY41EV9jkUe7AMcJIisAx4iTzSNEcOUg8VoZYeNIklzFNcEen5SfsqtwZNlfm73Kf2irVAAZWuBDHT6lU1V8ESuuT5W6FEDWnvkrgaBIrJ1heQNDWtCOLdAR1vW4F/4Xx2hhrPhu8buVsK1PShLoazxn0QFP2Cwd883dV/+IeeswAcTHIK3XDn/tn/1LM9MormGFYUa1XDK7f5qKxsZZP9BZrkUpNL6j1aERA27NQIa9T1TdHwjHb9l5usysfWwj/zSG6lBuhml1/Eb4BGqRGrssf+PN7uqX8Kh4sZVQ99gq/wWDJbUo1yC7DR37PWtFjuFp+0fUXtrUWUkWPMjSe7Hml1RUSysqEhg+sSoRFjM6KMro5mp+v+nHopoDsa3d/vojsdJlT+IBQHnw3NUxKShdAPkuQd4fjzzcro+suRQsef6cjMivx4qsiir4ALUxCcisaVYuuYbHXMCWIftrDm3nBvJshLY4nZIWbV2ogv6x24zqEuuoCr8Qe8G8c1vWUwwjuhOq4whxZIj7VmUx6ziLTXCKjk3QHtiMDK4EdKsLeKue/ItQ2pDYqQB/wf5TsFKPe+ExuTrAu8vMR6N17XDVGrNQW8NE6Kz6wcd93G7UdeXKRLpHpKy0C0ET3DqrkKY/HrwWfEihlXk4/5kbCMKp4uzqR+xTNaGYqdOcuNPtJGYkKxZ4+aluEgLENMWeFPxerUr/QkfTaHf26cPnRlI0sB0NauHYyikiP3J4tZt4IcZ14fqQ30J43kx9+KhMaHCSQOTkp62yhiHUs8/FbYllO0NXNS/ff9r6PUtN9Uga3AlyTrwb1pL99WzWKa8WLt3M6ttkJywaapTOv5+Ou+gp6RtBTu+2op90IKSbl+rDF+Or39ocs/HN4S7Vv0RsrHvdr0YrflA/NG884m32kH+KzgsaC2QvJLTfImGgNWNhwj08KCGXMqu/uvJER/YpWiwsei5D2bJGyrTsuzaQzer32LuLarnHt0G1ImNMO4QFom/6RKvIG8aOG2WKWDf/8A5RBMkIzqyAmeWk1yOfUcUsDAUsYckAuIjxx6W7RayPHMuONZRXdEhuyPcOx4jZvcinyUC6Slqp4wqXNBKCuEdmy2LGGybbuOABRgYkVUeSGwIx6s2Z+Ra51KPBRPydkkGAE="
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación en septiembre de 2000. Fue promulgada en octubre de ese mismo año, por lo que la fecha de sanción corresponde al año 2000. Posteriormente, el Decreto 1558/2001 reglamentó la ley, pero esa norma no cambia el año de sanción. La ley regula el tratamiento de datos personales y creó la Dirección Nacional de Protección de Datos Personales como órgano de control.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 324,
+    "output_tokens_details": {
+      "thinking_tokens": 130
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddK8YncXuoSYJXsZDH3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5wgKEAgkGAI4AUIIdGhpbmtpbmcSDCn0kFUV5ioimuLdahoMAgvcb7SKyBYAVxy+IjBxwfATqgSmGyWw505W/nelJ+exrwvac04A6gbDav38LH6CfetmQd9QI27siVUebk8qhAhC3xJyk7ocxLyFe4Hw72Ax1kES1+AieYxPWfqktzOzcMtkHDGVjdp8jdePzFUA2SWTh25muOWUckoYKsyM975IFs7erJtObQzKrcx6/IvFLszXB1gnIOdaVqXKyrUupqPSmtqVs+Dgsv6rxeCVbQ/8mvxzIOSKO5tO50kfXx+yYWVogRl1IMdnPUI/Ay1hx0wQjREFfpZRWrvzKOD0Z8zqZ+Swrqlfgx0AtmssK4LRJqiFGcdUKJTf1RgebnKPjWYSmKMrdJdxXm4jM49Zj7uPNiJwZ66tvzEDeQVm9sBGaxqD/JVtKYnNgxEp+30vytn38uyAKKCapD5z6neW6o34uAbi47dSA0dM5trFG9XpcMnLYhHjZ34nXM3aQuY5itVo4sDoK0MG2CqEG4SsnoLPc9e0M4LdrFMnQJhHUCo39AqEd/LHkIudR43dC5Aa/EdUuRF6qC7K0iq4OQUkiff3F1X4i5sNcYdKdrAYvYgCD1f63e6SP7CqCJfSBv/RPSueuUDdxjpZxDcYN+eWCaMOuKs6AQsuFPEMLs6n+CCJ8iKDuwuvoQ6I605lrmNm1Riz4NagxFqFN2Pq8oWM09I1SyZL3ZteJenLaCTFi4WYL49OtfRsXV0ydGHMPrmolhwT8+GXzs5X2It/6XzVh99I+6F++FRbzAsIPKSOxUNRJxtigXXq8pOaSd55WHeFqFUYM+pVz8fCSvDcm5cDrosAYyl5QqfGt9viZwJc1otLjgBF6GAbblawBfd0zV22m9qKMjYuvZjPJfoolXqRDT9gfRwb+wQQLL2gk/+1x+JUJrZehKhEpGEtUAkSkhxar+7Uq3WPDqQFz2OYjzpf8nlo6r0KQgqNIyOi81t6jl7raniqjYcnYYgpbaC/rTbVX/ZLDUC3AJa8XHFK0UlnK7/JWiF/fIxYnZ/oLngIgp+HWlFqmi0lV1X2gyoDOPAa1pqfCNFUro5UIabEpnjkDOBMN0Zps4w87LDKp1KredDg5KGk8DyzREbpWddfLpnrKXXr33mtzdsuGhd1TcGviWY6cmEbUYrfJKPKeRV2hInpZyA2Fom0Ms9bIe3AkJR9QraH+TpgQyP8fBkb0HK6mvLYU/O6R76iYi+HRbsJpDcy8G5Y/qW2EMT0C8OgcPzgytaX7PUa87V8lcikbsZcwwUE62neVMPMVosqsPZRqGyS2hNTZFKgT/l8+af+tkGx25oUQ+E9H/x3WYOvnfi167vESlM/J2A6OlpaE7jgQz1JQzFFQeGGBXwkonpsVLiNkJ9pgUdjSF8/Kc74W/WRUmZHIMnBlFE6aP+IsNwm7c17eRh0VFnFwwH7xUkX3hkkcXq4Nm5bUkigxqdWFLGGGWDp0AJTMxgB"
+    },
+    {
+      "type": "text",
+      "text": "El correo no contiene enlaces, adjuntos ni solicitud de claves, y dice explícitamente que el banco no pedirá credenciales por ese medio. Eso reduce el riesgo.\n\nAun así, el dominio \"mi-banco-clientes.example\" es genérico y no corresponde claramente a una entidad verificable. El pretexto de una \"actualización normativa\" que obliga a revisar datos es una táctica habitual de ingeniería social. Además, el mensaje no identifica al banco ni incluye datos que permitan confirmar su autenticidad.\n\nNo hay evidencia suficiente para afirmar que sea phishing, pero tampoco para considerarlo legítimo. Lo prudente es verificar por un canal oficial antes de actuar.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 454,
+    "output_tokens_details": {
+      "thinking_tokens": 183
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

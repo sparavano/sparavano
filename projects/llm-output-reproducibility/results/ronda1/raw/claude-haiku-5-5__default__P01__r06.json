@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddH789zTKP3NRHJi2i1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDBX9Q3AzoxK4+YTaqBoMk9F7DX4y4KQmBYncIjCeytpFkFaY4K0XcdnyU0JKquKsBqA6idDajX5uzXriuqnXoQdkAyUAZiyb+W5/9IEqlgYgXuU6U89z1DUnWLMyWU30oodc3PoxfKAlzxpjSsApgoCcv0wQjjPFlhagJdlSUHHAURfkWhgRPdarurB+ZzHVrEdFc0FByMlZu4H9tSuM1H/MV3y3a74OLLoSi7sFmok+wsedK6MEI3yEIVoZRZHHBMjHA/loWqdik12U/zzWbDD9Z0jhJsBqxB8T61w5XmqxgtuDpUSmNy1omN9D0TeBHc0g6m6cSdrn8jPMaAtQzJP0DlO8YGCxfROj0lpKAhZfii6AAAsmIbIfDkvQvwn/v379P5WmLRVwM2fzyPYLojWdfEKlQ7HWrZ14catPfXEmo1wsWhwWbU9ggB4ykRH58oAVXIaHEmRKvfQAivjM5a5gLYaRqRdGdfL4/Be4uUk6T9cltAGA0/jtfblC6cvePaEgK2U9Rl7c3hPCnowJwrsv5zJ7dUC0JL8Re/73Zt5MrihVuXEErefu1IxUUiGETcckRLIv54oAJe90kEXwF7BR4j8k8bQp/r1BDfvr9uawADnB0CejFac08SCZKdS+h1QtD74pSlBTWxczZcfff3X8msjPYG/7SFbLdPmbLp1HsFXUgn5AufbKgsxyKs8qhnYF4hEbymZKqmQ01yakSR25JdlpPY1OFpRWtdYQjsoK1ODegRFcvZKrQeWsccXg4Z1mpry2KSJsiTvxhdHtRRVFewO9YkPc2CG1oQ8RZxi5jgXohfUii7IpVbNxUipeJyKXMZPayquZ5UACTCAVuN8rCDLpkRzapXRlAMmBOakq6zYqLNpLyh7RyielixK8yrelkTKfjmteEQtjM623dEYPOogRLVe0vMNROyxc8A4Rrqdc0+1vFtPdza2PS4MHvhciZsz9c3dQl7T5ajyf0bySLP99dLg12M+MYtqFOLqDkeRpCpaeHfM69fFQYwDAlslWGga7+Mzh9nzBqSVJUskUMwcWHneVMt5C6HpRVASc9be27jR3Qny4WtJYf2wKfBYVxa9JGeXQiqZXjxH091OJpGNdUyQf3j4HTA4xrvSoDD5TQeZ0PImKLx0DgQmthZhOyWXrGAE="
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación el 4 de octubre de 2000. Fue promulgada poco después, el 30 de octubre de ese mismo año. Su decreto reglamentario, el 1558/2001, es posterior, por lo que no debe confundirse con la fecha de sanción. La norma regula el tratamiento de datos personales en archivos, registros y bancos de datos, y creó el recurso de hábeas data. El año de sanción es, por tanto, 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 320,
+    "output_tokens_details": {
+      "thinking_tokens": 121
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

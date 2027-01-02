@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddwrWQqUzPgNtCZmEG2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "En un estudio jurídico, la confidencialidad es crítica. La opción B (versión empresarial sin entrenamiento con datos) es fundamental: protege secretos profesionales, cumple con obligaciones de confidencialidad hacia clientes y evita responsabilidades legales graves.\n\nUna política sin garantías técnicas es papel mojado. Capacitación sin protecciones genera falsos sentidos de seguridad.\n\nLa versión empresarial es la base indispensable. Con esa garantía técnica establecida, luego pueden hacer política y capacitación sin riesgo.\n\nRESPUESTA: B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 152,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 146,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

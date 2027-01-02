@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideqqtAMAw7NBYS5uRtH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDGdD3bDZ7Aui1QPInRoMNo69gJmJGY/BoOb+IjB95m1EDxCBc52O/IdDYcewkZ5h56nXjgkFGoWT4LPpWuDU34st2H95g4cJFwCfLOwquwdS29suB6mCZRSwpXnt5B5OkM5NfVc8Bh8TowdTJyB91hH6mNg60AWnIlvbsfpJeC1r5BJa2L8t5Mh7+6Fm8TjIfft8dungANJ1yLnT/sdq3iBMlkpNyJo7tcwEosCzNWe69jw8at9umysC+GW86Sig5QYukEpZXTygv+FYEY5DYrr9jWAVVbR/UxduqXnbiOP2tDOEjGlKCL4oO7VU7HNLQ+pXJ9eIWQ4KuiU/33kLBfdwBzN8OpTdgAT4ic2O18YpIYmviGacCkshzp7CASvRCOJ7O9L3OaSRIbj8/WBkLphZu+5DPEg1ctCU4tp2nsADLAwqUzjiSsfx5lsmQF5P58coPW/gUsrD2ElRbDOsTselmDhwkIcXwYQabNDfphaOuBmGQOy8v1XNCFKBa0a8b+UIQO4kuHxGq0AdIB6zRZIG7dgcowBSvjEtZY1x9tQgIxKWGw0jMJw7t9BmTMePpf3VVx1UQoXTHlinetX8UJUelC/DpHDlKNHHIc/NU70TTvBpM29jzxHvnreQzqo/yLHHqYcs3cGBtuIv7m7LWUgR0sc+DLDqaTM2ijjU0VwXhIy8S5PfLu6Ebz3pRWBf58fCQ38inmfiaYj/PDLioHiVXTpSb58TF53QauRwqJs2hh2KUl1ttdbnWNrxueBGDMEOqufnDjD75Thu1Y0Mz3PHCFyOnaHGHB6vP6rX6w76Ct9HE7GEea85unnGWjIvE+vWATVXRIi98rKnrCv22D41HLBXww/MDtxfKfmsnRhuflkzmlANIvgCpEB/spCSIZ3lBRpPjt+NOqUtaXOTV6oP4huubvX7mV1tU2fgEvRkLG7NjIAHCZTQTv7GRLH7BerN+vAwURWsLeAZ9A18eAAKmAKB4fZ+6GI4URQ3OcswDuoGgJ0bamYKfLikXk9HcTLL909Hr31gfZAZUnOlJTtis9rng0L5UDk8DSbbGnLqufcYY0xQs0cyFbD/h8UoL+kPFsWkG92UnXov/2mC7oGAXzNRb1MPAuarZn/ZFe9GHryorjvbNLWqkKIyEWc3XuLcSreizjFCI09l0wutQkqXwBSj1PMujIB4XL6Vdlp5HffyTc4zSLquOnGZgFB30RYT1VH87LadMseptbKFlBmLoBCIG6T3i492CQDtal3N5ZK0OtBUToLdByWw+OvR5W31HLhb7XFf4ttYqIQq/spcM49WJtSno1+Me0oOIeQ89/row6Mgy5O+mZbG6p/FmTj+Y4P+gW5XF98tKebsbB9gsAr1cEAiDi7qGAE="
+    },
+    {
+      "type": "text",
+      "text": "El consentimiento no fue válido. La casilla estaba premarcada, y el consentimiento exige un acto afirmativo e inequívoco de la usuaria, que en este caso no existió. Además, la aceptación está agrupada: mezcla el uso de datos para mejorar el servicio con el envío de novedades, sin distinguir la finalidad publicitaria de terceros. Ese consentimiento no es específico ni informado. Tampoco es libre, porque la usuaria no podía registrarse sin aceptar. Y al tratarse de una app médica, los datos pueden ser de salud, una categoría especial que exige un consentimiento aún más riguroso. Para enviar publicidad de terceros haría falta una casilla sin marcar, separada, con finalidad clara.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 437,
+    "output_tokens_details": {
+      "thinking_tokens": 165
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

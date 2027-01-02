@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddM63Xj2ixdpEYkqntz",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSwwgKEAgkGAI4AUIIdGhpbmtpbmcSDBPCC7+iTotNuzAtYhoM456fgJmwiuNhY3X1IjCbZqEl/AiBBy55yOfK1atFyWCANRQO00NvQox26HUPgIRmChf2MgRaRYRt+O7mSBQq4AdEj7fQpuboGrUfVjZIKygIprpwrDeheRvBBqvuHA09tA77sbskeS6ZwJ/e8E+XUGsqgOy+FYvA9sm3oiD8xZWMTqaUzPId2FDQraeKa6lB60n7FHqj1HvZZqnlOYRtq7TV31CrmKKmsFvQ/ii5NwWKG4HspF1QJLyfCCOxo598bn2ElZUR+1YL2+vq1nZDlYEoWL9aPGNrG22rEbbZWmppuumP8QITs+mSo707UhKi+KJ0r+XXN0ZHgmip0M75l7AvPtHKtLFlXrx+c+BAuXt8LTEW+zpf9Aa2xb90qW/LK3VYwvg6ySpxmp9mMmZ8Hkp+wVjPKH/Azb+3OoHyrdLvg0Pzx532hXsvQOOShW5Puv+wEHVsbRg6hvjr8CCdusFiuZO/yD+DA9to82NLBaW3PgDlZKJ9MN04T2coF/GKyutRr31zqww4GpA+pVSDDWvh/KLsGCXW/RTay8XQVFhHRV6hQvZGWzAp3Tm6txP1eeHjHubyHM9tR/rRAqkQ9Z9ZaLm30BBiSlFtMi7fCI1gGd/lQ2WYAPJfEL2uSMoKsWzEwjjxCsAJ2+gmOUnarf2ddyfS1js4/XX9DjvLZZORAqCv4ALzYcOdx9ma20EYspWVZ+GMGOuqJGolROI0X2C0yqMfOxfrbcFcYLc9PW3IxwCImJ7aMq26l9aj3zhQReLJmqHXrKAooK43h69po5u+u2e5Qc2PXsF/2dH+LGbctq0kSqgzH5LsNeGnoGibstmNIeE8kO+vv/PvupzxiCr0sYmp0XEfJKPBokmYNWC40R4yhxElcSPGG9DwbU8/PNLzsYhchNwoDQdHDagucg7FsNCRaFgmKVEegHAJvd8hTaSt6W4Hh9LuI8x/4a/5ej19+yGK1qu1qwo2TifRIPxm8imo2draLcuTpwfbYoZJLR9w+PNSA9H6aapcULjamTPULPZ5WTpDbdY1IJmEFVF8mjAJX+m7iAtcjXUx4X16K9+1PqhghFBcDF88aU5j6fVEhEr90f7reX8cT25C4uMDgdjYk51C4DLCPwGbMgbHNqqMPweJVsePeHRW8uApVn1Kc/DT6TTFE9jUZc7WW3KuwNojD4pOj9iLMx5yc0rR4anqFA/SqYowycbgarVQywUePgGR8MaODj1fFKptYAnefNgaRf3bhbrNgVmHLV2AhB6ngtEhHuLpyvdYMcmqNozG0aAhhnVGfQNr3S15ETv1KDb8E8zXch1YV89usqHJsJz5iyQZulVdf9xe8ZnZnMUTRMlVEJmBO6IGQGuyzCw18aXFGbXgfwbyigDDifS38ccdSerjxJtjfknaUAn/eBgB"
+    },
+    {
+      "type": "text",
+      "text": "No. El consentimiento no fue válido por varias razones:\n\n- **Casilla premarcada:** el consentimiento debe ser una acción afirmativa e inequívoca de la persona. Una casilla ya tildada y no destildada al registrarse no cumple ese requisito.\n- **Falta de especificidad:** el texto agrupa la mejora del servicio, las novedades y, implícitamente, la publicidad de terceros. Para cada finalidad distinta debe haber una autorización separada.\n- **Datos de salud:** los turnos médicos implican datos sensibles, que requieren un consentimiento explícito y aún más riguroso.\n- **Terceros no identificados:** la usuaria no puede saber quiénes recibirían sus datos ni con qué fin.\n\nAdemás, el consentimiento no puede quedar condicionado a aceptar todo para poder usar el servicio.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 499,
+    "output_tokens_details": {
+      "thinking_tokens": 193
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

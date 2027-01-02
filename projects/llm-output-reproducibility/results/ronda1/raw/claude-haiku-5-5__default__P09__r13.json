@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRFCYqkwDh8ihkBwdu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpQoKEAgkGAI4AUIIdGhpbmtpbmcSDPxPm9Ck0tKDnjGNEhoM8FMn9CkO29ftG45VIjCPKBh7eCQCXumWvD2qmjdpDQVaZ5LKqFXEmnOFbUd3c5f3ff+z6c7cPBNRDfzBrfgqwgluPOPl/jB4xTYWNjOkND6ymqh1oBSzCthw7mybR0NzKMQIgGaqbgNGjOW18ykw8OaefQwrsf2qya/ueVslxO7fpc18OEiKK9/M3k5vo3kiOAO1iDN+/TMhJ6uLUP1zmnQoTHaB9wgSd6LpruXyF1tDnpdw4nwlZKRuPs7Tz+6Bq0dC99wfUdVOkHVQEsr8UH18PxI4VtEFlMFgu8PBS3sMd5l3enTSj9dTwZZufZNJa2rMaoMjGHhnpa0d7BlpkUVrbM22azuD6djvT0jQmoCm4hNd0dUD6ZiqxJsi6rITrpmOlfDnIqDkZrD4jiljdCyaFlhJ9bPd/5IFrvlsdEMcPwTwYemvc/s0aZVQ7keOJc0yj/hMj+SajAvcaD0of1stMJx01c9V1jzrZQRAHwJrTj8965CbpOscZLUcMnoOBxpQRclyzGUKjgxqwqveWxfurADh+srq7TjYAyD6x+o3+tdVmSIOt7QFN6bizQe2PJl1Zof/Q8VkGOikW8th0e1/BhnrEepJc03j9Q9s/4Z9UQ7BgO5Uw9RPqVLnvQxY8BF4N8NLqERhp+80560QMwJIzehIncrUn2TFPTrEi2pAYpqTlWtvdp3YsCIypM8ZzLAXmlld8sAz4tvViy3eBbUlasvqILaVV7yaef+kJvw0ka/Drv+k4FOvjvkQR4S31C+4FCxSls3ArX7GFM4BnVhblBTsKjbRqfKbygZVgrXVZGBL57mRIbMUpwdHHYyjOt1Tiu2hqXbkS7Hjbe2Kt8tZLz49rN+IvBEf8/Xtu9jt5Xgb13yMt9KTfekxQYLQTHiOZW4CLLlDO+VA3uN8hCIcQry7Ok0aZ/lZ29cvw1C2FWi8jwOSIvXWb0uVJPqsBDphXHjf37yjiy45ZJBk6DxaWD11m9M26lb5vbkggbcIzm+sW21nm72mhYfoB0EFB17Mzr2jXtvGg2O7LihsVV26xpcQcLQjapQAsrwi2/AGSoSgLUZfn/HMJ1n+1vzciUHAljJ0BxsYdAWvdb6D95y5e8ruonnS3kWi7/K14spOd5X0s1fXPg2K3JmNE4/LJChaUg2fAY1oN/9/ltLg/jfR+t5U7cVs+H2YAUMIFum6rTEhNmrfe0/I5qP9vH97LDcsvPr/8pMDDBCRVtFMMIpfwFlnfdHwsQzr9Ad3IPSZ0KE/9iCfLwnRDo/Ts4DJDT74nMIgVrMGhAKksdUSeNzQ79ybY2nz/MMUlt5x2Qj1pRClSlVY5JZBWYN86k+vrwkdC66P029Y6g2XQ3SkR4DFR7n3JXQM+SKz3tFK1YNfJJSoGhppNwUJl7VvLrnPBbtB7ezsK+OrC+3doE4pF/kW31QLZ+7w7PBsTBsRRwTRTvdGsDD3jGx16g13RQeYWcjqGG0VXJUMZCQBlzPNrziKCAHEHubHPBqiegQ8i7ifla5x+wWvZoa2OtcHyeb1F8IHTnX0S6s/Pr3YFoGv1hcNZ6EW4hGidhtUxW1tOsNNl7ldEdVKpn+wIfCpAHPdYgKoM5jyA/zGGOlJHn3C/9Qvc3H1iTaqQcZjNq3ycOjYzfZZWL4YwqDksR4cbQZ5gkjAM9qjm1Rwtq9JDTX6uMU3LD5TrxO249lwZVIgj9XDOu0YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura no alcanza. Al ser impugnada, su autenticidad no queda acreditada: cualquiera puede editar una captura, y no hay forma de verificar el contenido, la fecha, el usuario ni que la conversación haya ocurrido tal como aparece. Además, el contenido de un chatbot no es una declaración de una persona que pueda atribuirse directamente a una parte, así que tampoco corresponde tratarlo como confesión.\n\nPara que el juez pueda tenerla por probada, la parte debería aportar más elementos, como una pericia informática sobre el dispositivo o la cuenta, la exportación del historial con metadatos, un acta notarial de constatación, un requerimiento de exhibición a la empresa que opera el servicio o prueba testimonial. Las reglas concretas varían según el fuero y el código procesal aplicable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 576,
+    "output_tokens_details": {
+      "thinking_tokens": 269
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

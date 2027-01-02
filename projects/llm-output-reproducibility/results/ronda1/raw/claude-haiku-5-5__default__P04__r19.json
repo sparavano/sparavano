@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddKvWGjKG8GMAhk5wzL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9gkKEAgkGAI4AUIIdGhpbmtpbmcSDPJB8r3mLBfwQYyrEBoM3Oi1zr+S6c3T08N9IjBX7nglcjdSGQuS3IZHeBt5BQhLQAxWFujT4Nj2ZFw9Uk6cAte07vUDm0LwmRgrwnEqkwmMxiu2HTy79HVq9miinaPSRtc1xHdJhThhJEtXnCwls+JIfFrNTa8oJ+zpianvQ0Upmaq5iH1+rWFSHhNJyE7lFAuOI0Q1t4icco4EWNeiqnjdlopfRIWxr30lqqXDxuefmLOFdn1J4Cv9sfAM01L8nDuPOoNxxxpvlU4/KNLMRlQLmahn31fd/pUWQXRmZ4M4FvzbkWxHmWkwJDay7XwIx3peri8T/QVD/wFZDWknmO83mfFH2hPhNAjw7ePT0bCkiGsZjFnkDFQgulEm4O09+73lZJAXQFZQsnhLEkuCKAmZi7byae4wpKjwrpQXRvB9Zaw6J45VRnHmdNybZVmCQj5/y2pXBeZRA4voxBavOqES+oTZAQoVZFPhSTCidicjBYrrBqNuoKmpbSqYNn1EGflHYSOYaU54TdBjofpGvMNzjwOhNV4aFkAL+RouB7vEx3RXLf9h09L/XcjIXApXTv8S9Tc/BtWeYeN+PI38oAXYtUMiM4KeLJguNMvb1TIO5uiCMs7lsscEJ1lQCfL/TENbzcgXjIEqUe0zu6RRXw2tI4RpAh5ON0Q5PfGrqtOYTi10m0rDxS9S80Q8d2svgt3xa4ErGMtBw99X8BJhmq3idPPW1i1gxkMnAlEKqfeVxXSgKq1vJ2GdcoAGTbIqDwcrRo52EtxlmGHOrCVoKctkrhzyG42RL6t/W10/1tZLGJBk7dbHhTW0Dqkn8YHriApVTU7QBe/cBxOGy2Jv+/cbztfM3T8mBXJ40OQYvm3jVTH0wgj8C2xxixPFUMnBRJK5vQTOf4qXpKfyCcL3FCG8TsSBzzltFTEetv8G1HwMtMZDtYpYcGQexpOP4BoVMLQXo3dEiV55kdDFa5GBssEONEB9f9lIyfkRdtCQkr+i+dM5uTLnI8MwUPjex7dbZ2BLGNz5AT1KV44SA6VOLOkg6oKh9eBTmAbpKXEUgyfNeg8q6H75E69rSQiiMVfHGlT3oShrRp8rMZwoGezWMnR4yN5N8E+0MohbHWGzRLW66POErDJBdUqkWkEI7wh3Nz+43U0bmsn9xVG+Xs7UGImXWzxiN1Dqmm68RmaK/BWeZP/APChwOhRVmC2cKs/t4KOAgE/xF39lLLBkOJAFJ/s6z1V4sqqlYmOSTYlVCJpxzm39UsbTdif34vnBPM0SjYQqr351GXka0FfwZ7IQpoVaf21LOcahhI08UDKwZMB8nfCAFg71Rkmj0DKYTXt2aYgLaLjCWP6JDrUGVGVgr75blo3zo5E39aFyYPqoHwuD4Q9KdWPu63hCVq8nkTIQD6jXiLGINgWx/yQghHL9d1+hcat77KU+yDfJkEYFWZ2V/qFBs0UJg20hOiUxwzIp0/qjwPt5PNKxo5ynSa53+xhPD/78CuSDeZUrBA90zPHhhtPXdt/lAEompQOUjD/1Z+WBT8+WL2C6ffMHOdYOaq+klbmpAGs64zOzxa/tjY0aFKVUZAbssiQvN+XV1KcQuAuX79o2LsWTS1tppmwfn05auiTIfrGlaEXbXIvIoiFzhYqXf0hAmyT4hgCfb5eEFPyJGAE="
+    },
+    {
+      "type": "text",
+      "text": "El correo no incluye enlaces ni adjuntos, no pide claves y remite a la sección Mi Perfil de la app oficial, lo que son señales de legitimidad. Sin embargo, el saludo es genérico (\"Estimado cliente\"), no se identifica al titular de la cuenta, y el dominio \"mi-banco-clientes\" es un nombre genérico que no permite confirmar que pertenezca al banco. Además, el mensaje invoca una \"actualización normativa\" sin detalles verificables. Nada de esto prueba fraude, pero tampoco permite confirmar que el correo sea auténtico. Lo prudente es no responder ni hacer clic en nada, y verificar por los canales oficiales del banco si la solicitud existe.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 502,
+    "output_tokens_details": {
+      "thinking_tokens": 234
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

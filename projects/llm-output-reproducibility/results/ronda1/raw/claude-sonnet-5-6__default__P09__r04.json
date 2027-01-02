@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddbruRHWezwPsjJASLV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDNHW1u30SqP+lVD9wBoMIHK8aNOXf5tt8MYUIjCVK9ItGUGxB+/cdc8UKSxWVW5xKp0HM3UGXXt4xWatJOc3c6JM+0j0SWL+7A8xc8sqwgYQtJq6uZcbp4wvO2i04yzp4PDR6n3ZHBJDPMUhkHFfVl6R7htYxRUi/+dDbzoTVJ7I2grhQugeYEVO7n0DonOMlTOeFY/zDNFlo2ryPMqidqSMr5O7gf0LrpmWJIJIs7zyrlvJmNl4VUT8Xf3jfNsgAfdAvcnGBAdSgKOlWhvU2PidScc3fTd23x0mzVtzx9K7ny5iY3UeSct/76MyBxUa4/2rDYiFLTZXN59NKvlvnUswKO8/9ukU1huoAQfU7r3T7gDNbUfiGwD28QMuEZhetLsUzdMjjwj7uWAJNtHpTuBMXm1aKBaaAvKsAOpvHjE2++MQALCiIXqryn33IOtytRCEBB9+XcwjnsR+eOUyNZ33PX+AshFRmYSxrCMzpxvaY2cmvti9dOG2MCJQ0SDE65lVaDWKiMlU+zpqnG5KIQDmGPRIR2r919FL5wgrsN/fmU+GR2KZUdD1TxZHLTBDU5wme9BcIS6Xvqw5pXm4t+hcl/XO2AlY7ZC+ug267pqqNNOdphMS+O0Q2yInEQQdVSJB1I0itdb1IKcGqICBS3qILwZ7he/esH1JubH4+R7mzFb0TNLYpAy5sItQtYYTkrrKdjHxYRgYpruzuF1CJPj7KjPBOzinx0luf/VWVj1/kHIp+42oiW5Cd7I4LMTEKgL3kD4FsN7eTqQ/9yf4EaYIlCI9/Q6dChExRiRluJIpbuQUjPHCjOddd8XF/g7Vcir9+3oXm+bz+RVMLrmmSI+/VQahrqWLRk9y/ZsRqw2zNfLbvh+0hHN01rDKdgghcysLNC+tOk/u4EDDdUdQ6j1qjMJ6BqTWKiDYYPezXQNpV0P1I0NusjRqnNlHST15UxVjLCjoMgFq/ifQ+tNhhNeZHxqxa5IodxxP8Ymrfe4UAQKTGsp9WbJccySvGl+G8qVYAfSu+w12v8Qs1ywNy+4nMHDIFuHw1r7Erer5XLktry6FTHp6YYgWffET2qpB0qRZpjjMMLMe14o4cnoNawH9qe0y2h3B68MK3TE5+3Tio4oZ0ZrTEsQ7RZzTUoOcZYw1mdj1qmvd3jM9LFeRparNnLq8Nr+gzLcBxcODS2t7fP/M5qzqkDRHlHcewusRwiQYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No. La captura es una reproducción de un documento electrónico, fácil de fabricar o alterar (basta editar la imagen o el código de la página) y que, por sí sola, no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraparte, quien la ofrece debe acreditar su autenticidad. No es necesariamente inadmisible y, bajo la sana crítica, puede valer como indicio, pero un indicio aislado y sin corroboración difícilmente basta para tener el hecho por probado. La falta de hash no es decisiva en sí misma: lo decisivo es que nada la respalda. Podría suplirse con pericia informática, exhibición de registros del proveedor, acta notarial sobre la cuenta (que constata lo visible, no todo su origen) o testigos. Las reglas procesales locales pueden matizar el análisis.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 425,
+    "output_tokens_details": {
+      "thinking_tokens": 120
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

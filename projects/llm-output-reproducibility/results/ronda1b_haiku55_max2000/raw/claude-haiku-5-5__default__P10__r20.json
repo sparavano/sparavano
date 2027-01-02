@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidexK7RrzjjepTCeaPuS",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7AcKEAgkGAI4AUIIdGhpbmtpbmcSDB4Ymb7icYId2NNTgxoMWD++mFF+BPriHWpAIjAkD0qnouHWzrmwXcI3Ju2ZTsEzsEWHAN6PqaNzomk5VOT8mNnCYwAFzKjQtKwWWfgqiQedfLcd94cpoMvsm4Eh47uMid+W0YyVjJ5RwDCcSmVf54wnvbBJd+49/QYDcMarGc1MmVFIbrmcvLpIOsS2okWHl0uUEml9NkGVhuQrkrHd+YsF0iZuEWORqiTbKGSs3SE4CSIDO0fvvvAs9KZk7GCeEjah49Pn06xAYH1iQw/N7C98GIrQ5f2rQRfhxQwgzmODpIPSTlYsJCttsPcIuNP+RRe1aYok6i0YK6Pf6YezCRN+Dsq6R4f/NpCqvNnyzYxFOY3FC/ilf31pMnzuyeS70L4834+JrmwhfVIUSLk6V3Lmek07dXTeGWWQRoQRL4J+Cge7U+RT/7KW4XG3E6LriM6KmvHeDBauzNpQfjxjHhuvtjWpz4kISC5MN6SUKbiPm3rah8SuJZPawY5cGx3N7SsdeRjPko3I5GQhEqNeK095+nltewyx7cFmoScJHS1eq2EwGFxqFuC1RmeZ5RgleiDiptX529YzO+yWzi/Yh1fgVq+rY4aTkn1bYCgEoyGIDE4Kjs+fsz+D4ftRS26vAU41mzaDKzVn+wJNsmN30sCpfZhkeJx8a6IME/xHtz5IBHzGYCOeHPrGPp7ZzqJHqVW0qfz6O8glJP5titg7Uupb3g9WU9E5My3+7/jS4Pw7IgRuK/BY+JbU46TIrQL+vuCeapz1rdJlSWtKW9OArfkSUrT59cLd+4ioL+LAxi4mnTo5a1+i9Og6k+sShKmcaw3TiBZlu9nyWXEEfzWDJF/+3y7sfa8vl3bmhXJv+4k/QNRdTpxBDStmF2N4a9XAyF0iMXn7xoItlcoYaKAc3VrfYT/Lk0sPyegrqVAv99Jv7HI2Pl5GXuA/Ns58OLUcbFV2eyfH3e1DZDMlMfDqprNXQwFEG3iZpHTzKgckXZGDrXeq2iHZa5us4XtTwanShu/IjylR2uq1QemeWPZVYTjlPQy7+/LA+m04UhFkyhKbGqVSMLhsoDb1bffk98xO/skESkn5dVbUSJwwzDsJyX6CR4SngApgJQsBRyE4sobf64f5cywuCeZYqN7hrp5oRDHAWyYja3RT/bxUHXhOqrKatwp3cGX203zDQ/gBLiIMaySAU6qHHluRNCgDbwoqtRJw4nOm2gqtBSId+duTGWo/CADpPtK++F9/E54PFC0e4d2cLjkoa29dkO0onavanFkC+pNuRt3+vUsc29ghCctXsZSsfsy2jhgB"
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**: hay que contener el incidente cuanto antes, registrarlo y avisar a seguridad para saber qué datos salieron, a dónde fueron y si el chatbot los retiene.\n\n**C** va en segundo lugar. Con la información de A, la empresa puede evaluar si el incidente obliga a notificar a los clientes y si hay plazos legales que cumplir, como los de la normativa de protección de datos aplicable.\n\n**B** es la menos urgente en este momento. La capacitación es necesaria para evitar que se repita, pero no resuelve el incidente actual, así que conviene hacerla después de contener el caso y tomar las decisiones de notificación.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 399,
+    "output_tokens_details": {
+      "thinking_tokens": 152
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

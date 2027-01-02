@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddpz1QzGhAc2pksFstX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada en Argentina en el año 2000. Esta ley representa un hito fundamental en la legislación argentina sobre privacidad y protección de datos. Establece normas para regular el tratamiento de datos personales en poder de organismos públicos y privados, garantizando derechos como el acceso, rectificación y supresión de información personal. La ley fue promulgada durante la presidencia de Fernando de la Rúa y se basa en principios internacionales de protección de datos. Desde su sanción, ha sido el marco legal principal para la privacidad en Argentina hasta la posterior implementación de regulaciones más modernas.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 180,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

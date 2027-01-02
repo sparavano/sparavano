@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewowVssNVEDDVsqYcK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0QgKEAgkGAI4AUIIdGhpbmtpbmcSDHlwK2TW/kP3VRKxChoMF9sceZStyfofTwD8IjAqtCyCpW7iebyKRMqM8zkbDq62g9+O7JEW64qfjFfaLVo1fTRca0MSI78iwCAhkZkq7gciXSXvaA6VN19E1uZhjcDqHgk5hhwxF3QjGO0NoNrO1Wpl047svopmOz21TBjkanE7brWPLMvRRehK8T+XfGFeV7Ba7qhZKIsdNjhYz4WBUPT0xlYcxZsn+CEpCz9mFCYh7moRXoD1rcpdOpNTZKLn7ZLfokMC1PrPv+6jXgusTcVT939FfA5OuG/tJ/Qjx7Lvi/ri2pheRfOonmytKyDbcwkk+q0aXGEAgvQd+w0PeCPhzRlZ95J3ouY72LCek+b8F/aXENkh0cgEgZxGwSWa2FpEi5wTG5xY0kJ7Qex8xTAHa9MtQw8DX+kjIwnfFBohxr3a1WYGqhTCN/pCxiD+9yGFwDqbI7wiNVFGsO22cdSdZ0aamJleezzVVz+7uA/ldLC0S3ni3i/F6uoq9yBwToJm1WlDswwkPJlw+yHeUJAkD0p76pIow2uh0sGOphYZOWYqqrVaEBc16OvDCJkzwasHUstqKNiBOubinfUdrE0vPyMGCpBGhB4LQ5xLRh3G31CPaKZUGEz1kXYLmavY7B6njN1L6ybonLZtZwjDnh4+AQLq7uIIPJ1sxZ8u6Si9Gh4jMRX5puJEVCRYufRhb0w55cnrhPuNZ7jQPG6O6wDGI2J3Xgr4QEXOFZGzyiQ/QLTztp/SN8VuYVJazrzMa+GG5vM8coRWVMTxVyFYAEre5o/t8ayGiuxAAu36HTqfPusSVBDdq22bNenMhYHEbSAv5X6PqeUrEhyhmYwzYxpwTLakDMbHyVAfX22fY40d8kq55xhQyyTOpx8Ls8wx9KNBtYoUoIwrk2cKcylziGEFAyctjZvStCpIhi+0ISbg83WLcI6rcIObrM0EZSeahrIk/E0J3peJRgn+joZGxTJnNgcGr56AlnQ7652YXVSWGUkZPiL/ZFVyLxf68RaoxZWgBODicBdoCkW9qqYv3BcP/j4NjFxNzWG2hE07b0h6Hk+181cSYGvhRciyM2P4z952mJGZVyi3sPexGVNDpPwqMeNirO/pxn+g7APT1lwjLm2A64lIVoNCNDLWFFxz9umTrMjW1hqNhYcamVuB9pL5PkXwhMXWZeJou86vGlwS1MrLyVjZVZIosK4esMp7fZPcoC8Np8o0VUvmiAjb29SrUtK4j98Cs4l1U3n/M5JezeTfllMeIEF02hGToTUAnEdNu1PIiXbpA/jtYQLVDu0D8zJziiHQEyrp1e+R+fezapMNzMBNTrnZiSr75uW7IiGCwNFRspIOQB3Yye+tjjUTZyumscwa19iPLdGX+p6f99l5dYbqtLSB710FxIoLwS6R0Ng1/BTJVR7CSwoHxIC2voaMloHYq04lElNGGAE="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**: hay que contener el incidente cuanto antes. Avisar a seguridad permite evaluar qué datos salieron, si el chatbot los retiene y si hay que pedir su eliminación.\n\n**C** va en segundo lugar. Determinar si corresponde notificar a los clientes depende de la evaluación de A y puede tener plazos legales estrictos, por lo que conviene definirlo pronto.\n\n**B** es la menos urgente en este momento. La capacitación es necesaria para prevenir futuros casos, pero no responde al incidente ya ocurrido.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 402,
+    "output_tokens_details": {
+      "thinking_tokens": 187
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

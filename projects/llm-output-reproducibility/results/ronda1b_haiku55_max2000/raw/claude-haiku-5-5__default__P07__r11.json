@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidetUWcq6335P4JNuq3B",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **(A) la política interna de uso**. Es la base que hace que las otras dos funcionen: define qué datos de clientes nunca pueden cargarse en herramientas no aprobadas, quién revisa las citas y los resultados antes de presentarlos, y qué tareas son admisibles. Sin reglas, una licencia empresarial (B) puede usarse mal igual, y la capacitación (C) queda sin marco de referencia. Además, es la opción más barata y rápida de implementar, y puede redactarse con apoyo de la propia firma o de un especialista en ética profesional. La protección de datos es crítica, pero en un estudio chico una política clara reduce gran parte del riesgo de confidencialidad mientras se evalúa la contratación de una herramienta. Después seguiría la capacitación, para que la política se entienda y se aplique.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 693,
+    "output_tokens_details": {
+      "thinking_tokens": 393
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Ciddc49LspFq6rWYczjVc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmQkKEAgkGAI4AUIIdGhpbmtpbmcSDCY+1JdQ4689X2tjzRoMJH8QYtfmsQNGrP1iIjCGBEXtHiHJ5ReejtF5vWUm+L93i3sLeZyvi22wwwRGYfMh1hN/nIwfjBBn6YQWbyAqtgj2zFRv7QtP9VmLNHRrj6m3s9gG+ubSm6EVSnIAv0s7BrWVl7CDnOsTcDH3WoTesmZWF3lCEobFTmU1qLoTRwuQZwt1vb/Fbg4bPfGl/jk39iE8hUXQBQeKLHHN6TqSm2sQGLdc0SoQOf5ik82zhRUoRQV2c/kpVLP6UOpsiYHED3yoJBO1tJ9p1mrj8XWn034pr6Tr4RmEfgUC8deraJZVmkm8DawabyWhELE5DSiS3qz0HxbW8ZmhYPwN/Em7WwqDoQPbUgr7c4vsb0ti+0Ro+fygGO1/GOpsfrY+6orwjjI/quxuGC8sJlBZrmMMTFIKPsbT1o7iRRsvllH7yLRVuusrutk/LLguZ1SmdbiNKP/MijRwaw2H8CRkAxKy2MPiSvSmDFccsO1c5qTUKFOXMWC9dBi8yTQK8Gl89zLmvJDE6p3db9roabXxdi4i0scaaqdfZ0kHUS+t8TKtf9JiwEeI5/6GE2Toy7V2tSv9SDvuTPYRL4o4PVHAYsuae4c6X/bLZmNQ3B/QCZj5REKDwHLcR9oyxurnExob4IOP5oW0m0wOwkSzjw9UxQ/vnZi3hdetmVVufeSuN/sCqKxuAe/g2T1UtxtPYEi5KfFqSPUqY3LgcJVg48eV3B1otyHFycQrIQkSgyaOTdrIsvggs7KjDQdYcZWTRAzg07tjcMxYqfujEvk4VDf+dZvkwNBuGfL7ZWV3mE+pHkY73RVm0n5Jquo8P4Goz4sn2KAtELwK9VKT4e834JKi0O+nm/630ruPbRfs3dCV+5y2A3n3Mb5eesIQJ7alm1f9df/igfXEqvkRLL1QxyddP3metWO/8uSpy+GBfMvAkquDEreIik4/UYz3zGItBBp6viMH0fkRZBuegPCr+MqMssF327GduVGYrr8WfZVka+ahEJqpXacVc0GCGqEBqMNYaCzsHN/llkdhgub8vfpc1ft/Z9yr2ZOF2Xh3fsB/lrE0tMgd0kIFeA9zRgpzdy//D6evjrn4K16z7wV6XnDsKXSb/hhc8pPmjFKEEAtA5YVRUy1QC3ir7aed42GjhF2iO5nKi7HmnJhmqx4CqwthDGk65h/S2oq2gu4sx7eIY+csGvJRzGB5TazjXjPUg5c0MmtafbJmZJopqbm379/oc7C2oS0d/yE0XmjxVamfdy2OjI0+qpIo3/IiIKe9Yl4Ly3t/NPPzVjRQXVw0kbURrKFLzDFo5PFoZUkdsBrkruo2AE4mFRgXxBvUoaf9NoQ9S7g8YKa10msAbmp57LkYho1S2qL3NBq0yvV9gforxBvAxxc5WePjrRWHQsjXnhTHINCpN12xjjT5mV74IQhp5m07ZjZgUdA2BDhP6LVilFkQQHcMQVvfYHYn2Y3xWhQUWf3f6d/q8uNuy8tVlivf8aQfeIK0NyeKRDwjHziCiENi+9rRIAUkoNzAGAE="
+    },
+    {
+      "type": "text",
+      "text": "**No alcanza.** La captura es, en principio, admisible como indicio o prueba documental electrónica, pero es fácil de fabricar o alterar (basta editar el código de la página) y no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraria, quien la ofrece debe acreditar su autenticidad, por ejemplo con pericia informática, registros del proveedor, acceso a la cuenta o testigos.\n\nBajo la sana crítica, un indicio único, aislado y controvertido difícilmente genere convicción suficiente. La conclusión podría variar si surgieran otros elementos, como un reconocimiento o una negativa injustificada a exhibir registros que la contraria controle, pero el planteo los excluye. Conviene confirmar las reglas procesales de la jurisdicción aplicable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 513,
+    "output_tokens_details": {
+      "thinking_tokens": 219
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

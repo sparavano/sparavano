@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddR1ptKceQa1pLn1mGv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/wkKEAgkGAI4AUIIdGhpbmtpbmcSDCIC36AW9BewtA1nqBoMDn+a7ho/nFgzjpzLIjBylY2AdAIn4MyZDqekYKpvqGXUMpNO9hWNq02ynm2+CGOnOSmJ8IfKJUX/BAenQGIqnAnsw5GTR3Y3QhSFDbQ1GYZGRJEPkvTD81EYlGjNHJqOwGYoeIfyCqpMk6ru6VuXgvO/UXuBCfc5FxW78JCTZ+eqQ4BFMyKw1dE2xEsRusL+NXiCLCIq9Hvg2WPO5Wvm5swLuqUhKsT9m7YF6FKCdt/hjkKsn7w382CxCa2L2u4WyDgzTDpb5E7/8fMdI7qGduG4IKoRkJ5+VR6giWRiji+QAnRXf4JT9b8o60h2pPKJkDPTnUJOUk5xVxBmE20mN5xM8yD3FGJtM8VroMFChBWgB/rY4Yvz9OkX6ywQYgmhBGg8djAlGQbE7Q/P+rR7vr9Ko91cRC9PwRWxu+H/u6iYgABlAiWU6oTn9Ey/5TZxb+sNXzUVueSYMx6nr4luz5L5hFO3rAlDLtBWvPMBpN/tEj47QrWx/fXq0UBqHHAF784w8i/ttfGbqugXHplHKrlermwLPvs0l9zF0CzjiXW1DVwsATCiPxUZxnNkrpeto2nPsAlCaDRWtUl5L1b3NFvLqYpZtE3BT03LT6bXXi8L7uXdCmNaIDrN1HVP+f55ddj2xGZgNA+kQKQ91/Bu3RAzFaf+HXZFyLkCf8eSUzK2STDks032p514Oy36Yoq89dHuahdNPKvNSSDLMf/Lhcnzc/f0270FesbXnXdNpzDiUzxx4IzPDu1p2cprhkm7prDNjPnWTeMuPYQGIZVG9+MG76ZezlWXOpimdYPSrXfh1G7TJVCf/ZDSOZfJHPvg6OXiY/lQaIv1fGU8OkkYU3AGJGhPOnuXIVF+5aKtSxLX6B7LLCYRjnR5KSuhMtdMQA3xO8EcTLFM8/sQUMI/tN/1Ed5WvA5MYrnsc8pd0J/TD/17tws8hlasXISOk4xA8ROnHIYob8NAErrIBfK3W3+bdBol27yUpODkdfY0Klh+wVZRnfbwtpefiXAf2Ute53NHLV3V9HxFStPIjXPgGeFod81yU+bz8X+L4a1C39xY6H91+tdl2+e7A6dfqzlTmwK16S+/xJXBAZpS6weoth51PwJFBhO503DMEijIXTn4dFU4xcXCxqmkh7PDiCShuwYQOkao0nuDl39HR9xrTAXtsUY6rJRikqGtq+Rx5EugfrhAyTv+CsniOH69e+k79dYgZf5+B+gatSfZ0DHDeWxn2BuC9uWEkps2GQplELozbm3QwCN596oVc21H03pnQGBa0g2XytXNrSlfRelXq4AddPKbJ2onoltT8C43zEigeTOpdGk4KwwiPg6XVDyD9NZjU+qvZpZtoTcBYnt63+Sq9p7yRRzOyzX9IT/2kw4kcT/inbHz3ubh9kZU2dmqBBJu70yqVcR81vGQ7R66sm54aiQtfsO4NiRyA0uIT9cQ+c6b+qVarE089swLOY4XdZL2wEtZPTmqxos0jcdd9CUUuInZtM3rucg1RMBvqSmSACJf9nKVwOhIa7zRUA8B6EpuLm3ybuOfDXSn2eu/fZkje2cbD+SOEertZOr4RnuK6J8Lc0OYe/zGcdtAFtvkV4XmBhY9HnJl3Pf4j2TAc/BePJ53q1EBukPVG0s2Ca/ypBFS5E96QrYC5qExGAE="
+    },
+    {
+      "type": "text",
+      "text": "No, esa captura por sí sola no alcanza. Una captura es fácil de editar o fabricar, no muestra de forma verificable su origen ni su fecha, y no permite reconstruir el contexto de la conversación. Como la contraparte la niega, la carga de autenticarla recae en quien la presenta.\n\nPara darle valor probatorio, conviene aportar un medio que respalde su autenticidad: una pericia informática sobre el dispositivo original, un acta notarial que constate el contenido en el teléfono o la cuenta, el historial exportado desde la plataforma, o un requerimiento de informes al proveedor del servicio. Sin eso, el juez probablemente la valore como indicio débil o la desestime.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 489,
+    "output_tokens_details": {
+      "thinking_tokens": 236
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

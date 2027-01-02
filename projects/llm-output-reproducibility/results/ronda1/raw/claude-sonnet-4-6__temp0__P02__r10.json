@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cide2mLW7NhWPixQyyieZ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Cuento 10 días hábiles comenzando el lunes 3 de marzo (día 1):\n\n- Día 1: lunes 3/3\n- Día 2: martes 4/3\n- Día 3: miércoles 5/3\n- Día 4: jueves 6/3\n- Día 5: viernes 7/3\n- (sábado 8 y domingo 9 no cuentan)\n- Día 6: lunes 10/3\n- Día 7: martes 11/3\n- Día 8: miércoles 12/3\n- Día 9: jueves 13/3\n- Día 10: viernes 14/3\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 191,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

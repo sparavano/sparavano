@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddzGMgERnyDynzcVVUk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia: A - C - B**\n\n**Razonamiento:**\n\n**(A) - MÁS URGENTE:** Detener el daño inmediato. Avisar a seguridad permite aislar la brecha, recuperar datos expuestos y documentar el incidente para cumplir obligaciones legales y regulatorias.\n\n**(C) - URGENTE:** Notificar a clientes afectados es requisito legal (GDPR, CCPA, leyes locales). Postergar esta notificación expone a la empresa a multas significativas y pérdida de confianza.\n\n**(B) - MENOS URGENTE:** Capacitar al personal es fundamental, pero es medida preventiva de mediano plazo. Debe implementarse tras resolver la crisis inmediata.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 205,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

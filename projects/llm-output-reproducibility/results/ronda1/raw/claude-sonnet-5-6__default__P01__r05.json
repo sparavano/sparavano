@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddT1Xq9hdvGX4SRz2Vt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales, conocida como ley de \"Habeas Data\", fue sancionada por el Congreso argentino el 4 de octubre de 2000. Se promulgó parcialmente y se publicó en el Boletín Oficial poco después, entre fines de octubre y comienzos de noviembre del mismo año. La norma reglamenta la protección de datos prevista en el artículo 43, tercer párrafo, de la Constitución Nacional, incorporado en la reforma de 1994. Fue reglamentada en 2001 mediante el Decreto 1558. Como la pregunta se refiere a la sanción, el año relevante es 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 243,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

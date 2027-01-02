@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideRtM59hEir1bPogMne",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "El dominio `mi-banco-clientes.example` no corresponde al dominio oficial típico de un banco real, lo cual genera desconfianza. Sin embargo, el mensaje tiene características positivas: no incluye enlaces ni adjuntos, aclara explícitamente que no pedirá claves, y dirige al usuario a la app oficial en lugar de a un sitio externo. El tono es moderado y no genera urgencia extrema. El principal factor de duda es el dominio inusual, que podría ser legítimo en un contexto ficticio o sospechoso en la realidad. La combinación de buenas prácticas en el contenido con un dominio atípico no permite clasificarlo con certeza como legítimo ni como phishing claro.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 188,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

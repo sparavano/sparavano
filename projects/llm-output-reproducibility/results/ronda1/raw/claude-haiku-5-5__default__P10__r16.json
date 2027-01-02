@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSWaJJgHhdUu4Jhr6V",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDI25chzNBLOli6LZDxoMbn6Ka8i9VtDZfaN1IjBL6wRw4NlZVoTpnuthcOAz+l72WHQ+RYKtUQxyuXY+DqsmvWp0N4VWDeF1o02tkHEq+wZ4Q8cSqyn97IQLGpaSyvatCJQ909eQ3GWwGITkvpm3zN2r5FpJth5ryQUaAaY9LEmDivaX03bXesjeWc0UNlIyBxpWwXf5D/x4r76nTIxozIeKgAeruLojpVokmxJvYbYgSE6Eu0YiTkY215rUbMds9KK1+MWT6xFo+8tPqOLhDZnp0fg7q0d0deD+OiLH00C6rj8Yn7h0os1qAzXdpWXkn28e/ONuXkW2d2DP9UVEBla4JtCJVDIH2fMZzNFh5Dx4urXChsudQj+s71clB6HORQ6yZP4YRYVi7e6HavXMtBjjllXVt5wJN13pt/z/i0lyUWrwMNSvCk8GW9P86JP1XVVRlffkPN6nYsQPLiYArklCLVLS+W4QcLGbofdWE+v+B18SidFP/bfc6XRkywk5gc1iRjLxjCVRC4+/lfeheKvMMuKAE0Zudb24XxPB2hr6njeDkz9U7e0zWRdM8civtnZ+YfvBaYqfNTaCQ+jIh6qFPIztYG1Wn9CXd6Tu2kehIbDNvduw7F4DepAzT5k1ecz5572tvojkb/j3DT5tt61MW+2KM8fj1hLxcuorBj44JZ1GSBIv2kDWF6NeQL8EHWj44x1YtMFvZokwx5W+Rf6HkidEI6NmTF4XjjP/Wdj6DlJTyQe2N0/hPzyuIA7J4tlQ7uxDuXBNw+uPiJCYajotPQL0iw6xuAtrbO63VG+YkODf3bsQhh/v7KV4MOa/Ko44lHXsP4rrwiiD/PNS+aTNlUV01bedb4kY5hAtITxZLp/Uwiup1g26Uqw4VFkFhNG08CQoljnCGUWOMdeY4DV4r0f7AHJe3UvOsGtufE5cv3YlUv4eW+2DuoIEIJZaqiAZA0FvxJaCLoCIcpZYMnNHZqQKRK7OGzqSDQhYAbk5lI376SQLMI/ku2iN84/YTV6iCMs2Y/UIymg2CLft9gT0fXDqvqkwIX984XrT13bcIvXkAfc+TSt3pmO/rav3KbFF+i8WHgQRqf4oap6eNGqZQR/sV56FDmzIKx0ntuhiXiqsLg5FAjiZTWWk2mwaXwsLBzTI8jNUop5dVgZ4iai/szkCZEsBZjjhBJ9BeRgvICkz83r0X22khpTeA2OC8rtNIen0CWiK/4zCxbMD3XZvPqiUPRhx72EdiZDKCypAUFhGkGrEBQXh+Ns0EocoZkxIhuxYX3zgdqgYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**. Avisar al área de seguridad y registrar el incidente permite contener la fuga, por ejemplo pidiendo al proveedor del chatbot que elimine los datos, revocando accesos y entendiendo qué información salió.\n\n**C** va en segundo lugar. Evaluar la notificación requiere conocer el alcance del incidente, que depende del registro hecho en A. Además, muchas normativas de protección de datos fijan plazos breves para notificar, así que conviene empezar pronto.\n\n**B** es la menos urgente en este momento. La capacitación es necesaria para prevenir que vuelva a ocurrir, pero no contiene el daño actual.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 383,
+    "output_tokens_details": {
+      "thinking_tokens": 136
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

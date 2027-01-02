@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddNaJv4aB6p44G3d4vq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **B**. En un estudio jurídico, el riesgo principal es que datos confidenciales de clientes terminen en sistemas que los retienen o los usan para entrenar modelos, y la versión empresarial reduce ese riesgo de inmediato, sin depender de que cada abogado cumpla una regla.\n\nAdemás, sin una herramienta aprobada, una política (A) es difícil de cumplir, porque la gente recurre a cuentas personales gratuitas. Y la capacitación (C) sirve más cuando ya existe un entorno definido sobre el que trabajar.\n\nIgual, A es barata y puede redactarse en pocos días, así que conviene hacerla en cuanto B esté contratada. Y si el equipo ya usa herramientas gratuitas con clientes, el orden podría camb"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 428
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

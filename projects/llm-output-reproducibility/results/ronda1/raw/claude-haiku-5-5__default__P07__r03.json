@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddNJPi1GqmLXXL5ji8x",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **(A) la política interna de uso**.\n\nAntes de elegir herramienta o capacitar, el estudio necesita definir qué datos de clientes pueden ingresar en una IA, qué tipos de tareas están permitidas, qué cuentas se pueden usar y quién revisa las citas jurídicas que genere un modelo. Sin esas reglas, una versión empresarial (B) puede quedar subutilizada o usarse igual con cuentas personales, y dos horas de capacitación (C) enseñan técnicas sin fijar límites.\n\nLa política es la opción más barata, se puede redactar en pocas semanas y sirve de base para decidir después B y C. Su debilidad es que depende de que se cumpla, así"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 455
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

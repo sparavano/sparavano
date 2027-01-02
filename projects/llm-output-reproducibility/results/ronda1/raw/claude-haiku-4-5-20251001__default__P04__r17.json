@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddsayQitXdG82cVzqsA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Este correo presenta características que sugieren legitimidad:\n\n1. **Dominio plausible**: \"mi-banco-clientes.example\" parece un dominio bancario oficial\n2. **Redacción profesional**: Tono formal y coherente\n3. **Sin enlaces ni adjuntos**: No intenta redirigir a sitios externos\n4. **Advertencia de seguridad**: Aclara explícitamente que no pedirán claves por correo\n5. **Instrucción segura**: Dirige a la app oficial, no a enlaces externos\n6. **Lógica coherente**: Justificación normativa creíble\n\nSin embargo, no se puede verificar si \"mi-banco-clientes.example\" es realmente el dominio del banco. Un correo legítimo debería provenir de un dominio oficial verificable.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 211,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

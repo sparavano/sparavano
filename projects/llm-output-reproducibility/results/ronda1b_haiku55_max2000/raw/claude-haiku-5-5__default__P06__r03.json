@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiderioncJoUnzugfZKG3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4AgKEAgkGAI4AUIIdGhpbmtpbmcSDNcrQxtufx4n4sl9ABoMJ0LEKAZqOG8umJYGIjAvJMYhV/rySAzaz7tzwlhpJz5qXSLYcgxBoN6EwA9joO1U9sB09HMmwxSadxBLVvwq/QdFhOMCxLgbttx+YFk/vSljafV/7vQtxPYN5kwCiJnAcjJ649WM7NlicCznhilNaam86ZQpyOc/UIOygaByR0N/smAe/lc0GGaBCFICPdCLmnQVEj5g5GXPlg0vwlUNal1Sx3Ia0Yt8WhIlXRArn1sXaa7KeU+sB15QVBcbuZ/HgTobTOrmMp4MijL3SsACNqGNRWU+O0TAN1pWkqVlz3/5ketZ7UU2mvAdRaKDczzXwBcclQ0HDlu1DQFfUoZmfkIr0OHjk8kkUk+M33+rrFZkqnJaeOAnay06iaf4J6JgiWQXdNE3rsBjgcE0sMpYK+zOgcYxoU7G785RfIRLIjx33RJCQTE8FvkLWTClVPg8hoL8WFJWcIfhwGAyFTVzyQ2zRaynwWcADzBztBhjUW4BQ5qDztKo1CFrRjHWM4Bm5/zB+yMRDCSCnWb2/WxN8BO65zgjJmfH6tO2RzOJGlXHhjXHKbG/BNcTmmgc7lfxsr7/ynUIz/7vEKhe0Ts9mazA0Z9IqTXoQ/53pq3eSiLuE0L0EmC9x7aPhuSZ21TEj7gJFG1zhIf7O/kpThC+fshbBlE8bOm18CMwTUyCjEPyjQPoC8uXAY+4KXWMIQZ92ZgTumJTVkYtMNRicYdDP6qkvkIVCT84pVndpw1DJ2dbOLoCdj7btVFwf8Ow7UA4137ERjfzksod8CzSQZ1KK4jYbvvkV54zI7HYIjVm7u4WHEeahrtqOw2CkvhAbFIg+ebCz3GCNbKyND6RQFapr73Pgrup19MoDS2g6wykgcIEt3QnK1CyRr2diLrfftj5pdvsonagFtHlDpRtp5xMJ0Mtl0EqRY+JU/bKWdQWa8TPu2rCJPkUytRXLwNZS9szbS/Y5Mj4TO+PnkVEv2oJ+csRJBLHQbJ11uYQjBTYQBVGDR9bEvgX9jYNKap9k+FhLo2iZO8Yuzkm3cZvBWFeWs/2bBKiMS5XQw3MAK7H8prYV5e5hG74105dJ0M/8Wd4GxTMbDOrsLsMzyuKM+RBJxh+fY3OkKbowkFx8iLvcbRNM5IVPkhspEltCDoUqyS+4K6imINtsh7M1QbY1jKmb4VGVHbGrcIIDzl0J3fidCckFXN3SxtSc1KVFkCT3fDFntO7/qpk8+H2854fuffd+O+0GoBPXLyGogPZUrGQhS1ag9XT10BTUKsLYE4M/H29g3DZHWJ8sMGh4WzuHB64GQcHxawPQduUkBAyBadAaXL0RhF1Moqau4BnT32ifudxBNfdC544KInAU62pk8xrAajg6gu+L0WgGRdeHMPRArHKHEdRa2C4hrhuhnzxywqshTlffusrkA8uC5blntafXxuT3OhurSwoAOX6bDKQGAE="
+    },
+    {
+      "type": "text",
+      "text": "Asigno riesgo bajo-moderado. Los borradores son contenido de bajo impacto y una persona los revisa antes de enviarlos, lo que limita la mayoría de los daños. Los riesgos principales son respuestas con datos inventados, tono inadecuado, filtración de datos personales de los vecinos y el \"sesgo de automatización\", es decir, que el revisor apruebe sin leer con atención. Estos riesgos se mitigan con protocolos de revisión, plantillas, registro de cambios y protección de datos. Como el impacto potencial es limitado y hay control humano, no llega a un nivel alto.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 412,
+    "output_tokens_details": {
+      "thinking_tokens": 189
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

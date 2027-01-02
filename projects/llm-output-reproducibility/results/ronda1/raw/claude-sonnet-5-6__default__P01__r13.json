@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddTKKf4cDDMNbdFW6RR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación Argentina el 4 de octubre de 2000 y promulgada parcialmente el 30 de octubre del mismo año. Se publicó en el Boletín Oficial el 2 de noviembre de 2000. La norma regula el tratamiento de datos personales en archivos, registros y bancos de datos, y desarrolla la acción de habeas data prevista en el artículo 43 de la Constitución Nacional. Posteriormente fue reglamentada por el Decreto 1558/2001, que no debe confundirse con el año de sanción de la ley.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 235,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

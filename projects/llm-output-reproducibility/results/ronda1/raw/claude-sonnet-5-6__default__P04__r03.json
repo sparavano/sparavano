@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddWMvFqQq4e4cJXe2Eb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4QcKEAgkGAI4AUIIdGhpbmtpbmcSDIrfLXS+dgxlkx1oXxoMxo4MpNTWn/p5ukbwIjD4qTwV8tVxaALMNx/EOnfuBSEjksSInczuD+OUOf5JX7wXSJlrEPNHjngHyEzTQzoq/gb7bgd/I1og7ei2OF1MtFWOVZFqjgvDcWTy7c03h2GCOVVTvXyX2nGCqf8jGTSM+vSKE/XNNsl2ktWtx0nw1h0NloWX/6Z8jPYH5j9SwmHyeIXAjEUiZnk/kYsLh05Tk4Wx7xswuGtcF9fwVHbqaSXzkzza8F2ch2A/gXxu96viZBSjaw/1AwuCnef6EV+vzhKyvClu7vwZ3cJSNxJyzf65MjpH5l8vCQyk1z/DljxLATVgsbV3zH9qjhcGzQb4uwE+GEMinUjq3UpVR3Xdo6Ie7rc+r/MoaEphWL4XGsfZ9T840peqic5iyLNou/u/Osr2odvOI2omSG0x9pZk39jiYJpy/sveL7CttB+vvXOR1qK5Q5/elstnwG/qLtRc9j0AvJY9hYHvWNj2FM0eEvZFJtuXDM8XDxo40m69Q3AOWUc4a+qQvLQ8jhbCM4jyQpS6xpHZua0TDKIH+U+taXLMv1LHVoIoi82xrtZ5gIHb0aNOlQ345tGRmvsNTI2NvwUfCw9d4iA4KPBmMj9sD5eXKP/WCYR3zHg/NpxZ/pJGP5oEFuDY5B5or05y3YQks85/lkbzUfVI6gImG1rYIE+CeN9oGzIYK+HK+3rTHgnVu7ZZIFRw8L/abqBog0ieu8xr39R7gy95cwBU8RrIblVQnu5qukGAhaCwA5S/d/V/Z9P58b5RHls1BDhttqAmnEKlmDM2zagnTxiK7meTnmD98MHYhEEbV1rIob5/oAAqC3egVqPylvB5BybasCkaH93J4mymNm//1th+pc055dowDKJphl6btXyuAJSwe+F2xRMaZex6b8H0gfALuQa8CfrRKPxwNOMx6v+06INSPMRjr7jFlVzsIvKuEYKeE3rJhOfYW5xrkzhY2iUxuAc8rWOIK/yIbH+E2713JRK6+GSrCKMlAKgHJdST+6GbEP6tlN0XY3MTDpzQhqny3TtIucfGPIHqgP73v5u6Pw84UimmY9C914/cZMKvX5Vsfr+q9LESIGBSlb0Rie55H2iUA+iHTtVgcIqq7nvrSuBgZAAuZ2Rx8086Y8TDcBKFu0QcSGhVdcI6fIAmFvSeJMf98jBjM7U7gRwGKOYtpLdX+YzublX7wpoDHQWtzFts3gBf747rvqlN6sErKzAbVq8IIWh/Da/CvyZJTbgHMGqE0XvVq97RvrtZuaDcdd8qYLUYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El contenido no presenta las señales típicas de phishing: no pide claves ni datos por correo, no trae enlaces ni adjuntos, no amenaza ni apura, y remite a la app oficial. Sin embargo, no se puede confirmar que el dominio \"mi-banco-clientes.example\" pertenezca al banco; los dominios con palabras añadidas como \"clientes\" a veces se usan para suplantar. Tampoco hay datos de autenticación (SPF, DKIM, DMARC) ni se identifica al banco o al destinatario. El riesgo inmediato es bajo, pero la autenticidad queda sin verificar. Conviene entrar a la app por la vía habitual, no responder al correo y, ante dudas, comparar el dominio con el oficial o consultar al banco.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 446,
+    "output_tokens_details": {
+      "thinking_tokens": 163
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

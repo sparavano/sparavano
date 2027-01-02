@@ -1,0 +1,24 @@
+{
+  "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-6",
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "conditions": [
+    {
+      "id": "temp0",
+      "temperature": 0,
+      "descripcion": "temperature = 0 (lo más determinista que permite la API)"
+    },
+    {
+      "id": "default",
+      "temperature": null,
+      "descripcion": "sin parámetro temperature (valor por defecto de la API)"
+    }
+  ],
+  "repetitions": 20,
+  "max_tokens": 700,
+  "api_url": "https://api.anthropic.com/v1/messages",
+  "anthropic_version": "2023-06-01"
+}

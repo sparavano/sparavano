@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddbqDDdv88tCpGgb3Jm",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnwkKEAgkGAI4AUIIdGhpbmtpbmcSDA0QKzvcbEFNhs94GhoM+lklnITUyjNmILdeIjAqNSoYoj8sztJreHKbXXqEJE+69EfKok+7A0ZFSMRTo2Fu4gg5pKz/GFPnpe+QzngqvAgaFAD4iep1kufVa7VKM3xLDiK3BOCKAzkw6O328KRtsNyK96RUd+Z1YGUeGdJ4/s3J0bLSLnWKfp3t0mNnUzXU3ZbDQ/E/QpVWis5CSWg1ITmCRqtpuoZc76igqBmLYOS9no9lr4NevX90cq4/2psDl4lATtBZAMBcaRYdBtBcVk0byuSZy1hfddV+qdwyzP2+9vB0L3Ddseu5QyPkxcHAWGyKt93vXgZoYbaDarD08rx1ateF7oZJd+2ZlxwShhoqkCcWlc6QfQ4WiVMe1/wmYBQfGHm7I75+lTUMK1/TlgoQXViaJewsXZw5OF/6b6E5aN38eeS2i0B0R0a+RkA2mwqLINawEsNvOa6MRQFSWtOUQ4BIOvf/OEIr6y4bp4UkI+zWic46R6cDYfRd3kmVSQGHqPFS1r/WIAlNL+vTcojljE0O9Fi/I5BMMn4AXgtyeRCR19ahIF/C63bp5E+eLBnrPEj5sf7ZNROw2ZfgKQp5IpxAHPniEUbgD56RAqReri14ppmiA5fUHZej+DbrTrKW545Ab6XreIvzXKxqJ6ol03G5ZzXb4KVr9UgtkM8uKxsn3RNXuXne5402w+m4+VmMi3KmLYIHbLTiFx3o2TCKAfMOniL8CXXL0uDa6mkVOIdJN2iDN+HKcIdyIj3Es/EluL1DqbRVG/ODPeRNAd+UTnKH9XJAYHqg+6Om7yuZhP4GzB2hZUirJ78vBkooerx6t/oCG1CpyzGSOaSjqXuHlrZw+SVDA6uNUeq95Yi7MvKbx099+6yqKmqYQuFNAtDSzDBo56WCQvXsMPGaZ9LLC8b9JT03X8p2EsS1CR7xuiDtiNtwE5NGM4SeWOKpGbpFsSq1ApLaVW8Tye7cZOOE3gHK+TbByX9zHPPHRkHWgZO2zOxQFtqmSmdJrjYmueZ/H2b7oxHzHGLukY4p4ywPWvGy5Gsstni0rBQT9gG3URxMW2/rfLnD3r0r1CtUWb8u4eOWyfMz9nPqclXZESmWx4ihVCE+ZDsK4a6BuJfZRgC304bNj1+/u2M3XCDBesaDZmMihCghLyF00tInUSY+IVPd/zfTu4nf0/NmhJ9R7lOf4EKYrb0sQuddWcIMyneoVPzqbs/ccuXik5/JEePCRj38h4vIOwqWKyYEZKCPvY/6zcM830VdbYqcQQuLQ1ychHwGGSYoHZkkzace/5N/0S+dw9Wtz/13DV8Z4or9QaGJrjIDX3mE0JZPTTRt9LJCnPjUDSUfutqQ8dzLCldGPQ1Q658HvLTEl9t/YyClQOkkWcxNy0mrseoTmdhaacjdr40e9Ti40pYJ3vagSu5EgvLcPtVG7t6nzasj2iGAr7Cwu0Up/XFo/YgGheCMCOZV+RLvtYTIc29tz9ojMV1FWdDm9qTbqVtYAQgtPuQSb3X+eILH8+oxhHJD1ShkUGCluPioir2sJ0XLGAE="
+    },
+    {
+      "type": "text",
+      "text": "En principio, no. Una captura es una reproducción fácilmente editable (incluso desde el inspector del navegador) y, sin exportación, hash ni metadatos, no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraria, quien la ofrece debe acreditar su autenticidad. Bajo la sana crítica puede valer como indicio, pero un indicio aislado y controvertido difícilmente baste.\n\nLa solución podría cambiar con elementos adicionales: pericia informática sobre el dispositivo o la cuenta, registros del proveedor, testigos, o una negativa injustificada a exhibir logs por quien los controla (cargas probatorias dinámicas, según la jurisdicción). Pero en tu hipótesis no hay nada de eso. Además, probar que el chatbot dijo algo no demuestra que fuera cierto ni a quién obliga.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 511,
+    "output_tokens_details": {
+      "thinking_tokens": 196
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddxgs1gkd42FSJjiT9a",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin respaldos técnicos (exportación, hash, certificación) presenta graves problemas de autenticidad y fiabilidad probatoria. \n\nEs fácilmente manipulable, no acredita la integridad del contenido original y carece de cadena de custodia. Sin corroboración adicional (registros del servidor, logs de la plataforma, testigos), un juez difícilmente podría darle valor probatorio suficiente.\n\nLa carga de la prueba recae en quien la presenta. La negación de la otra parte, sumada a la ausencia de elementos validadores, genera dudas razonables insalvables sobre la veracidad de lo capturado.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 177,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

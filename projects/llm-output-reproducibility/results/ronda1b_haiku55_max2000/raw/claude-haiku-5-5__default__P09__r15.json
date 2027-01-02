@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevyFJpBhtmn78inxLm",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4hEKEAgkGAI4AUIIdGhpbmtpbmcSDP/2quZDGDg03sxW0hoMH7LRVwVg9xusddEWIjAmwmGhZQ8OAEml7+Duid+KFIYCHsdbMLoHzoeULJXSnw5Eg87sZkRCpQmjBpC8tXkq/xDXfMxhqn3+c1Cb8JOrpkwLiytVRPqAidiH0zUJsNbCNEJu4tsjADo2E/S+ADBuF8erLX+9tovcwjpibxXtt4hZo+ZQVfyuvNYOVzpgmhtdNpmEXop8fyYsFghk2Q8X++Ef6APn0JTG3dLGXt0eaUREfAeTjGVj3vbicbszhzIRxMhhEOoaWJCtxOqlaTX/h+fHJUUfV7twOcnX9MprW5gtFX/MJ/hgahMFDQaIMEXihxtXnD433hOpsKmwmjvWIveNygejtGuIDow6Yk3isi2u0y8gooQnkhXU2AX8g/S2dTL0p6MNnLquIlV9tAOCQKsvtdGc1hypI3ynqpLcrrjv7z9tLTh/RsddAJ46k/yAjySB08VHVaTeNx48MNTcdxQzfLpCuazLNguRAVSyj/bbsssgAjAHlrwmxdBiaeykRU0Chkbcry4dyv+YjiiTSSI+oq0RVdjs0rtEHT4raibykFj1nrUgco18D4x/7SOYEEQBrglAwhMRqQG9aWBDNOYLI9gBIipCzEQj4Zre86EMAzfm29Fm3lgGyhou1LBiWsdVliE9qsXvA58RkdLi9JrO+bND17/KpzOiEPd9KKh6AzU0XXV2l5mu9fQWHwmv1lE83qZ8BbbdNGGu55LZ/9jkU+mz8qkecd/HcHHNMqUXhCPJ0UPx37COKF8dnZM+L3B1PjR7PyN3a+yq2lwhOEKRHglSPDG2RkQpoQuLGFMqws311NvGDIo5Ph8ymxcC1rHYd3Vbt09sA6EcMcoY6JcVeT5aHKRbuu6nTVaETTCva/yDdCko87wgnL24IwXj01QDjVTcvTotCWZ+ZAGKFiYKeIC34KDBEvzX0909nQNG6JWGPDRSzvLBZYqn/CodJ+uXNvt8AASqXl2bwqhKjLo5RVQaLurKZKwNzv+/uweOUnSQ/h5OHEVfAWmz6AstNj4CNOZkOaR9VP/NH6z5u5qcMGk4ZzcXr56l+HNML5zHsscGEjI+QYJtyN4vcnJnme/NsHF9p8yLhw0jf4+j4BRGEEf/4cIaTnQmWoNT/18f0ZYK84MrT5FcJYBuzzIpu2qZZs/CqQX5rWKASxxfmgT4amjdcoxVsghm7oB1pAsHCicrFJPMkMDwl9e2yPvi27zgY2rvjQ9UKJhBsvnVLgUlrcjMngtsnRy8GohIVa7K6AOqiJ+whjiVGHl1wkyV4CcnuLEuUfQm2IceixhvDOFkeawCq/p6CWY7hr6kAVGsLISffWAqebE6dAbgHIglNlKCvHhlwQdMRcjJUXr4UzkAllwQ6VIa+giTVrCjDGncu3CXOnxWz2WqDxmQuZNnm0k/Jlfc8w8La9yUY0q3ck/mzf3w0ptWZzTQHZMQGJS0wVcV9Km+vbMiHQ7n9k6rTmTIFWbDW/mBx9C8ykB726XQGxrQqXMFRXgVfYuEG9RYIKKOCSf02KVNENdnufenjRKafcFFvdq1wboItMnynEpwqgQXKyY5qUzwYmMNeWYSkogGg912hlR7c66wLKsda2XpegZAqsynHrY4EFg5Q8XreNDSffPG6EoLOUSOEHWGh/x5bfN5KYXtScZWKXePaApS84AbIrCmh+dr/cuu6FoQaMEMQoPLIunzw3fEIZS8rWSMroyu3OUN/d1GANzybOzMGLa7O/KXpWbQpFpdvgQdJGe4tIeBv0dFti+T8ZTgVW33zE9AiQgAOki8QlymZ7Bre5cVmkQZa6K5UmOYmAzZtbsbsrCJpIpsw8QdPJhpCD3N360oEh6RzbMeDAjiTnQqFK5/Iy+9xN8J7jCUZPfp0xpAgUp8QGgFldNKFcuEYVoeHuNyvnmj1ZHOGHLiixwOc4seNkMI+yC/ntRS9rxfRI2ZrRvNgmLJxHVo4sPfLPpHHFH/gg1J4gB34DCSrAfZZ+C9+M/8pQSOyS3vIKkEz26Cj+DAS3xeYpHWrn3bHcFi9wXTI8uFu2M7g8GKN6OTZ+EK+ORz0IBlXuLYEGqj8bzqw36lgXcr/fhz3RVi28GrgRVTi+fwoyRm3QBMVbexHRlONHfIvTMeyDP9chtF/UDOceRzaoTYvugxVZ98SJfn0dpV7pnsQbWp+3p6IsaeHOOTI4HGHTDNE5Pwz65sfkCf7fv56fytUnwLV8xvBoH/ogYxkFwa/TyMVpOgx6FzeU1ruD6QDFh2ENbiqwBhtOvKbzWyvtPi0F7O2jVuUoLw+9WaSDJxsKDZP6fOU8ndNfHgty5q0QqAwZuwHEwF/Vnzfw77Zsc4yQdk8OsaDIpjwSGLkVDXc32nBaWlpOoas0UiACT9gWflM68JgpbyZUm8+Wxbe2+fzvJ3oWXv58+xKKSFhdi/YRAzYnNWn+0dsW0rsOc1XgUMnUSeLs79ikIRzsoP8zr5iiSlXuz/3Emwcu62M70r7bYF1i3qIzQCQYMYi4hAUSUauQjqfwBoTaCDX7dIbNOwHokuxesivLLW/4ukglSxFf9R3GsQYWb58DQFfWlvbVJx0Vx+rUVfLg4dweJhV9wLa0h8UhkaEXjn1z5I73Gt+7JKyPwLGp+i3fxmrzc82/zZFlOs6Ic6WmUXR8Yk+zBXpyAui6GTH76Wnn9T8p9FWMkG1j3DbRxsMxvCBjnn5bxpP6uuaQvOvsLxLx/hGfHdZvAul/Z7l6tarZY5CYps4I14R9mIjatD1J/pobse6l0J6MYZX8yNgK3i+E5XQo7vcnnHlr60QCReY+DdgKLU56qvbo/HHlf1ZqQ9854vouyEGHRwe+Uyhgj3bsVvniebNwjYZJakBtxSRhdTel/f01jl94xtcuqjHZ1JhfnWbLvJU0/BHFqUe9m5CZoKvri1uoySZvuHxCabCih78Fl+mtJATAEwdiV+o9PAzQ6RedAaKnmxRnzbABnjNIqHD7EkH6Fe3CAYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, esa captura por sí sola no alcanza para tener por probado lo que dijo el chatbot. Es una reproducción fácilmente editable, no acredita su origen ni su fecha, y como la otra parte niega que la conversación haya existido, quien la presenta debe autenticarla. Sin exportación, hash ni metadatos, no hay forma técnica de verificar que el contenido coincida con lo que generó el sistema. Para sostenerla harían falta medios complementarios, como una pericia informática sobre el dispositivo o la cuenta, un acta notarial de constatación, un requerimiento judicial a la empresa que opera el chatbot para que exhiba sus registros, o testigos que hayan visto la conversación. Sin eso, el juez probablemente la valorará como un indicio débil y no como prueba suficiente de su contenido.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 905,
+    "output_tokens_details": {
+      "thinking_tokens": 609
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddR2fjoJatMUKWdbEGe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSqwgKEAgkGAI4AUIIdGhpbmtpbmcSDFlICfHIYMh7vHbTTRoMLxMBSyHynuWQIixGIjCLMgiS+MrGLxpqrO1HLAtDn61zlem9eXNMGwZD7pE/V5/Ue88kF9/jfJnRnMxTc9oqyAeRMPhpwiaZBOGplw+U7NC6484YG5+5h/Wi6r8szM4ILFhuEUEcE/VGs3xw3hsLIDPCOyHpu+Vck2tlDVp8h1HuB7klb5utJSwFV2/jmlWnZU6za+GiztpVy8hiLrPqgRrXyEyxL3I9wH/atVMfzun0j4FogZ/CjvxaNdBFPdyKHskoAyN9kLxAsR0TdGpj9Zm/6Tea2i5VrWiXtghcJDVwSC2/GFI0im3OVRApC209lBRhSAVW6Cx8Zr1eyBG1Vcbxk5Pgxgbr9Q45IcQTC0DXgB7Ktcn8LKpH8d0qSKwemSAX/hb5SSgh2jI3BoT6xsC3+6NAhQn1/SorcyS2RnlE1qr1hpe60HvbYkBRoxO6ROiNGRBD53rWCwwiAODXAkEZtX60JVT9Mq//SEl8P3ICv62zpc/nNYHLwbu9EfS0vw0WSWde3TNKbICWaDiOCGz2wlFlj7QcPZGzeE0bRkUnU7ju0/h1kH8lnMgIr3QdT/oIdxzsCw4ttSjhWF/FDYFKjGEHCbZWySFUsNEcqAf7E7nK3hqYvRJ/bPGKZzgdRx+bcKbTJgwIneeGGgL//8k3JYUDibs3ONQ7HAXPcIQ4cy9RmxGay0L+MyfRGReIgyDDRIgIaXdJg0982HWNmB/X4+5Kf+JhOIAVX4nznUIdL0LLtk4fSgwi2xoljIEm/EHDE52i76iw6l+P7DWbQoEzfUA1ZNnaCenYCvf32A7A6tCcA4KcxmD/x/Nmd9t/qhcfq35xNPDlllZBqMqHqzQYD46yhSvPIrg+EFn/QEBgQ9wJiMNGT8XXdJPSr991BE5/w0LlvpGpHzF1AVAnwo2sJG70l8V6PQ99enmjt5J7M90thjwi60mu3/+PSb6wKeTq+lIV7W+xyqjdbt7PoleIcZz5lThVdAKo1oF4JP0UhvFQTQdFKnM51OM3N8+Rtju1yiyzNapNjLVFTN00vF/YVVpYV7BrthoNKSTaw4krXFbLC8YVlRNBQyfvEQsagNuSVS87GIzs1z15vANJy4jadzY9z+mgX7nXNGhdBlVoY71xIgRcXyAnCJUJAIfGJckNIzxw6dgIEHx479EcKaBHnAiF9WPOtHdfN5REgxV8biRGsbOIi5nK8LbwXvEANWm0g7444Ek01NTkkAUyc88fwkCkZtwn3+4MVEtgdsFNS569g8XKqdSBosEmCIin7PDkVZsQRJOP7DtWUQfepzGwMVTGrUsJxCXKUbpROc+A1+Vf0ARGWVyp+UTddLK9zrkzEaQDSaIAYYfQM92yDLPXEVkuoRKovBgB"
+    },
+    {
+      "type": "text",
+      "text": "No. Una captura sin respaldo no alcanza por sí sola para tener por probado lo que dijo el chatbot. Es una reproducción fácil de alterar, y la parte contraria la negó expresamente, por lo que corresponde acreditar su autenticidad. Para eso sirven una pericia informática que analice metadatos y el dispositivo, un acta notarial que constate la conversación, o un requerimiento de exhibición de registros a la empresa que opera el chatbot. Además, aunque se probara que el texto apareció en pantalla, queda otra cuestión: si ese contenido es atribuible a la demandada y qué valor jurídico tiene. Sin esos elementos, el juez difícilmente la tenga por acreditada.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 423,
+    "output_tokens_details": {
+      "thinking_tokens": 163
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddQipCBcBoawkmgjyTt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSghIKEAgkGAI4AUIIdGhpbmtpbmcSDGBE4w5rJTie6nw92xoM3ViCUksY/mFpx656IjCKvRfhyHQpEjRE3DabE+dE4DalbMTtIC5vH/3LS7xX/jrGRio+nAETmoB+tmgzjUkqnxEXTw4Usgu4dc3SjKCASdRrodtyoKB7/A3KkvpVC7PrMgZHRQ7nAp87ZQTuC4skmGKgiusz0IsYcp5aEvCu7o6BK6ThnHqf9ZyvZiA+0WwuYL02X+g3NhadgnBb6FD1LEhH3wELi8n14unq5BMWUIPGxeBp/ob8i5jo5fohtoZtDIt2RC+NaeKR4AwA5fAFMIcQTu8oY7pX/68S7bEUTYPOSd6fubIZhV8zAi6sSMowA8NHUGoMMbe3J08VZHPmJTm0todf607+OQSViIVoo5tWF/dJifxNdwEKaTlvihx8v7PY0b7QS9tE0L8ZEcjvnlOtSu4QINUJtEd46FeSHGuDVmhnxQX4Az89l2AOiMmSfHn9SU/4BM3l6o6H+4S4DtUMVzz37th0g5Tkvu7Q7GX+3C7mwfy5xljQFbWphvoUtByI8YRt3dDhdlVteNymoiUz+rRLxgkxf6rbRpk6z1/xVz8gEuW586jw3ho5R4DYDC5313cnfNJLBPvusyjFF/vpR+KhPnQ3m+/vk/xyt24VOXnwtLMaHQlC4k8O/DGUzq/JSRkqbJ59xrJjqZwj4j7Rv7MBTpeGjXjEEYKYxrSpiehZ4KF6ZQpnp2F+SPfSIh+mBNc4dcCXK8LLF5sXaorTPfODsFbGzYGeBvZLYt2IxKes2m7/mmcVxYS6wddT2jnd1p+XRLJeE0uawdF4aBtnaKYahjnhgap12f88LA5o9iMD62pVmLx5nWGm4xZ94elNIG6ykGr6e0nP+JuDxvqIGlHckyHozUvCKNQY0JH4a3wAT5xJ4Y6Ptturmv5zkoim6DuOXaJnpumczoRnpAFUh/SPwZKmMz/fWE/+peVZGuvimFv7ZorFpJ5gqbiUEHmWypomNoEcZysL2nfZqYD8TjZ31AR3rwvgC/BG+nIOT1GkoSIkJw4Dg60e47AofFWELg/O1Sk6oPzDrguwlAD9thUUqFG78CpiClgPmJ4LcOv0PhVwzgIRZ30h+aunQT5LnfWsPV16dZ+brtTcxur72WJOOdqpEbGogdKgKD9ro3Bwozg/gwqvLt4o06/ZbNw1LAeTmWNfi+fpuOlGCUCmKitZKSCBL1rvRSzwus3PXz7JREXdYaNE3FFt4kjMCkyaCzpI3XfW2bvLhWdX0+EGI/Algxgq6YkQzFW0BXNpef9bLMaOQYrPxD9Niw1m/9jFe8MySG2vGQ5hKmNMmfYVGcfM0PMvj77t4gpyzg/7kM6bfHu6WaRJAC6pmJtKpZWwauoYaUkFrjg5BeBoyBcJNjW711PGMV6t+HelFenyyf3teoTXvbztB0B/UNYPKdDnZFp54lAy/SlZxhsd/1xdIkuqQvyx5rR/UsGkqwnMjo5Z3ax3fZ6PVlZLp0k5MdtGwZnk5I40bH8qQm+wJ3OYJskbiFH6mLa/ARplF0t48WcG9lkrySpjcduTePHRO1P0Sr3WKLvBH3nLvHtIDRc1qbmxMN44uMp7rYyM1xtp8Waod+tnI9iifB2GD1RTt6ilP3EspMu/I1LhKFBl+76PiXYRkdSCaGI62vP1V/YKQ6ZqY7DGzyuVuj/7JBORPeKu0hnn4WBGvC2VPN+Bxbd5ObLYEUU32ril0Jwi0UHhZ7MBfvlF/A2h9TNZEuItG3WE24X+rB/8DKrsIR50LShn0o9npPPAgLbb4Q6q7/vPt8BxoxXi7hrlcdPqil5C8y9MEDTijpj0OuIvmsiqLd+5+uBPtli7qXxmVtu2U8AWPBufR/m1OGJugOggSVyEdyr776cUhervso0kuc/FfphxuEHP4mMd4cyMGKwt5ZlP7p9pD66kNjVApTaP5cBiwmSGQHzq4/ie7oyvfaLliHV1JQZXE/asxMY+O9XApKApkmmc8xCl6X+j6MaH/4uL2KCAdu4PtWXGcwAeFlODZ7PTElGdJtcfayxpNtebu0VL58Q2Dw8/JCoe0gdhUxxsvEZoOMoVue8Rt8oy9Crf+1W+Lv+RNlcleBnCczh5KGf5jR8dY9R/7h19kUg3p1dLxh6cadQA2SOHMYlEdT10A6+SCSoHNDLjvOAPRONQQfV1Bhx9gSkNXNwbBeBfGHzgb3jdtSFbDBjMINByMmjs9xn7TpUo3OLmjaidii7rX325Qgowny6i+3vjOF/VNf95ivCCTFUi0fVGmh03nIteSce0Q8eoP1pylsHTK/M4ZOwou70JbOfCFZNZfK2qKpKaS7+3rYcQZyaKRUY0KkfFRYPqBtzM4yHAug2qYvVyB8WdjyYPVehZ+rNQJu5MiC+EqIjYwTtNsqV7Iry8YbvZL9xUzqGMDLpVdLKpwTzySEAfnnQhk/0um/4nDnC//fu13IcZ/pddp/dhlvO0vR4PkO/JGMD9aBuZ7e9x+s4zWznqTa7Hz2HReMTRqAbCuP0mGnz4SP5fK8l5hgkDd05HEiWp6lJWb4SpzV4KLs3yxbUkciaaWqlTHiENnuGe6Im5rKIMGRr1YwapalB9e1hRTuy/NmkUrrPUe71wGxZanGNiclvLfi/z+zwlZf6GC/NluNDUX1u3QYBh/NsnJG4VKv3XDimjW0SE5Yb2zBAcdKzae0RebxplhfYzDZPtI0k0IlT40kYUb1YfQnSWKAFY+bgvT/MBNgCqA1KzVI/8QtGj+qYcKOv8EpoVMxRKIZMiGM5wtvjSGa5iklbHRnZ/wyqylo69CJTScvLGgdl+5b579t7tH+dH7GJrnTUMV+ErLsUxwdgAnUtI/q0hzhDJmob5AwAJafcsdp32aM1d/Zqdv+Ez1YyFiv0m1xI4TvQH7U90hplWLo34pgQmbRNrPD82gi7jRvARar+bIrwwOF0dbrSttetffRubnEVQuhq6IAjCIWrqVzyGWyDIXrp8nGEmYC67ndydvGG/Cy53Ra8Ezrwp5iO8gztqhUJ5PJ6S34BlBQoO0Lkui/M7iof6XxgB"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura no alcanza para tener por probado lo que dijo el chatbot. Es un documento digital fácilmente editable, carece de metadatos verificables y de cadena de custodia, y la otra parte negó expresamente que la convers"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 615
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

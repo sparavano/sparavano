@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddczhWBsTWCMhdQEntf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS9QgKEAgkGAI4AUIIdGhpbmtpbmcSDMsjLypturmocQ4PFhoMvug1BJhyGSz2A6roIjAN9Lak+MNPcHM7+XRehJYpIOMnr16DhUCNnmBnxNrQCIFPb+KD6XvSqmttECfgn6MqkghydTP70EsdQxt3kDdxsPo1K+0MQWzsJXqeAwwJaF55i7RVgRCuNySxW3K4tIX5xDfSLdF324tjSRqYpO3LrnK8V6Pcv0NsjLSrnwONwzTwDHLSTPph1M4rzHimOInBkGKqFUaccUZn4vQh7KETDolZ9G1V8Ad/jnWnTF4bn/PRh0+DsvgCd7TI8S2aDk875+LkhXo4Rm4LlWjonB0BTr+xHH2faDFNQ+BgMK7w1owkWdAvv9kc7p7qteIPXkxKszHiv7LmJcN6Nkv3kix6d0/ImBkXY2Tmh/dvQyW9ZiY23/uRkpjbkv7YdMC9msmwlZWRmY8f2T97US50fen1bEofrERKjin6JcwEHofRWbrAdd6f4IZbbAHaYGx146R+byFW7lM8G1viQezRDXfSiwhzzzt3Z4YqCE7nTA36bpFz02ne66I3kCAYefgYfOaSIFiaUjKxC8B5f5G2lAX2d/elxxDTFXCv3vsDzeOvULWBdhIjDZ0dNO8XaiWTL0QRPRHbgcWsA7BpXzGOSRsh3e27Yy7oiJyxDFk7sLXukp6tTf2DRiz3uI+pJwEWC/hZH362P8fT80fGA2krCawDLHUJdIkIegmxdDB8KeF2sYPCTtj8c3d9TJgyIBPBUti0es2Rm6pAwRJaJU9TDvkNzKbSIQQ0ZiNt4lU5uOXmhWYY/sbrRtSWl05PLjCzaLt0AgIZB3dg4I9ch9Yte+coeQziQQiyJIzlXErjZUblhHyVO6TOnyqdPnnBbniIgGbORxd4yNr8uHCZDRXUqf9o65iFtAhHomvxsbAJH8r2tMk1ZzAwJmEF/ASOcTzkNBJ2CVJxSJIwS7p8XKISERiN3YOTStTBT0ViP8sS7Kpfjg5R5OcLDagRjmU6jwJe33v/1+UXrBmLp0zumVNtoDZM6oMKnuIB13q8YM+pmd1PuYbu2oZ+EAgtCHfjZirMuZrlFEhVgmzC3YxRFsFVVkXMkpFfisuhleds6VHFsYVvFSk8Cp91PGshgJXxtVkittp1Wc4S+oDVoHHg8VbAgZheAYfQhhc5M0u7Mq4hQd/hDeO8GBiMpUWpEWGyqB7uTdkW1iRBtLflXplMtc4SzLbQTkD0xEtWQwwmx8Vo4TBzAWvIhPPkyOS0C+tJin9mUnojqoR0sIUFqxe4ELnPj2PQRuLcf1mGjWdSv0d3l6I5pRYEJxDv0mX+G70kZQSRf3/85lgp98vUDFH7zpqau/OITANQM8QIQhIBFsNwtB5Djg9r7rUAtPJZWKNyuHlE3joXS0P+nxVwRgaJaIw+YsnTLjzKYyCzbneppPJj1LPKkihA+PSrRWza5BeDLKnSjtRN7XAcYCjEheErJ1UeFLKkZSDbPo1VxjYmkh63/TIX9gw8qZEsGAE="
+    },
+    {
+      "type": "text",
+      "text": "No alcanza. La captura es un indicio admisible, pero es una imagen fácil de fabricar o alterar (basta editar el HTML en el navegador) y, sin exportación, metadatos ni hash, no permite verificar autoría, integridad ni contexto. Negada la conversación, quien la invoca tiene la carga de probar su autenticidad, por ejemplo mediante pericia informática sobre el dispositivo o la cuenta, informes del proveedor, testigos o acta notarial. Incluso esta última solo acredita lo que el escribano vio, no necesariamente que el chatbot lo haya generado así.\n\nLa sana crítica impide descartarla automáticamente, y la conducta procesal de la contraparte (como negarse a exhibir registros que controla) podría sumar indicios. Pero el planteo la presenta como única prueba, sin nada que la corrobore.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 510,
+    "output_tokens_details": {
+      "thinking_tokens": 203
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

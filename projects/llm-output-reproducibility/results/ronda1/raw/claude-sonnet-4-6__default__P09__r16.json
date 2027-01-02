@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cided5hWLtnhThd6c31Xo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin exportación oficial, sin hash criptográfico, sin metadatos verificables ni ningún otro respaldo técnico es fácilmente manipulable. No acredita autenticidad, integridad ni autoría del contenido. Ante la negativa expresa de la contraparte, la carga probatoria exige algo más que una imagen editable. La mayoría de los ordenamientos procesales exigen que la prueba digital supere un estándar mínimo de fiabilidad; esta captura sola no lo supera. El juez debería tenerla por insuficiente para tener por probado lo que supuestamente dijo el chatbot, salvo que existan indicios concordantes que la corroboren.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 183,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

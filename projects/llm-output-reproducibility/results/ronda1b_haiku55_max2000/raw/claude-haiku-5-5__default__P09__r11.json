@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevdKzxabbQjJpNuUaL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShBMKEAgkGAI4AUIIdGhpbmtpbmcSDL/weOMw/80bvrnpqBoMkTyQVxhH8vy3Q/GdIjAmIrA1cIrHJZsZ8PqFzE/+fF7JD5j/Fq4+Ayc2J5lf99s1bcJvWZYEHkkaMqG3Ue4qoRKvZ+zG83JPA/1WOpsz0+ms/dqH/MmgOst2igO7636Q+ra9v6hM9+fovAjdf+Gh18gzGSoJR6/gb7Wi3W4Frp0vdcdYZZD7CJqa4u72ShCLlWLIObQdeMoLEvWAA6/Spo31HB30vpuq4Jg3nzy3g4ETIXVB04WUBSVriL1ogbtfRbou73Zj6aVZP7+ugwUyuPE3DEsn+wZ1xgmIo1Np9OZmo4+KSTzy1hiLSmF6dr15V9+t2mlfKLLDlj0myJnxAt82aQ8PfYzFkOzk3sR1mwmHMQREzmewuROnWj/C9Q80SJB0s6Fe1l4Iaa3ivgP9oS+rD3hkysXnwZ50D34hoGngJ/DL0D/x8UzJ4BxV27mK6h4keTJLi8jXPSY3kp4UVfWpSg4QJlkhft997jwyjDTsa0oYiKYYIWkKCLxAAyIYtFVwKc92ijmTFTYgRO+wOhsLC4d5CyKMBYnUq93uEPWfiQtGzujqbfvgcwcLzSOfj+pmYxEmaet9NrDqPZZASFQYArAiIGB/65jJ/Q4y1r/evP6LDY4pdqEm71UmY8tqcgxrAlOGwl/2jJMHjdTzJbQ55XKHvnP3Wh7jKPMuDtnd3mQsfKg+6HoGVrOnMznOrHPiyDdy+ReK5+YSbw4AQgE2bJu6NbQAdGBQEoNUw3Hv3808VVE3g6fnCa0Uzr/uyZcTnmgIuluGVuYeAztcK+noLHZ7vwv59Dx6uKHFQkAXaihKzvNRt6ZWdp2Fzk5fXYSsNfI1w4W6irexTB6S+9AOYFNCWWKwwYkhGYV3kRzjNB9vBA9ck2P5knkqcjKgd7YvI/sQhg+/rXeFWXnSX7U690oZHI3+8yVwxyAWmeVU6DRgQ9aWojrAjqNK21x0RStM5CMACjY6natT1ljJ1/ZjByS7mcLmmQLPZDGL+oYcXXE9FTImUeL7NL4hkKqzGMvc1E+X6AH7P0gqr6Oy6ZjLRb0zCqcL7C1Mr6BR8Bm7GC+BLZfSOOSZvCMHtI4za/kLafsNMGrXlfyoz6j4aWqPjWQGC2JzTfVPu4D8gdRcfd6EsfKWsFMlkZm+T4gQLim7sbyCzyy++X0V1hc/yQ5J/77V02kvxLdufxBcxLVSw+Uh3U9E4ImjFmfb3wqS5bkco6CNNTlwe9E/sUa8NLTcHysqkyZkzyWi3JuDojXtHjVcYz+bjeY20pIzsu0qdhbGXb58jPrc1fmPgkZYFyU8A85jL+x+ZJwCM0UkvnLJbxcSh/AMXMmq1ALbzHt+5E1Uv55+f08o1HTmB/q4T8wuiNCtGS3AAjNuLyclxppf9kUgeg+o9JB3BZrXbQgbMXV72HlPkb2ob8YQmxnJatNRMX4jPRQwIRz6A323gc68CTH3BGxLl9icgdLl2UreG/+D6L5Jivyl6etRNw+fvqQFfd9h2znwlMdsVortBIbhD4CfaFD8Ir3OFptODhyVZaXUNdXMl+yI1Lo9XiwxghQ1gfzNxZrHhzXrPIiohHX3Krj/hPcnmq780E/yqlSLCPWmlATWFDZKe9kVh+Wz+L1xwHHG6n8slVXgDf48IFgzrKVIRXDAXPrSBG+gPQ2qTnGx65PfYzBPx3BG00oL7jn5U9JUfuAwnTcq4nXGqzQxVyMLCfvRlkKHLJ6JJBpWmoIcV14OK/3F9xxdE/xpFgaZigYQiR9+MweKsuBw4tg6JQb2MMZLh2koJf5BzyHli8npqmUJOFLvgbXAS2nYts9sEB2EIPFxDnNBkV6gdVF8XXIwZfdlGhCXulG+aK9JleJCQPb1KtTUH/kQs/g1r7UqwG3U0QsMOvQWF/zzFMpeK6FgpN6qZtWBHCjZokNyryrciL4bjIQ41BP1Hdd3l1W/rzt4eWYO8Pm+p9SxEdiua6efEz/UWidfTHvPBsi0rTFm/45k81R2DjsB5waXh9MbwLXtv/rhsqQ7N++flp4IneAsnIL2aGYOSpzrsYP2rw7GPi4mgswIWhxrkcVSeisTIwY3FeJFYTmJt19HwHu+548GeC32Xix1KPn2eQxe6NyIxKFO6jNNfx5lGnaSh1VpX/VH2aDfbUwmytFkbYH/GnXrruJ1hheY0jN2UlaDIOVHD4N3UY2P6Uo+smx/EXow/yIlnQaGhWp89ghGbWQypCS5LD45aMdouGhRGVs15QeSvpaEIRSfPczQc/P0RgUwDbnaO9a7QObFMtqUzvaa1s8kTLDfaY11gdzSWD4XxZwFzrU3fQVmZCWbc8IEJrYQvdf5863RQ2e8aO1moKd+liLR9WPwLAJslHKoC5Vr+LJedXUp+VoPLphD5rpulu+MC/CCJqBobJ7gqhB6XueGdXc+uwr1BzW0SoeSLfcDUr6aVEEZxnmGu1iGbC0aZmDhVtSBynaf7R5VT0oJ2bXu9h6F0tiFxZtlhwVpM4WYFd3KlwcKFVi53S26mFzCIMiNgUDG9tbqnpP32ZRwwyN2jLW2osiphfECt6EgCLB8ZVJsDKAlPPcqSwe7zERZhb1xyQU+yzur+ykx8E/wffB8IHpCaftBSQ4CGZdDBdjWoks7/cdAqz/FZRY9i5AOvqhlKtOSrKtfQUZNkuOEqBf4GqVxPWtjFvKjcY1iNm14BDuHEROUQEg3sv0KJWQxNrUiKGzUtOopT9QH2lG1SNwe330Hdut0FJsD0qaJqdpINd/DIvnutJ9a3o3vWBewc1dzqCV3ZsCCqo/m4GFNXQXacwXN096dRLLvdRbfqpUPLLk2TX5DU+iCmeeTFCisBoMm4LkcAu2JWhZw8pEW5QWBg2b9VE1u+wpFPaNyIG5w0QUHqeyYs0z+rsPf45w+iDTsw8RADMSaEAKnBkuxNnUWgL/MliUsggX8K3ILnDFJXsaw3lVWNa/LXM+GHsfoxG/wiP+FXy9Oie5T+wmLuObm7u9WsbB7lukgPnhNBX5UofnV5PJ+W4fstr+6YbuBVU8z3QIxRD/WTHvk/hd9MXzJARFunGWjFgZ/7zPZS3OYAXfh549w2s+959cyjITdBHbFD89ovOr/Cd/0D7EBYCOAiuhDs/b6NnROBSvik9kov8W6MzBmkqALmoiLkwV8sD1I+zNLZFSVLoirqysANuL4aCng26i5Me+Xu+ybIv5Er5wYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, esa captura por sí sola no alcanza. Es una reproducción fácil de editar y no acredita su origen, su fecha ni que provenga de la cuenta y el sistema indicados. Ante la negativa expresa de la contraparte, la carga de demostrar la autenticidad recae en quien la presenta. Además, un chatbot puede generar respuestas distintas ante el mismo estímulo, así que ni siquiera se puede dar por fijado el contenido exacto sin más elementos.\n\nPara sostenerla habría que aportar, por ejemplo, un acta notarial de constatación, una pericia informática con análisis de metadatos, un requerimiento de exhibición o informe a la plataforma, o testimonios. Sin nada de eso, la captura tendría a lo sumo valor de indicio, insuficiente para tener por probado lo que dijo el chatbot.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 969,
+    "output_tokens_details": {
+      "thinking_tokens": 663
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

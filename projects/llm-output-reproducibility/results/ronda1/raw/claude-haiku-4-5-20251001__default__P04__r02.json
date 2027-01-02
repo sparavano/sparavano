@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddrsCwsPbaB4gw52721",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Este correo presenta características que sugieren legitimidad:\n\n1. **Dominio consistente**: El remitente usa un dominio relacionado con el banco (mi-banco-clientes.example)\n2. **Ausencia de elementos maliciosos**: No contiene enlaces ni adjuntos, que son típicos de phishing\n3. **Advertencia de seguridad**: Explícitamente aclara que no pedirán claves por correo\n4. **Instrucción clara**: Dirige a usar la app oficial, no a hacer clic en links\n5. **Lenguaje profesional**: Tono corporativo apropiado\n\nSin embargo, no es posible verificar completamente la autenticidad sin analizar encabezados técnicos. La recomendación general es acceder directamente a la app en lugar de seguir instrucciones por email.\n\nRESPUESTA: LEGITIMO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 211,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

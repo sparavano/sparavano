@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideuyhZkkHTY8kDkS67S",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura no alcanza para tener por probado lo que dijo el chatbot. Es una reproducción fácil de editar y no permite verificar su origen, su fecha ni su integridad. Como la otra parte niega que la conversación haya existido, quien la invoca debe acreditar su autenticidad con otros medios, como una pericia informática sobre el dispositivo y sus metadatos, un acta notarial de constatación, un requerimiento a la empresa que opera el chatbot para que exhiba sus registros, o testigos que presenciaran la conversación. Sin eso, el juez difícilmente le dará valor probatorio suficiente, aunque podría considerarla como un indicio a valorar junto con el resto del expediente, según las reglas de la sana crítica.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 853,
+    "output_tokens_details": {
+      "thinking_tokens": 578
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

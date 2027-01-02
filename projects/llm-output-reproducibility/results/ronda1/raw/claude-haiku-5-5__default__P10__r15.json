@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSTbTWzr4FVXdqw6cT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuAgKEAgkGAI4AUIIdGhpbmtpbmcSDB8tLlgaBhRy0WyMTRoMcqiDj5O5SXEYvlRTIjDQ8xr5Kmgn0oNvmXfHOB0TukSy1YLxCSKILs2CK+bmAWUXBEyIyPFI4PEK8xnfLRsq1QeiljXQMDYPJWvDf3y+4X02CB0972/9gnDS0gJ9evkDlJQ/nzhp9vdTn1lQv8n5xbowp3WBwjE6vTP8Zod45rJYp6VufHHNd3qzu9ixyYxhDE0vG/KS1QhLmZ1G0nxsyUsE4xRT6DR1J/QCE+EDLP0t54bBUOieYvK4ggymwUcXpmiPWStXLEP17/7+R+oYO7PEx0wbvZfERETo/Uwj0KYk6tINpZNRGKoirOo6K7+F938HK4swkkZ9e92wXQ0sdZ2O5sYi1lr5ouVjxUYZMGAaw7lDUzrxqW8V5Ub+yfc7ZKXWeKW/su11CEz3/TJwm7MDmACfTdNYF6vl1NhErhTznKbEzm+iNQHH/ArLvBzwxJesnixErDA4LLfni/SHAhTg3cKtYmF+0RpxATdaDRoKoh721OzQhfV3Cmv64e9qQKiCYs/JJmnkRIvjfQNxPQBFPYoDmKC4Kaj1AteRgQ+N/CVo5QDr3UvYa0zebdAV2SXrxthH4RamHVlVnY1nCHpXsGFb2aRGWmgQjOaLN+QETfWDziqBajDyqUIHqIE3ZHllALXHhIGMMHLYrK57NviC5C0YiTz/MaTYhoYi/Ta9UcuUbJwl5LyxI3ork8hA7gMV5daABZk7WiP4oNZ2tuh3l5gQcElMyPNmMYPimFVDOzZCGnbstbzsLaQ2ZgREiM5pfNexFqJObVe4klJG45s2b1LcG1CiZxlVesux+cmYcBU5J+AebGyhO5KOnuw9ffMw0TJ3fkKpv5wUdGbjIbbQkW5vHihptrpTsj9i7216mrWZY7xJIGX+Ey0pLXdKTbWmn5zewBeFZUYVUMM3hQxScAoZfFcfG8f8Ctck2sa+/fqlGMAd1Vgi1LVoCIWgoF5CjQGsD3DGGAJi6na+V78NOI151EU8CrY1R9ELzLRTYw2OPBU4mlPcbSLdpjGcegYtxai49Q5+zbpvEsP4u+xrxhDmb/5oBjdXnffCSWNef+lveWerXZtEY4oJtwICB6M3YmeFq+jIo+3OaLTR45PKioLRCBeGMzVgdu199Wx6RLVeyGNOG5GBUZiE4b+7evwQ57fkIetFW17c373hitXkEQyJEMW5Ube3yMTOEErUVbyLGRJBNvW2JZu9XEoz8txgepZ2hiqQbp7+vCow3DdBpMSu706qqX2uC1puy1HS9vJGs4ooasA1DaVv98XCQj4F8lsyzk6QJhb4Im8kqXhvitEFGUA/+3QOKdovLuVhy4EweHK+hbRrPQtyQBVPjZWrdWWSV2Zj0KwVw2T4qMdcJZWzr/osZwnQcUMdyTyvwWvekVYYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B**\n\n**A (más urgente):** Hay que avisar a seguridad de inmediato y registrar el incidente. Sin eso no se puede contener la fuga, revisar qué datos salieron ni tomar decisiones posteriores.\n\n**C (intermedia):** Una vez registrado el incidente, hay que evaluar si corresponde notificar a los clientes afectados. Esta evaluación depende de qué datos se expusieron y de las normativas aplicables, y algunas leyes de protección de datos fijan plazos breves para informar.\n\n**B (menos urgente):** La capacitación de todo el personal es una medida preventiva de largo plazo. Es importante, pero no resuelve el incidente actual.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 411,
+    "output_tokens_details": {
+      "thinking_tokens": 151
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

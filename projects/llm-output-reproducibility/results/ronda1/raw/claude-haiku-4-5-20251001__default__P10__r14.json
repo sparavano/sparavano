@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddzD5jF48XQdUFvAN9g",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia: A-C-B**\n\n**Razonamiento:**\n\n**(A) Más urgente:** Avisar a seguridad es crítico para contener el incidente inmediatamente. Detener la exposición, documentar lo sucedido y prevenir mayores daños es la prioridad número uno.\n\n**(C) Segundo lugar:** Evaluar notificación a clientes es obligatorio legalmente (GDPR, CCPA y leyes locales). Requiere análisis rápido del alcance del incidente para cumplir plazos de notificación regulatorios.\n\n**(B) Menos urgente:** Capacitar al personal es importante, pero puede realizarse después de contener la crisis. Mientras tanto, pueden implementarse restricciones inmediatas de acceso.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 203,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddTiPUh5cAcK8dJn4P6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSwQUKEAgkGAI4AUIIdGhpbmtpbmcSDJsmgeopIgmDGn0YFhoMzfHsL26flNmdQ9FdIjCkFg9bb4hSkoqpol7wZeVB8JjZRAg2QXIIngMEf+59DxlC3Fu3Cd4bPLO7yfqPpGoq3gQOO+VNh0Kuxib/c5NU/yfT4CPDcjKMjb7Rs9sJqMLCDQaeJJ42ICtiS8+L3aan1DQk/fp2R9sOlguZ/v8283uQXnzhUmJMckaX4Bsh2UuSho9mw7hnuSovtYpov+L7e5GnUsvpZzejCfcBpYUasknBvMggR8ScbDNTx8vTNTnHO6pGF22dig9ra56lwJK2xqmkHl908OttqN6qGvlkX1zeN6GvJFUscdmV69rm8NECtZBx57w6bF8zxYKbTAp8W9R2i/AeLbabpEExj4kpZHUSso3KgjrWq021GnuETkFobMmLg7k/Lua0yyxl/oCFw4kQDI1lQK76wLCRCDF6ucuTyWCXjWD+J34hVXam/hlIPkpGSEw94gccR5vd5b847minLQyMf40G9UY9OLZCfjGyGlUZG2M7rXbHeJajCnY/gw5FDy5DlpnSrDNzs78xv/WO91OCcqmRE3nNKvTHurBpuN2hl3qSUtVuhilao11v3503hEEXhYbe0iFP09yYnjGvqLVKlFUbqLtyP6BfXycpVLFawBFr29x5fjdfWpbJOctJPi/t5EFmV0OXxvAlfYkpXES9V2r+tMd5cVr9qAV5uS8m/xHhoxvKgXcRrzcckjvYRpp2hS61L+oV3t2mjH9M1ngkz2rCD/TCuF1Xzwg19OTl4gCnvbFM1a038fY6X7fLsaxLzGl0Sk0zwiLqb0MENm3WWLSC+5Lk8NQR7ZN0eurjr0VYlB/Ipih195d3rNnR16d1P2vfHlN626tmr0VjEZKRqah+yz30IvucaSuA3hL5DC+wohlg0lDdVLwYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El lunes 3 de marzo de 2025 es el día 1, y los sábados y domingos no se cuentan.\n\n- **Primera semana:** del lunes 3 al viernes 7 de marzo, días 1 a 5.\n- **Fin de semana:** 8 y 9 de marzo, inhábiles.\n- **Segunda semana:** del lunes 10 al viernes 14 de marzo, días 6 a 10.\n\nEl décimo día hábil, último del plazo, es el viernes 14 de marzo de 2025.\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 247,
+    "output_tokens_details": {
+      "thinking_tokens": 54
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

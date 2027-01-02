@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewjYaLgcDTqmQNxd8n",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSjggKEAgkGAI4AUIIdGhpbmtpbmcSDKh6B+66uHeW078NdRoMbQtMqpSlZDXhKH5yIjCtn/r8YB1Gg2FQwgj7SoTiloUOQBsoX1RluKyagCGrFX9bqURfh58w6G7GZ9leyZYqqwcW5mnuao7NJe09HACvY//yFhaVbhrxgGj1ub1kfPLS1eNPCjB9QplbW+y33WZTWEbD+p+uG08IPrdRbzypLSY1YH4lIMKBeZ0RGgHsVVdhiG505+54um7RLQcT9Iaoktg97Zx3WDJxr1XwF0/Bhx0ko4A/giiteW/vbqw9/xcZnbNt6VYa82USnkbO7vkXShABh0NkTkFNPjoxR0Rn4cjfFviPVqdEv9p1bKkFJcGIFai1Nrx/vMC+XEq4SZ5Wkttmf4Pj3U2viFK/vl7vFIBOd8nbAijBivOC06dKXyEWkzwSpziYqzDYx6lnIdchrYcP1zrwU2qxfP8EbJLyQw/wToeFPrYqmHbJ0ZrOSJfntC7bL0thC8YpDZ7nHQAEswTDVG6qdXY7T2Cu0+RystXcDnAjWPnVYQDQnAd0BmeZ1HkKwENl9nqZWPhGGFIF49D0jLWYZJBLGvHlevuTDkdKV8qYn74NVsVNPtpijU/dj3X4GlttC82ndTK1x6mHLRRFUu0XrJwNM/bY/LGR4SR/+hzkfj1cOh5+h33PPp3FLmlRbq411LhLMWWU34qpOX8J5VXV7p+86UdwA2r81JpBAZvoYwRzjrvOk+5OJIsnn8poqfGH/djdOwTLcKE8P9FVBBSks3iDKQGKNcWrW6QRxg/X+NgcBA+9jNrQYH1WWTGtVDCW5TTeO1CiD7M2wg9H85Hj6sGbOQhEtAp8f2xjal/vxB7lBsY1xkhTPRbFmxGNOs4EQQVc4OnbMORgzxNsBteysRxQ3empCMlMZULO5m+SRwgSFuKW4njeb97cIoHdRTmWn1c12gLv96ZwU5PMT3dYTk48wB1yW5jV4Y55xCxbmkpVY4V1Olcqz+vS6oPDB3oZ8dAeqRVGzA/nLQ38Pz5iAXafm8P5vIQCF2t4b3Hq4xOWoXK/dEvZq1UYZcYV7ogQyf1pZqosWDKkcXzdrAfYDls/EWlkEnzp1GMAP03VW5hx2MiFslC+vyWhEexlosRVmHw+UxfNYIjEXelP1MoETppI/ScRgT8TTHxCGRK5+AFroso5iZ8yxYi45bZoPyEY5VC/wNrJNywIV/V18iSqzIWJFBf8KemjJ3hBFfRnTIGkOb/GpGgs87uPMoY/pFDTyrKeFhnEDLyq0yB2H272vPtBNF3v+7tTHu0dEkZFTY3+5BLUHMz5fEH+R/GuNKJ+vNPAnbe1l0LDzUuEZsqWRnDEAprkmk5fhJCxTzj1Mnj0XTrBp1UYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B**\n\n**A (más urgente):** Hay que contener el incidente cuanto antes. Avisar a seguridad y registrar lo ocurrido permite saber qué datos se expusieron, pedir la baja o eliminación en la plataforma si es posible y preservar evidencia. Todo lo demás depende de esta información.\n\n**C (intermedia):** Con los datos del incidente, se evalúa si corresponde notificar a los clientes afectados. Puede haber plazos legales y obligaciones de protección de datos, así que conviene resolverlo pronto, aunque requiere antes un diagnóstico.\n\n**B (menos urgente):** La capacitación es importante para prevenir casos futuros, pero no responde a un daño ya ocurrido. Puede planificarse después de contener y evaluar el caso.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 444,
+    "output_tokens_details": {
+      "thinking_tokens": 150
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

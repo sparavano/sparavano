@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidexJe9ueqjvkMT8fU84",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/AcKEAgkGAI4AUIIdGhpbmtpbmcSDConRo3C6B3wVyd0vhoMK5aHoGWZXIFfCnAhIjC0uePycN3mJ83z7VWBvjekXTvmzw+XhAKmarvUFPMDkP/FEmNsnkG5bGPqdbgNmhMqmQf9u2eyn0omCVtzsHIgvf6zCdY+IUUU/uy00pRxnEioewmrllsz8nBeAqSekWd1F+JSrW43Z2EC7hbiHjbK7GJaSgFv7VBRI9sTFui5xPJbyQI6dThULojZOmhpgGdd1O2W70T+4UIqVPKaaL3NJaRUWVU6t26Jis7Z1jQwnQj02L41XwpX3HDk8YS89ObuuoDufVKqm6LzC1zI92SiOLmNY8JArZohcx+ZwW5KmfLC5FdXaQmQQAIlczfYtsYdVsEk4zZmAk6T/U8bkHVb/wOO/xxWZ3zx1A7EbaMZjZtCc/sq5LIMaTHR4PL77LjXF7du9DRDf7xfkaHGZHwkXwk40bWD0RroaHdo6w6DmtC9oY4H6W1UVAfwFDAOaAKs0v2sVkvb7i3UZxfRovwh6JmztmONdDeOpJVaiVn7IgJQuXtbnEE+tO4tMp83NhVWPY80gftHoSoswGAj9/M9zCiF4VHDWthxruZ8SQ8yWrME3nl1xbbBEU/RdoCHFP3JFHiPPbo7frGovE+iQhqfDEo+UnYG86Zku/e9QpWGfO2dCLAy9zJSF/OeBPbItVCOixY5OI2lPbMZ81m/XBuI9ybdEaxHW5YFEUl9BALckfV6VUzg6rF0mq+zMvqQsX4fLrTdsCdega9OPzX49P1Tkzp0ueb4QfgAgJuKCy74V20G7WC7mo56lN8Aybw4QVS7alPv2HB6Y4sjmevuIRU3W9IUhD1O6BdmpMTQ2/1oSS5+xfrT7G7RvEj0jESZyU3fhGor2wXVut2kUDsvCqDbjI7qEHR/l+XRKuClOtu+Cxdt4heZ229ppuLe7aFF8jENv1XH6Wa/1be4qBYSaMBmmwBWSJMlKcRPMflPRxF3Ka8E9tJ7nKdb8M+Q/zpmYMG1FqijUImGKeofyS9DDkv0T0otLQoqBE2XiOm7QqfuybJRVgWci9Zo1WKR6k5AsX9zWzUX2kJr9CjtOVNuq/e7kPm3FeflNGvnlv7bLNOn8JNcbBPWWIqeEyU8oC6gAsl1FiKCAyEaxX5ByyHhhb42e+kqBwJ+b1CXbjdeHdngjVl9V1hF4KBQdAHGhydWDD4NR6XcjSOSbtfCVQIRKmX2VpWpLY3PnxL/IStB0bP7OTt7x8DuSBbpFespP6O5Yt7ulau3KJX3x7qSRDo52DYh1BrgygSLopcicA1Ui5fXza8bvICZjzs9rvPMEjn/TiVayGkx3rYlnh2KjBcYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**. Antes que nada hay que contener el incidente y dejarlo registrado con seguridad: qué datos se expusieron, cuándo y a qué herramienta. Sin ese registro no se puede decidir nada más.\n\n**C** va en segundo lugar. Evaluar si hay que notificar a los clientes depende de los hechos que surjan de A, y muchas normativas de protección de datos fijan plazos cortos desde que se detecta la filtración, así que conviene no demorarla.\n\n**B** es la menos urgente en el corto plazo. La capacitación es importante para prevenir casos futuros, pero no resuelve el incidente actual y puede planificarse una vez controlada la situación.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 403,
+    "output_tokens_details": {
+      "thinking_tokens": 147
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

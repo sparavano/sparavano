@@ -1,0 +1,33 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Cidddfa6LxoGyydW8FB4q",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Lo más urgente es **A**: avisar a seguridad y registrar el incidente permite activar la respuesta, contener la exposición (por ejemplo, pedir la eliminación de la conversación al proveedor), preservar evidencia y documentar qué datos se filtraron, cuándo y de quiénes. Sin esa información no se puede decidir nada con fundamento.\n\nLuego **C**: evaluar la notificación es urgente porque muchas normas de protección de datos fijan plazos breves (el RGPD, por ejemplo, prevé 72 horas para avisar a la autoridad cuando hay riesgo) y los afectados podrían necesitar protegerse. Depende de los datos recabados en A.\n\nPor último, **B**: capacitar al personal previene recurrencias y es importante, pero no reduce de inmediato el daño ya causado. Mientras tanto, conviene enviar un recordatorio breve.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 323,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

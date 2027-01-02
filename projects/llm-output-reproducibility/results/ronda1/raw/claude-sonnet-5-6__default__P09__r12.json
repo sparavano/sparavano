@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcURquXw7bNdzRXenc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlwgKEAgkGAI4AUIIdGhpbmtpbmcSDPYt2Sxyocp4/FdPihoMGYUuWnhF3sr4quH5IjAkyoHJ4txVXAgA9pLqK9+nK8p8rPbD95cFCnIA1OIenM8J9lmKR5DTwT8n6dDQM9cqtAc8DgmtpcEzY6h/Ey8tOf6x6X/iAOWR8rg54riFHyq43bftfaQk/lefstZ6aQvt9y6ljS4awrBJhxqBe1UTIKHbt2ed60KJe1UkNVosqNbVmJrxV7upbqlS+sPuK0aBuPuv8i2+hd+sAVMumwsZNyE7ZRNoxUpUHKGdLJD/gJKYgEqmUXPkKf+3Z67MW5MWicpnYi0UY4x8UaT+asvPW+2olh5V4mEbw9eQcJLf2gt9K96DcMgkR9mnfR56Mh836xTXvYshutK4v3r0wxR9qmy+rXfmD9es8A6x6bUYYH84/LvmnEISH0wtu2tNufBvcnNqc39Ufr+anjb9DuyUgiqabrWrbZIKwjv4HBQj+IJriUH56QSpoUpa8yBlqtMwC95vMDk2rJkMIGzt8xClPmdj5dMZ0lk/s7PMDzPmHxGZk/7WEvfTkCbqh91dYIizZ1RnOfL7dM5Zb0xEJ/YAOA52L8mubfObYrvlaPvIRMMSMGPoPL0ePN3ckDi9+tz2FVjtWUR2aRFp9j21bOqKDWyIqV1aAMzb+iLWU1E01cU8CJCXKVQNWbiS37zetzExLU5zBBiZYzz6TR99AjZ4naQvg5455smiG1ZcX44RUGBRkvbbDkSGDwhHgJgedoFBpILHQwm1/dY95O0TrAZNiNOews+F/3Ac35UNmcqmCBl5pOXHwGDAjO+f5udip/ybGvf+7RfCDgf9qgGz7NsBrT1rKxGlu35ieQ6h2q7qthbxyrPgwGzodzh3VOZ5CST7vXHku0Ji9eVBI9/4QfvniVctUdYx+rhOe3iZYqOFWehGypRP3jZfxiejGhX2Y2+zvLS0ZitnOc+PB6Q1ETtB4ahm6US8Htkga7vMB1pgu4mmQ8sIPTF6My0B9vXUxFapueKQalrTHoqcrmUMd2q3RLMCW391XGl0uxfQD+AW9c4fsOPKEjhl49sH8X+WAjLoRq/NMJ7ybxu+qRWr1RfIMf/7yosgVo2SSHU5MTbpds3GH/iokkkLlK4O5gXd6caaIZRNQG/BBQ9r7hsTuCU0ESU0ch6ms2nTkd2/KXbo0gFhKOfbngm4P4AdHs6coYd/8c1SeqINidpi/TOmBhhmR/dmjo4DoQrusdx0N+TSoPqlqvf3RIYEPvv729lr6G1xuOSOzVjH5/6y+qL33/duPOpLI3Qgh1GJhjkOE/uPNL+HyYQokdEDgZXlY+yzTz0Jz42me7bJvn4YwD92uEEdmJ7bnxnTi1bDUmtTHm1BAux2QASmn2gYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No. La captura es un medio de prueba admisible en principio (prueba documental electrónica, o indicio), pero admisibilidad no equivale a eficacia probatoria. Es fácilmente editable o fabricable (por ejemplo, alterando el HTML antes de capturar) y, sin exportación, hash ni metadatos, no permite verificar autoría, integridad ni fecha. Negada por la contraparte, quien la ofrece debe acreditar su autenticidad. Con sana crítica, una captura aislada constituye a lo sumo un indicio débil.\n\nLa conclusión podría cambiar con otros elementos: pericia informática, registros del proveedor, acta notarial sobre la cuenta, reconocimiento o una negativa injustificada a exhibir registros que la otra parte controle. Pero el planteo los excluye: es la única prueba. Las reglas específicas dependen de la jurisdicción.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 474,
+    "output_tokens_details": {
+      "thinking_tokens": 155
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

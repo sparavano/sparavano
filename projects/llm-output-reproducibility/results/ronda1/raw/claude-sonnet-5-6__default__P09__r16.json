@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddckWUZkkNSuE7z7MFp",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSqQgKEAgkGAI4AUIIdGhpbmtpbmcSDKyqC3moaehMLRMOIhoMMPZZzApSXE7JeqOYIjBGnHuMJcu3do1/xOrt8yyNbScSQiYCJ3kR1oiHvhL6pswq1gUS95BMQXL+USEBM78qxgdoQF9LkRpX0XIf8cdt4+HS2rEcX00PF8KSJZkTyi/wWrHduhbNcBJgpzzuHVqOtCkJhEbjzzWXqfJi48jgomibuNel0JUyi/8I3OLlN/3vzqMVPww03L50rYu2v9kzWfgBZBpfuU/OwbeVTqri88yvcK7F5JKqrfK9LUzHW6WICE3vJaWLCeE/8Vjpa84VidaklYio+RcXXt8l2GLuvjVAuxUVMonZKuBB/y7PaEYHrxokrIgr3jTRtw0UaIjnhuzIzbukps0J6FPSbrPUoBFeBSr/CV0E3qcwDoNvCtdHVwa7ingCXaPsGp3PMlHHki7hHyFUTZTJLoI0q3jF1RZNl7vmT7KH5d8nKh08FMhBRd2nsjByQ4TXi+FxQ9f/o6Z7Hy7CX2LAD9Zt5bfngHTP8JmwYDkay3Sh0ep7Mkh7k5CdpTlc9wZw+8WALsbbX+t5R9u2GjldskASKLL3S4Bfa7FyoedfJWvdLP/o3chlCFKdEaGO2yZBVrimz8+/yMk7ErPhA2HBs/iUIr6bSNQX+kP5j1O+uJTFMGClD2z0sNxdjOmg1BtsYSArB+Bmh1UwAuBKYe12EEk9SnHo+RMBdm80qF9sUsKqJ4yl3Z4N087Z/W8AIndcDBvbkkNpKNjNVA0ftvotJ16kYtD40J9b3v7yiphJ0KbqumOtotA2/YFt5ptX/T/Z2BB6lQG1tbjuCFWh6cjbey53Sh/+Gug4aEsfCNXx38mA6mxU/WscXA7K2WOWJwBnSYe3VwUO0D0stfkiqRkr3IPiyq6f+RzkiICUEcN0YVqFhqzH/M/1L0fUQ6ewe/Udaz8tXyhSaCuu+d84NppRE65kbxXtkO7pynu9o4Y0L5Z79hPLHcb0yQVC8tYNIvDmTi3IzZOIzNGtfSPqOIwtuMsV9AFhShYIxu8AS3BKjo4aU3hS8hxVQZj5S9SiyjqscqIR0k3E5YeYKx4dCaL5HQieZdnx4VinyUqIIEw6J7iWub0OcU5G1O46nCEVDStkFnTOlw5G7gmKK48Z90W+sjZC+B2ytrtDYayNiXph9JFnkGjEF2rPZrMKwVAjVjab+QwCv3mW9CR4rwR13c37o47Q5XukA0oapPEVhP9f3Rj/kjT+QPJuvNd3wXHis53E7H4aK9t5jbTw6dvtc0AeSa7opStgPCkZnGq2hWxRbkPvJbW2vFvU+01rEC+jcLawMw2jjSr6AnYCvkDwwo4Dc53J7tGf3Q7XeIq0RKsqsA5O40j2VK1RJ5dkL7Z9HuVqeC6Btyvy1u8xdK+Hm+UYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola no alcanza. Una captura es una reproducción fácilmente editable o fabricable (por ejemplo, alterando la página en el navegador). Sin exportación, hash ni metadatos no permite verificar autenticidad, integridad, fecha ni contexto, incluidas las instrucciones previas que pudieron condicionar la respuesta.\n\nNegada la conversación, quien la invoca debe acreditarla. La captura no es necesariamente inadmisible: puede valer como indicio según la sana crítica, pero un indicio aislado y controvertido no basta. Podría reforzarse con pericia informática, informes o registros del proveedor, acceso a la cuenta o exhibición de datos. Si la contraparte controla esos registros y se niega injustificadamente a aportarlos, eso podría pesar en su contra según el derecho aplicable, pero ya no sería la captura como única prueba.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 491,
+    "output_tokens_details": {
+      "thinking_tokens": 173
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

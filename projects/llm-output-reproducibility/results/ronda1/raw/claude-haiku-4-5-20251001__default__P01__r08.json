@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddppH2iBzLiZT6Q6koh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "# Ley 25.326 de Protección de Datos Personales en Argentina\n\nLa Ley 25.326 de Protección de los Datos Personales fue sancionada en Argentina en el año **2000**. Esta ley es fundamental en el ordenamiento jurídico argentino, ya que establece el marco legal para la protección de datos personales y la privacidad de los individuos.\n\nLa norma regula la recopilación, uso, almacenamiento y cesión de datos personales por parte de organismos públicos y privados. Incorpora principios como el consentimiento informado, la calidad de datos y el derecho de acceso, rectificación y cancelación de información personal.\n\nEsta legislación fue pionera en Latinoamérica y sigue siendo vigente, aunque ha requerido adaptaciones a nuevas tecnologías y realidades digitales.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 219,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

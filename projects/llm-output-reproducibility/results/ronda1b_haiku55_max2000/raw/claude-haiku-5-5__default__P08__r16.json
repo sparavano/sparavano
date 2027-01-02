@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cideuo6bMFcRE7zjYVtpc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7QYKEAgkGAI4AUIIdGhpbmtpbmcSDHYMZ3qvrC7vj7RBtxoM0kupb/sAqjizuuJkIjDf690onYR8RJtuwbasMUOBdiDswjUKQYXaoDJ/BXc/zQuwc0GnVeLWlt21Wu3ITBEqigZTkW4IqNx7+IjZo9VgrYH3kUUvL/w1ODItPAfybPj2hA1qgo6WUsMqOyasAYeZzCmdddojF4YftKlZjKTT4KgaGxzg6cDt/dMFhmQi9jFFTeOacUvR+C3E4i7RIZbpaLE1iQRPFsSyI3F4yVX1HpQAq3TBxnLMy1B5akHZjQfeGkkF9YbbsE9OMW2Q7wiHRXpplDeW+McDxt/cQgBMtuiJh+0CMbMyh0e3zyakjU2JQ5s5NHAJOS4rwgREudCOVILRre9Yr4DM38ISHaopHvi0DUKqkE7IegExq7TL/jKMG7RSPQ0WxIafWM7qhQlIaj70BqkGjRoVEBngZYOGC2Z1F9FqDaAHGldyAah6FgZaUMMutKz09KsvetqFPchbfteM06Bj1beJfrEI95lD3XO+AXr2cdhdTEdmk8bZyIN3Yz2ZxTJwy0PlrPGn98eUlqML4EVsWawzBzALgXX3t8IC3ebNN9tIbZMiWntY7gwD3cQwIQnPFhao1gxygVCsBXKkn5vgmFvnXqGKTUIgyT/dvPHXSgwH4IF440SagCO7ZF6nFrZ8dTZUFqtT5F3uqKE+uZNfFjro7ZBEOnhwLTipWMc6IU9Z0m1ChRTsvbqxDPQQj7occpgbh4v+WriJXPXUPvkIqjMrHPm+VGeiLuu00szeUNUFUw8LVQLVQiic5SlyCsBnb4LyCFx3gVtQ/5XtpxtR4FN+siEHz2HbmHkRCSFK/BwVFjRZEnDCEatFe78HJx3WOpBo0gFrFoCyX1X81m9+sFXYIEy+kbjyQExGfAkAKddeae+0SlQ6srblmF9MVVkVfjUJ3iYX+g0fe5X5IL7CK5MtjqVUjpsbJ+u74n3zNun035VmAKuw1WQyGlgHCNsOwb0XYqUunGOXPTnew+4ZMgqsoLD5wNqixDelGI4atzyA3rIqXrVYVERbKhcpCKRSa58dfGZGJrq0NLmJc1JQdf5aJUT8H723HtOmkGEZck5SaAMH/9/AfhqolhGHvHatxd2+nfZJ3byk+YR5kCG2L8exrtRnGAE="
+    },
+    {
+      "type": "text",
+      "text": "El texto dice que el proveedor aloja el sistema y responde por su disponibilidad, y que el integrador lo instaló y se retiró. Sobre la finalidad, señala que la clínica define qué datos se cargan y con qué finalidad, y también decide quién accede.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 202,
+    "output_tokens_details": {
+      "thinking_tokens": 95
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cidet8XLTMJbRhLfH6Bvh",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizo **(A) la política interna de uso**.\n\nEl riesgo principal de un estudio chico es que cada abogado use herramientas gratuitas o cuentas personales y pegue datos de clientes sin control. Una política define qué información puede entrar a una IA, qué herramientas están aprobadas, quién revisa los resultados y cómo se informa un incidente. Es barata, se puede redactar en este mes y sirve de base para todo lo demás.\n\nB sin reglas no impide que alguien use otra herramienta por fuera. C sin reglas deja al equipo capacitado pero sin criterio común. Por eso A va primero, con B como la herramienta aprobada que la política exige, y C en el mes siguiente.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 647,
+    "output_tokens_details": {
+      "thinking_tokens": 395
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

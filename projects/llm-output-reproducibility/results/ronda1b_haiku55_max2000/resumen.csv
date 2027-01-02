@@ -1,0 +1,11 @@
+﻿modelo,condicion,prompt,tipo,n,textos_distintos,p_texto_identico,similitud_media,sin_linea_respuesta,truncadas,respuestas_distintas,p_misma_respuesta,respuesta_modal,frecuencia_modal,esperada,modal_coincide_esperada
+claude-haiku-5-5,default,P01,cerrada-factual,20,20,0.0,0.7532114553362683,0,0,1,1.0,2000,1.0,2000,True
+claude-haiku-5-5,default,P02,cerrada-computo,20,16,0.05263157894736842,0.8818628626665365,0,0,1,1.0,14/03/2025,1.0,14/03/2025,True
+claude-haiku-5-5,default,P03,cerrada-computo,20,17,0.021052631578947368,0.8574182111660853,0,0,1,1.0,1088000,1.0,1088000,True
+claude-haiku-5-5,default,P04,clasificacion-ambigua,20,20,0.0,0.39513005454451017,0,0,2,0.9,DUDOSO,0.95,,
+claude-haiku-5-5,default,P05,juicio-ambiguo,20,20,0.0,0.43219334605654697,0,0,1,1.0,NO,1.0,,
+claude-haiku-5-5,default,P06,estimacion-numerica,20,20,0.0,0.4102255450886751,0,0,1,1.0,3,1.0,,
+claude-haiku-5-5,default,P07,recomendacion,20,20,0.0,0.35772158782615143,0,0,2,0.47368421052631576,B,0.5,,
+claude-haiku-5-5,default,P08,extraccion,20,20,0.0,0.7075392612956289,0,0,1,1.0,CLINICA,1.0,,
+claude-haiku-5-5,default,P09,opinion,20,20,0.0,0.41397053441879766,0,0,1,1.0,NO,1.0,,
+claude-haiku-5-5,default,P10,ranking,20,20,0.0,0.49620959090398864,0,0,1,1.0,A-C-B,1.0,,

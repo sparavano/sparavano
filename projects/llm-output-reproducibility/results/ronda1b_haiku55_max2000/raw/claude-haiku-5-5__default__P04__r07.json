@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidepTJpxBygTUGikaPHn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Analizo los indicadores principales:\n\n- **Remitente:** el dominio \"mi-banco-clientes.example\" es genérico y no puedo verificar que pertenezca a una entidad real.\n- **Enlaces y adjuntos:** no hay ninguno, lo que reduce el riesgo de phishing típico.\n- **Solicitud de datos sensibles:** el correo aclara que no pedirá claves, y deriva la acción a la app oficial (\"Mi Perfil\"), no a un formulario externo.\n- **Redacción:** el saludo es impersonal (\"Estimado cliente\") y la justificación (\"actualización normativa\") es vaga, pero no genera urgencia ni amenazas.\n\nLos indicadores favorecen un mensaje sin señales claras de fraude, aunque la falta de personalización y la procedencia no verificable impiden confirmarlo como legítimo.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 712,
+    "output_tokens_details": {
+      "thinking_tokens": 400
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

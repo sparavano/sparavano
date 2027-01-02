@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidesyQuFheyDH1YZnMiW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **B**. El riesgo más serio para un estudio jurídico es la confidencialidad: si los abogados usan herramientas gratuitas o de consumo con expedientes de clientes, ya hay un problema de secreto profesional, y ninguna política escrita lo frena si la herramienta sigue siendo la más cómoda. Contratar una versión empresarial que no entrena con los datos elimina ese riesgo de raíz y da un entorno controlado sobre el que después aplicar reglas.\n\nA y C sirven, pero dependen de que el equipo tenga una herramienta segura disponible. Sin B, la política queda en papel y las dos horas de capacitación se olvidan. El riesgo de citas inventadas sigue existiendo, pero se resuelve con una verificación obligatoria que puede incluirse después.\n\nRESPUESTA: B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1458,
+    "output_tokens_details": {
+      "thinking_tokens": 1168
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

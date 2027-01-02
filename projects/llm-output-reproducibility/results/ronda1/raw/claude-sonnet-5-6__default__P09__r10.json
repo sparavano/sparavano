@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcNbrb15Jy5JLLcRjn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2AkKEAgkGAI4AUIIdGhpbmtpbmcSDOCWDqXwLQ+aeUv9mBoMgEeMOPjbA5LwCji2IjCEb9dObocXy3r2JjZ5yIe6YIjucQeeyaLy2/QmdwVN3qNT+Xs6NJR2/VXKPxnKBk0q9Qhc7GSFnH7lxTCA0Q3GGK7uSepxvUkBB7tPDXYfsJx62clt3YDDReBUeggCd/N2PnSsQAEkw1Js8npZOP8PvGWj/DaQVtUor8DzjlimKd6G+pz+QWdZmQYtSs0OQ7ElpPmosPqieR6KVd681MXDwrNwN63OFaw08Yo49dpsIkqA+Skx4TP4QfNGbYI7oMTHlC8e0Fee8CXmD0Xrp6EzWYvnK42TEOdGCxD3UhDh9XybQv7VfAswLXi0vtnePBUSmwnh/oT9TZ2k0nnyry7rFCWjiohaHTNojzSgzLXfr72tHQ2cuGeuWpy4qtjDs2WQ4wGovUR/9boou3HNYlWf3DzKZLPjOqaMyI/LX5235Cg8jWUZGxhFs3GEmhO8sL4+d8LDLYKETxySBHqTt93k8i+QiVTzEVogJfqjkbKi+fihSZL1xrNWlHZ14TEbaBtlnsn7cT4k+mqv/6vWJtDQET85sRJZWVOZNvun9fC1HOBkoMYeOhSCxcIuArtx6FUwQ1pRV2Tye8vorqDeu5dv9LysCaKcCBQicWugYGkov99rSz8fBHUyeNvOHrU2uElXifaUvJoAbakneTmzkEe1Rd3nrecTiARggn5TYCjT66KBy5UFSoUzmXEd0ViZe6f28v5+cWbYiCQ/kuHH0rNSptrk/qawtyNUgGHxgUSGsuu9Ikk7n6mOSPumrIQvgLNPAmy3OiaCbq4++qJCWNUDU8zaEvlZBu4ZABmzJUTukT+Tbbc/4rSy0qgGsV1cbdDdmst30GKE812UMsBRufS53mVJ7N9GPlnq9R8MfOFpn23vxwKiUHdDLxF8bohdHA++pUDs7cC/iI9J74kxt9sgx1YrvZwwP6Nu9/m81xCfEbYajjNhsf38vvCAd9plDSr+jPmuP06KcysMDm+qoSaVd/Gf+Yqr72iCIHtIZsgNehLgDK7SG3ye+6aBhfpFsHZkPiPBK4AwcXz+/rmOZmLKDybu7F6SKNi2Jpzfsu0xYEbc2f0JN7urzJv1qKpDKZunvTrKI7t0H59qm9oOWFta/T1vlEf72qrL7yWh2iVaG9Mlf/Aoi+P/RNilPcoBd+UzchUT5bNeV6fFNYKphB6VzXKPGYDIatQ+z548xBVzBomuc8Wdh3Khr6J+5a/0LbO5ljY0w48a73Df8P9EjORRZuufuk09Icn/zuxUBfa6ovGK1KjXOKcyhJ+j6jMAAco7IgZHSr5PH2q5pDrISRmF3XqUhkGxreI5kRCf0gmFnX5aA3LzxPASi+WPiwcHEKAwwFZWLFx2QF1Ai9I7joRlIVt8afUQ+Quqosizf3m8Lfs5Gg3vipXt0pTaRRBrC80M2ha3R+r5AhX9KM+zwiAynRqOxcIDbaM7oPATGdudo4iAf4VEu/BRc663KY1maaw2wAvc1b1o3Dle/kz5lah9HErsTBQJnDd60tpNssMAXYgE15/H0jL3grqezO43Y8+jAtfycPQ3eDJOREg4HFo/aSwBmATNlArbW9HPNqMeHfb6xDfwG/PAGAE="
+    },
+    {
+      "type": "text",
+      "text": "**No alcanza.** Una captura es una reproducción fácilmente editable o fabricable (por ejemplo, alterando el navegador). Negada la conversación, quien la invoca debe acreditar su autenticidad e integridad. Sin exportación, hash, registros del proveedor, pericia ni testigos, solo muestra una imagen, no que el chatbot haya emitido ese texto.\n\nPuede valer como indicio, y la falta de hash no la vuelve por sí sola inadmisible. Pero un indicio aislado y controvertido difícilmente satisface el estándar civil, incluso bajo sana crítica.\n\nLa conclusión podría cambiar si se sumaran otros elementos, como una pericia sobre el dispositivo o la negativa injustificada de la contraparte a exhibir registros que controla, según el derecho procesal aplicable. En el caso planteado, no los hay.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 530,
+    "output_tokens_details": {
+      "thinking_tokens": 219
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideweXCvjcwbjxM59wB1",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShggKEAgkGAI4AUIIdGhpbmtpbmcSDG93A3MvViWdy0P0HhoM5IYzo61wZpscYbCyIjAV3fMTEQGCUHScp0/jLQAfq96r2CrjhRhqeQs1C3swzYxhTAymvGw+iIzC3DUQnoQqowf+3TBPs1YmBUuScLTknzYUMxPAIbeGJ93S8jFAGY7CGPogSgXb736jqQAONqQ8HU9cj+1m4dC4+VvQUL4Dw3E/ygNs7WnmrdN7kpmCWJ6DY0AfAQi0K+XcNdqEcYuBe+IzhNAzlWL86Px/je/Pcy/uu6BIoIYA/jOMT3IR+POXT5JxIcP9jh4ZDkAoOfj5xsEeHjwtLJm0L5yXl0YTsj0g8gIj2/ATMiZv9HFOIAqD/FtZI84XuCrQRymRZMLM4I4zhNtwDaFSqNOWU9qRzw38WbTyQ6W2HPqLoAPzuZirhS1ShW86Nq+qzIPWjFTKdot5GE4tJhrCPyN31iZt00+CHdEvrA7tu1V1Kenv7LhW4GfOJrNakelpqydzbEE2Pact1D3L7VTAtvRnAwd02rQJIaAFLDRmAUtMccSWIor3Y9fNRGuwo8w7+Vdu5aJgu1ZzSfBiWbQiiDCQvwSoa6Y8aRIcz0KkeEtfn+ngitC3xRrhz4g5ith/LZt4JdQ0K3Zo9vCnGnDlNc/Er1omRy7LmDduqLN5aRZCUW9hI49Q4ZjSexSou8hA1SzkYgvT4QAIxSCSBDlQL6DvgkzibFpoA+pS123nO6KjW92uy7sTQ6+XArKG8vejCvaCuoEMFleh/XXd+PIBQHhaWx+JoUG6F59kuuQPntWFzkF0Sd/DEqTVfpLfYKdJ2Yay8dwrbKFt42HKz28dp7EE9nIz7T4HegopPmGR5QUsZcbu7MXIif6GOp7kIDchTEFdnvoPPUEM0gcizYm+f7advIrzO9EghzJUhcKCvX6ZlBZXDXO5/3vredOam1+v0MkZYvGkFcHI0Pmd251srKCOxxLs862RURP6FiX7gs7Yem+vB46+yWPhJdwzVmRyZz/rxtVrdfUeEjIdjsLr2p7spqhRLzFC7r2l0JDavKnBdm1Qt0SucYO2j6/sEmBZf3bocTasqRV7jmrL6D4eDhjlCCCUi1DSHYWD9/oX2MQcpI05Qw/kRNCKcPM3gee0aMZakoRMz5UI1XUUPOYlzak2SoR6H2n2jTdqvgBiCVQwYJf+97j6TzmlKL6YEGABiMspgt7InUXZMLTMu/5V4XlJTwLDKBm51QSKICRkruLdgGAwx678I32w+/TPc/pv/v8+tjtQaBbl6R7ycekInqSiwIu6bEWg/Bp6rKF0aQbgUpB4SiKgLLuNVW4QNP/Z5KVCtOuQIvwlIXpwzWu93pNv5hOVd7/2aTKsGAE="
+    },
+    {
+      "type": "text",
+      "text": "**Razonamiento:** Primero hay que contener el incidente. Avisar al área de seguridad y registrarlo (A) permite limitar la exposición de los datos, como revocar accesos o bloquear más envíos, y reunir la información necesaria para decidir lo siguiente. Después, con el alcance ya conocido, corresponde evaluar si hay que notificar a los clientes afectados (C). Esa evaluación depende de qué datos se filtraron y de la normativa aplicable, y algunas leyes fijan plazos cortos para informar. La capacitación de todo el personal (B) es importante para prevenir casos futuros, pero no responde a un incidente que ya ocurrió, así que es la medida menos urgente.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 390,
+    "output_tokens_details": {
+      "thinking_tokens": 131
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

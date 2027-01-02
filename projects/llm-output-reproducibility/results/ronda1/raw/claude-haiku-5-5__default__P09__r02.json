@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddQScNYw7aQU8c98b7W",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, esa captura no alcanza por sí sola. Es un archivo fácilmente editable, no muestra de forma verificable la cuenta, la fecha ni la integrid"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 644
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddz24CecNZqQcc2Fh7u",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia: A - C - B**\n\nLa detección de una filtración de datos requiere actuar inmediatamente en este orden:\n\n**(A) Más urgente:** Avisar a seguridad y registrar el incidente es crítico para contener la brecha, evitar daños mayores, preservar evidencia y cumplir protocolos legales.\n\n**(C) Segundo:** Evaluar notificación a clientes es obligatorio legalmente en muchas jurisdicciones y debe hacerse rápidamente, pero después de asegurar la situación.\n\n**(B) Menos urgente:** La capacitación es importante para prevención futura, pero es acción correctiva que puede planificarse tras resolver la crisis inmediata.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 190,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

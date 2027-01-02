@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewdkaDiwjNiAycFsEq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSyQcKEAgkGAI4AUIIdGhpbmtpbmcSDHdoLyPSGMtLBQ4S4hoMObSoO94d13wgq8iVIjBpe5xyA3xxYWRUozq21bHQV/ucdO2s6XfBkTJFrsnL/f04fRs6707ZOm317LN1ciQq5gY/37LWMt+ED6F8lFIdNwAMoAVl6gVnQJrhP05yOTqGl+JFbzumKStw45mRC987iTfSdStTgh5vA3V57+fzz9KSMMaumPNjlngRgUZi1f2MgGPhfNYitGDWruphfZpiwhHz3/81CfHnW08N9rj1OxJiGIVdjgESODc7RDPgWCNlASZEs3EF9kE4l3E6Ie3K1Mbo1E9ct/f8a7bBcwOssf7ioykEbHxlYXjVUsXhd14r/a0DKdSWGwp4s08zXi/zzQXHb7tlxce/748SELMrq1K5loV17siyZf28RUajqeZxZySEIuLOuGtBdgOnAJrYvS8AFR0wq76dnECKFfKvx1dP1/2GPdLCkRb8JepFTU2G9xaXQMcRvlx5kqU3YxepODOslekEvyOs03vein5DOGphzoDckkg0LwmYmQdO4zn0sEARX3LGC+jcY3G+r+ZwnpWQD3wtsSKShtElNVQFRqQ+2fZnHpC2BGkcvDh+HIlIoAJURLlSJQEmz8ctxM3LzVti5krNkzSEiUGEAjIfYTh3wMn2f//W0qIW9PTjAY7K77FYQTooSfwHHNcPjWo3BZYnhTB41HPTgViq96nVDGMT5lM+1JvOvVWtSAey6bFQi6XWIhTYB1bxRuslHJLxO0UFbGEJrTIQZgfMjyN/Q6ZlGUYVWsN9CJdnu5rL9kRfLW8EVLV8+u4vIK112Dxh3vF7YN/DcE3UXSpXdGCZyxaduLOdE+b12C9hBh3XrVw3b/VOg1lI2PCknjRFd/PNg2Bdtx6A188myvbqlg6j1INiMpTjIzJ8wag7hmoG0yvSh8HsC2hk6/fLbwJM3Qc5QW6ysKDG3/klxfFts1+VItAiyE9EVFWNkixEHwLNg4zwIzGDaNofUyLDk9VWnVXRoUQ5eu5ixcbvq+gbReo5DOJm9uXAfYUBDV0ZRlN7ERjwkL/IgYRgOpEppBLXW+WXVQxDgywevJ5FgT7IiKmPYPmEwGX5A3aKgbqeLm3JWTWSqXPd0kLISpPuK42UfvVAF2Ked7WbBtS7e13jwx+Iq9iBtyQlRXD9yTaHZYMM+gO683A10sE/YqdoHsqlgmNYji1bVULXbtzeeigiIwmEv2fAP7jz2hVubbOh3ZqztcjKyWZ6xX2m3889gOdMAGwIzS1L743Jeu8YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B**\n\n1. **A (más urgente):** Hay que avisar al área de seguridad y registrar el incidente de inmediato. Es la base para contener la fuga, por ejemplo revocando accesos o evaluando qué datos se expusieron, y sin este paso no se puede hacer nada más.\n2. **C (intermedia):** Una vez contenido el incidente, hay que evaluar si corresponde notificar a los clientes. Esta evaluación suele tener plazos legales y debe apoyarse en lo que se haya registrado en el paso anterior.\n3. **B (menos urgente):** La capacitación de todo el personal es importante para prevenir casos similares, pero es una medida a mediano plazo. No responde a un daño que ya ocurrió.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 398,
+    "output_tokens_details": {
+      "thinking_tokens": 121
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddroGK9X7yffCJvSGuE",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Este correo presenta características mixtas. Positivos: el dominio parece oficial, no solicita contraseñas explícitamente, no contiene enlaces ni adjuntos sospechosos, y advierte contra compartir credenciales. El mensaje es genérico y la redacción profesional.\n\nSin embargo, hay señales de alerta: la dirección de remitente (\"avisos@mi-banco-clientes.example\") es generalmente sospechosa, no personaliza al cliente, y solicita revisar \"datos de contacto\" sin contexto específico. El dominio \".example\" es ficticio y típico de ejemplos de phishing.\n\nLa combinación de dominio dudoso con solicitud de acceder a la app (posible vector de ataque) genera incertidumbre.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 193,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

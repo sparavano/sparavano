@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRzZGFRnojx1Na4puz",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS8goKEAgkGAI4AUIIdGhpbmtpbmcSDDsHqHSUc3DcFMr5dhoMuk1ALHl7C2jzRpOPIjCjD2/JrlybeuIysYr9UkZFWBuDfeiiMo5h8Tzn+n9m6bfZlGiwf2BLNXbJC9UX+Csqjwrd4GcdhSI1XGvC1FZNU2ils2Lj6q+2fCPz/ATrEdwnvxCO1PKqLpT5NC9W/Ikc7bA/PlszO4m9wl8iQLsVuuFWI+zEphF/VhOmq8K0szzTx7gyjYoIfxfb7zKrqOOZts9eQBu6sPV+o2yKuwCpUxonKVIu27pJOiJGifGA/rRNgI1UYt1SlMvzT89GfOoe27tcPYmfslZJ5Fc42QvESB6eYBL6I0TfhlDj31+c+NqRwCManhPBfU/WHlVHLjkLYuKnRQdwAhgCMdw+JFV9VUTyYiuUVj3uOyXDzS554jCGKGjJQ6h2ZTESb+1VxwJnjgpSPbO2vKz6zMwajgKKR/HunYO1fCxDVSGljSGSuB8vv/o+uo93JMJreIZSw06OjzzgnolSIpSeku8pzi7Wt5i1hMZx2qTNJ+bmxVeW2m6/ES0ig2y3NBOGHeJTrykLWnsrdHpwxonqcvWlmkA51YkwA6bh9LXATEik+mTxSpmHPNPGfPgHIesAliHJB8q2GmyIdAKFYqnVHvVCR3MeK53IZDoLJTPsL2DkdPYv0ELTj3tvoauR6WcQGhxQrqYel2Ep9izCBJX8MiqENkkHkRdGvdexF2jqXCT1j0HXcmltGcdqaWRoYowaG1Gj20HcKpkh0vKxZumxMjN63wGrF+wMYUYrB0/YALt4H1ghnzUIFUOuUpgymjm6PM46m8IKXjWA8FgtSn7gASQHAzTowtsfAv7ziZi/5gdkONX5hLAFAHbtBR/3oOxUnTf3PxM6f/xE0gJB/p5dZV1EOPxKYnJI2uejWthxqc2lM5oNByrQZdd14lT1L8d2o6oLArwhc5KQQCNE39NqqLULG3VN0Yv6v+l3Wjv7b5NDIVvIMlMhYe1tx7q1L+579TvUJKm9gJ9aTQtoOR5voUqxD01x86xvSu91WsI57aHJNRPaE8wnqSC2eqYshmfuUPMbSrJ95hgr82/Pd5egDlUbEXyjHfQJwy6eT0Vqu582MnLRRn7Za1//thuzMpDJKLirW+YYV8XwSn23WAR85yBMOPv/uevPk6oGEmdYW7KPxpuE5wM0HDJRq1SmMLkKgKn4XP7rh+NHw/zF0EOWU9+TPooLY7iv2ZuG9alX3XIi6Jf3yH1gyQNUM07AzQvqV9aXS32H5vKHy5yndRUWbk+ggPbNW9q5AAjPCqe7C1pZYaP+BHLji1iWsgHnRjVMXaBp1OjuW2IMqusB1NA7cWXKJ1zyqSmO/OmC64foaZxTgH920Q1Y4VvhbLA6oiswao+DdKcbETBBt/2UVDUX8JHbqoDKlXXJj6MVeVdZntnEtzrTMcaZ0RRxaqal3QPqI08zWkQlxWSpD5uslpO4AeE9wFMLBt8IXjHD0BALMny+ZgGVPJZDrUh4pPAm3T3BmrPnGyhdSvQlEhRVxSUSCppbN2CN7JtLllB/vNFBkrY0wNoinMBqtI39jlSqOrIQBEEw5dL5w6JMmwoStw3csBjZeQe4roNRONYVVQg1tJk0KxcmQpal5Nsz23dMB/Rpb8LAXqY+6DCX3BQQ4Ua6q1fo+cPCXDUEr0ni0fuNorXHSHmMFn25esxPe0DBaWob+e/KGouzxIs1Oj2NvuQGZvYNSmJkOpeW90gLeJUtvDFOYRqv4AtUT7ssas8dK4QZpMERQDX80BMH44BMlPK8ZVvNt2zng/ndG/CZ2Idh0oEJAEb2dusj2rcw3EZUtGGuiUBblIgrkRgB"
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B**\n\n**A (primero):** Hay que avisar a seguridad y registrar el incidente de inmediato. Así se puede contener la exposición, revocar accesos si hace falta y determinar qué datos salieron y a quién afectaron. Sin esa información, las demás decisiones no tienen base.\n\n**C (segundo):** Con el alcance ya conocido, se evalúa si la filtración obliga a notificar a los clientes o a la autoridad de protección de datos. Muchas normativas fijan plazos cortos desde que se toma conocimiento del incidente, así que conviene hacerlo pronto.\n\n**B (último):** La capacitación es fundamental para prevenir casos futuros, pero no resuelve el incidente actual. Puede planificarse después de contener el daño.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 535,
+    "output_tokens_details": {
+      "thinking_tokens": 251
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Ciddd184MNXHbUUBEsppn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlAkKEAgkGAI4AUIIdGhpbmtpbmcSDNxcpjuzFN0I8OSjwBoMdBt8F96SNzQj9EjLIjCLd2ur8dbj/qLCYZ8TiJGAGO+S9ambpPLBJKnmRqn4lGC3hhNb0bMXd3v/zlgNNuMqsQjOP8/ate6woxJgkmF9lU60bcM8mdchn/xQ6LI9N9st+WazY2Dzcfq6h251ZHO5Z33+URNWMhjZKJ42Rqv4QdTt7pm5QDB/Zp0m0M0BLSsEMCAmtpdE6vfJ/jTzfMxHzQju6lZy0inw8WwNVCEN0yfD4VBIBZf+7yqkK++A6s55WRT3B8N6KH3+j41zX3WJL2QJxg3lFe2uzr0GfRw+T1VzUYbKA8v9ee/TNtjQSZL8eHM+j3x3NrauL7vKq8/zXlqhXxd7SqttdNOcmcb5DP5IlFJw++IG7lWvezf9lLvGcS0znv5wW8mK37DCCpBIcA9q1lpBeCQOSsbVxGoNYoQ+2YVN429iH4BkTtA2hrvUnOxPS7owYgglqhXuNKzS72B6KHSEFUuxqDRHTzDOrOCfeaxv0rPU5cucbnW0Qkd8HRDC+e9/n6A619CVTpj57BKDkfTfIvp/m2UuGPPY/c99DmEK3APJ/ZSskXpCvRwhkPDuuBQtUYT6S/OM43EsBT1Hed1PH2abp0o7J3/WSzD+/fVii3hila3CmGg5y59/efAX4VVq4CcqUR09RzbjzJZExN5mGru9YncGODrsc8xg9INU+ZI0CIErIz6kQZinM72WHScoyq/Plo6MicJ8uyOPfNGfbx5eRYBWVZc50JXEmuTAfzC7fBocgKBGMqY4p9Sk54660R6uT0VQb5eecGKcpFURwNLJL8Pi7M3cvPKoiup+JINw9C2+aLcBYODdiaUOZAXRRSTAveG78G74Vr/C9tmoFK/fiyYDkiiND/SiCNriBLXQyrmgEeY7TOgmFuNZtuSBZBFwFi9VPeUTofRBxIhZIdjY1ZKEP5iyqeDunx5ZBZO/4aJbp8CRLrEvzoMD0jXq2mtBSoj/dcM8bdsqT1m5us317OLh1buH5zNRfqd6qMzcnPEUHLkzdxD9ZBZZltx90ipp7zkR5CywNvfy67gBeSk9QLnxkT8CgdW+Y0f7ZS00pkBWUnJNEdevD2s3xnFM1hFhihyNM0fpe7ZAdMjV6Od+Cz0liUfpD+gFVuViRcyf7sZzsH1JV1MU8y4FlUgav9nH923zZFHcgcw3FrhcBUzysakbHZc4jrxgL2oHa5RvEHEZ/MO4lICrQfTzhDF0bE7dcEz87r1keuh0GRIUYgmiINjSYzTSRrhkpUTWiDtpwv668ndR4ol8P7mAuBzvtLnXuQNCJupy66C329bQEbgAdcnHQPNKaRv9jAO0q/4Fw0IDrw0rv4F3aem2oRnxpqNkBQTY/1K/NBmLWYhl7pv/CSKz/A5B0z7U1hK25l2rS18ACdbE0/li8jI5JjrbLwloyNPoplCV9mTCd4Aoc/hwgUwvcI0Lr+N81wz3ijDhGxRLpd2dTXaq20PwUAiubkOYKsF1WFcltYpzZwvUu42x0wV8pFhp64jxoRgB"
+    },
+    {
+      "type": "text",
+      "text": "**No.** La captura es, a lo sumo, una reproducción de un documento electrónico, fácil de fabricar o alterar (basta editar la página en el navegador o recortar el contexto). Negada su existencia, quien la presenta debe acreditar autenticidad e integridad, y aquí no hay exportación, hash, acta notarial, pericia ni registros del proveedor. La sana crítica permite valorarla como indicio, pero un indicio único y controvertido no basta.\n\nLa conclusión podría variar con otros elementos: que la contraparte opere el chatbot, tenga los registros y se niegue a exhibirlos (cargas dinámicas, especialmente en consumo), o que haya una pericia favorable. Pero eso excede el supuesto planteado, y las reglas concretas dependen del código procesal aplicable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 482,
+    "output_tokens_details": {
+      "thinking_tokens": 193
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

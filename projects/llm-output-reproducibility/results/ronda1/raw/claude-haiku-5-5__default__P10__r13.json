@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSMizLRgPsCNPspxBA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvgkKEAgkGAI4AUIIdGhpbmtpbmcSDGYovEaK6tFalesRFxoMSefmZJlLpi+4YZ6rIjC8YtdHd/G7L4RU5yRyxvPPUaRwAWU1o3yz4TfXXUIaMzgYzD5SO65RBET2ArGh8KIq2wiVOglX0GBdpvQ4OZoJneiwPnFwQpV5NdjqmdiOycXynZVxZLUgu06AS5ZUROX6m1QySjY0V7fkDBzKimD9Up4bvG6iaKNSkwjRxl6wxFE/m9oYK8W23aYOf1+mxZx04NMX26/2JUu/x6U5ZGHGN5BWKNIAOJ8PGc52AY5nNx5+b8MFq7pXW4zDxEwSUMhLKmcJOeO0GWzU5e3LCFvsXwiyf9ox04zj0MRWZtJwoPdbl3BucX1yoHzFTNeYjNsTQPRVt2bfIMfz5wFLCppJRfdz11EilgEa3VWCcaot6UY42QOStjUxSVugkto8U1teshZlTFh7q5zvDX6mpVICUow6xEqgRBujVbOy48cYbgaaHjD/KeKB+3m1bKiCyA5AmffDjaMwC5Xy0U192HmIHJfnVnv1Te2SRm2o72/+VV/8oB5CuoQyOkARKjJC82dQkb7Uyy2uzyKpbrN3CwZy8cgpMPDgK8I/9EeLi/YvAxSAFELrQ9VxRYroh8IjtB8ghNBjv70UZvMqj+AYQTjs41EmqQ/LOkyPbDB2eTSDVr7vIkqvtwgwiQJVvcK3NPsQnW8N4GEK1NKjpog8NnpHG/yiHiB8OQujYwkPHlVseaJPLHuZBKtkuo0vAOs5B2MjJ1vRLM3RxeT2cFE5WWsU+mkUbv98tv35k6uKp0mJw1wlrgJbgMJwajZd2oOEMY2cw1Ik8ukHO4EOJheAzJo7QRGHFZPlARI57+ijMsa68mg8iecnAJy368gvsEfsKed0IZimjduu5pgTt+UewjllYoDUUPvoq1uq32BDifHdbkVmfAnE3kA+0y+SEPrln0EH6vx13F+59gv6bvqHyuQYP6WN50Dg1L2+BzkWPSo2RVsV3MKLQq7ZtJPGU7hKSfzVos6Cx7hIC/QErfJc6DHjiDnSGijWa3c/SLWDGDl0i3NjDRmmyWfL2hN6Xr6OiZmffDVVsW38WPKADbLYSSjzA1LQcKbIHHY1hlEvme5DwxFBMrGmgOTFnZfO/pseBUZPQoJx5rn6HXSRpMnNoQMADQukHEyRGntPcyna5anhnMF5KldgzcZhjnlY0LVaSV8bvGaUgAEkF5F4AoaRe8Aomj9DTaWKJgV2djp5ZNP4rk7edsz8BbZJ5EJvMK+xSJ+iErcSJ7BumT5e6hw/NTe8+tL4IjulVWhKcYBUPw2o006scRdY//nJo1guKHr7cj9BkPjy1yywNJzibicYfqzpiGHgf3FSrrrBiUUg8BF/yodrFK482VH0/AOkv7oPDGs/BteITJYu2xLuuUdzTyst42OtAkybKTT0P5fXv1XIpnIwae7V9GI2q5vB1BfAcXbIm5Chhhmip/+G6sqteGmIA4hlQKve0ejyOHMcOW+ycE+kxESulN0m2/QRqF/JNXEeJkOdHoTf6UsRRyjWV+whvGPhvwTnNoBJKYvwgr4zPV7jJWXXFpE2QF9kCEs0Bf3ZUvEhlQ7/lEXxwJT4XhgB"
+    },
+    {
+      "type": "text",
+      "text": "Primero va **A**, porque hay que contener el incidente y documentarlo de inmediato. Sin eso no se sabe qué datos salieron, a qué sistema llegaron ni cuál es el alcance.\n\nDespués va **C**. Con el alcance ya claro, la empresa puede evaluar si debe notificar a los clientes afectados. Muchas normativas de protección de datos fijan plazos breves para esa decisión, así que conviene hacerla pronto.\n\nPor último va **B**. La capacitación es importante para prevenir casos futuros, pero no resuelve el incidente actual, así que es la menos urgente de las tres.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 426,
+    "output_tokens_details": {
+      "thinking_tokens": 199
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

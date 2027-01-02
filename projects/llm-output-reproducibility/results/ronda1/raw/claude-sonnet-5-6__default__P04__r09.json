@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddWqxjDuq3vh6dqnKhG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiwgKEAgkGAI4AUIIdGhpbmtpbmcSDEG24jesdR1GTb2aKxoM5zyMlr9ThwcOqugjIjD0a/2mRilxo2yEmGB5n8lRbSZa2naGg29CEZ30fETN24yj0amOaGXT8pAY/m/bSiYqqAf+X+xLhCkVSY2KdBTsOPr694cHSscsuqZwdcLiPynRvEVSbeKUBTiyo0PI94NDdpqtV8M6+Xan6sxS1qUYamayYqwFI2wpAuzam0PazTZeUac2SOKhbv3RRY51/pTIeoKXYYT20FxpM2IBKizUoURt0TjsLhtOoMCXWogG2zPHzkPkZ3da3QjX9DVi8CKaxI+x29Hu+k8Fdj/e4LlLmhri82b0Qcn4hxXlL/A/MC0+C48xTC2O9dT/3vP81HGtQ5EEpXiKDMHqyFtm/rnDrXy6EpDt4cGDkVU9sATxGvxC5LkEtaG8/DlYggfrZlzxrkHQRdeKmzEnKqw6B/BTjZGtrB4j3NVEdHEjv75ZFISo2+qSoJv4jioo/USW7MMbJnw3YacTNOhNmTNF/OGBBZ4dzfCVZmlZqGxVOU1YvLmDaltUA1fEfq7TORkTQJ0txjRzb/BYFwrLjSpnyzSVRqKbUrTvsjkIlG22iWhWdqsN6N9srRxB6AikqgjC8ZUGjtiT+D/yUSx34Z2MkNS1eST9SiEqtKt/C9jy9sdeOnxe5VMNuwld/Tl1N7MOtjYpbLSi/ykkQSWolMr4V3FXMArUyH/pGbkEn4eL6DBk9iuCENSi1GZ1IJ741IZT1Y03Ze+j1mgYt4VlUQgRHvAgYV4RPW0lliERqXx/aDW3MJYGIT0POYSwBi4H6k4kh/GcdUmHx5O/TuVzBo3KD466ASrrnQCX9QHLGUuqcn0MNgjUdzR8yMOnVvpHuRMWW2dqfHbgnFGY5fm7WvX+KqnMinHznMJ0bk45iiGw/wDLwXVdZreGzVSGt6h+H3WS7eQJ4kiojnlERn6ebKjfPFWglaiU/5V0eWz1Qv+cTx5Fx06F5CX515Dy04C+xdEyiPkZbgZiferm8yf4YNjFJfB8CViJXj0f57nzbHKLER3PXtWJ43xq722bxwTMyxaRwXH5oybFmPYJXeAPN9dVSdNwCxOTr8S6giDHfLK36vYR+tuv+GRu5irI8lUj6DmoJ2j0nJm1WFQmBbPaFptf7/Fxq9xWGBa1UIYm6U5Bc7OCB+lddih0f2EHcZ08SH7DPJubwsYN5w3sECMoCT+PlOe10aUoLCvAR/8RwFUH/vqyYnJXAGKgm+ZBJ3HWfiVNtqbI3JH/MQ6CrtToQAFklf0+zElRjJawAD5Thhs6eijZW6xLkvR5foar9msguQEmne9KbefkghXT1320hM3MH1lZM1K3x8JmXVtkLJkYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El correo no muestra los rasgos típicos de phishing: no trae enlaces ni adjuntos, no pide claves ni datos por respuesta, no amenaza ni apura, y remite a la app, un canal que el usuario abre por su cuenta.\n\nHay señales menores de cautela: el saludo es genérico y no se puede verificar que el dominio \"mi-banco-clientes\" pertenezca al banco. Aun así, el mensaje no ofrece ninguna vía evidente para robar información. Lo considero legítimo por su contenido, aunque esto no autentica al remitente. Conviene entrar a la app como siempre y, ante dudas, consultar al banco por sus canales oficiales. Si llegara un seguimiento con enlaces, teléfonos o pedidos de datos, habría que desconfiar.\n\nRESPUESTA: LEGITIMO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 458,
+    "output_tokens_details": {
+      "thinking_tokens": 166
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

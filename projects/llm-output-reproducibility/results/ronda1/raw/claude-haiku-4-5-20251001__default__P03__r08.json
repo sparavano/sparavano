@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddrKFL5UqNqv5YZYn1p",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "# Cálculo de Interés Simple\n\n**Datos:**\n- Capital inicial (C): $850.000\n- Tasa de interés (i): 4% mensual\n- Tiempo (t): 7 meses\n\n**Fórmula de interés simple:**\nI = C × i × t\n\n**Cálculo:**\nI = 850.000 × 0.04 × 7\nI = 850.000 × 0.28\nI = 238.000\n\n**Monto total:**\nMonto = Capital + Intereses\nMonto = 850.000 + 238.000\nMonto = 1.088.000\n\nEl interés generado durante 7 meses es de $238.000, lo que sumado al capital inicial de $850.000 da un monto final de $1.088.000.\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 117,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 218,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

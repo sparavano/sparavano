@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideZqo1HjJ4TUxYEwDL2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin exportación oficial, sin hash criptográfico, sin metadatos verificables ni ningún respaldo técnico no satisface los estándares mínimos de autenticidad documental exigidos en la mayoría de ordenamientos procesales. Es un documento fácilmente manipulable mediante edición de imagen. Si la contraparte niega su existencia, la carga probatoria recae sobre quien la presenta, y una sola captura no impugnada técnicamente resulta insuficiente para generar convicción judicial. El juez puede valorarla libremente, pero en ausencia de corroboración, la sana crítica racional exige desestimar su fuerza probatoria plena.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 180,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

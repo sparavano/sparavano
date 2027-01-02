@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevzTz1DE1iSdxk1jSn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola no alcanza. Una captura es fácil de editar, no tiene metadatos verificables ni cadena de custodia, y la otra parte la impugnó expresamente. Quien la presenta debe acreditar su autenticidad e integridad. Además, las respuestas de un chatbot no son reproducibles de forma idéntica, así que el contenido exacto es difícil de verificar sin los registros del proveedor.\n\nPara fortalecerla podría recurrir a una pericia informática sobre el dispositivo original, a un acta notarial de constatación, a un requerimiento de exhibición de los registros a la empresa proveedora o a testigos que hayan visto la conversación. Sin eso, el juez probablemente solo la valore como un indicio débil.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 925,
+    "output_tokens_details": {
+      "thinking_tokens": 657
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

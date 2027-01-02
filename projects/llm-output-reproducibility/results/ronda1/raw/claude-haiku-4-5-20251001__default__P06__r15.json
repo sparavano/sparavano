@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddvkE7QeF6RyFdCoTpA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Análisis de Riesgo:**\n\nEste caso presenta riesgo bajo-moderado. La IA genera borradores como herramienta de apoyo, no toma decisiones finales. La revisión humana es fundamental para validar contenido, tono y precisión legal.\n\n**Riesgos identificados:**\n- Errores factuales en el borrador inicial\n- Tono inapropiado que requiera corrección\n- Inconsistencias con normativa municipal\n\n**Factores mitigadores:**\n- Supervisión humana antes del envío\n- Responsabilidad clara del revisor\n- Bajo impacto por error (reclamos son comunicaciones administrativas)\n\nEl riesgo depende de la capacitación del revisor y protocolos de control de calidad implementados.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 138,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 200,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

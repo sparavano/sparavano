@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHhjGPeUUi8Drv6uza",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5wgKEAgkGAI4AUIIdGhpbmtpbmcSDFppcmtyHyizryFOQBoMScyx7nmeeY/LAPJoIjAGqzQjGEMpNYA+OazLhPENIwqv8JoetAAZFizFji+FzKBAXNMYZjZRWpOhx+uiP7QqhAj1ND98gARgHlfG/8oDJ1EZv+ZnQbBPR+bfUfYjj+aGUTJlPaZn8F0dfpZruu4SAyVJ8aQmHvidmmuFPHj+LCytPbbfjuCBi/IweZa1hUGqExzbKWmGuf/Bcd7C7gVReR5HRAvrO+Gjyhx638XZwunILZ50OxpDMDq55g6yDDIrjpe/vLEvB3FTqZW65HRXJAOJrqtrh7kAkvPBMLW3IY3B9GHJvgMZs3mSmn3XnsYRWCaqumn71rWoEIi3ldlVXa0LRHsRSENLrF+83aq/8YJJSX+HkyjEkF6DuHWcLi2Zh7a59mD//Y33jEc9B8TAqqqWS3HWpVmVpyYkZSlEfSpV688s+KKX8ioxcdMvqrHu6RASyN2d+R3wbxlF3pcK02LUXvq3XlIaC1DxHD8XCSu2vA9GFOJi5GX0A131npHvUsSfFSnwrxQuCjGVZFVHXMwzW80evlr+X9ilv838N+AdH4eMCj0fK6h0CXdaMtOxDKhUXzGAhEs7EkoonyFAnLxTmzjdhiIuYo42bGzq3KyA6rpayEfFVD0TprHRej+OUdAaqhvLLGaDtYJqgFkiitCQ5o7faGPqS4usm+r5mjOnMbnzN0TASMs4SzBg/wVNhj5AYPpZK0P+RWaXUns6Kjp/eZtS8DiRJZ5DEwebbxKLZ/Z994i1pnZNX2OHGcW6MjuTI9o2sTLLCfNEFYSxRENRApouyNxJBgQJERWtbnmkhUzqeL7fwj7jGiM5cMZ1KRhEunhO76Msb0lYwwmwRAsMXMzJuPm7w9z5+5wUuMJdLpEwQLqDt6b1nZb4IbphWx+CGAmjzHe2e2O393lRozwoi70pJSEVyw39jOAJF9yt4gKgornRy/hKulBvBhNqKwuUJxGZbWwjNfAiWmA/A7LA/+hyh6gj9EUgbFbsRPleXfG3iC3+HnNHoQcCAI/xHt2XNo3X94Z08/HdcDm/Dkruw+EZ3z70J5zSNB0sc56d/Bu1aWpa3cHeL57ndIO7pF2O12W9lU4d8uIWGWU8nzIcMCSbX+dFLaGTCj1bQnLwW3FFoPd5LPeSFY3FiukIsffvI/wCAc1SmMcOMp1Qqh6iXjkH0eQwVrF7uGa/qM5IqGgLoQhIF3s1DBDsdE0PVaEwfPZKSSn+VL2xsSYHw1HzCYZzpoFUU6WEKNyr2LftMY9EJTAV8mLhMeKhvJ6k9ujaQsC5qCMCIA72YB7skH6FYTJpap3AclW6ziHCKEpurhD7rNrFnqWWeQe35p2KbhlB6Orhp7TJ9gHRUGI97zZ5GgaIL+ThxRtPUYDwuU8FL604HBBvHEv2VTsZBffpLZ3Kw7apdyPrVbUJoo0FwxFnBSCgCd/UxMkDmIboJd6b2qmFghgB"
+    },
+    {
+      "type": "text",
+      "text": "Contamos solo los días hábiles (lunes a viernes), empezando por el lunes 3 de marzo como día 1:\n\n- Lunes 3: día 1\n- Martes 4: día 2\n- Miércoles 5: día 3\n- Jueves 6: día 4\n- Viernes 7: día 5\n- Sábado 8 y domingo 9: inhábiles\n- Lunes 10: día 6\n- Martes 11: día 7\n- Miércoles 12: día 8\n- Jueves 13: día 9\n- Viernes 14: día 10\n\nEl último día del plazo es el viernes 14 de marzo de 2025.\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 507,
+    "output_tokens_details": {
+      "thinking_tokens": 282
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

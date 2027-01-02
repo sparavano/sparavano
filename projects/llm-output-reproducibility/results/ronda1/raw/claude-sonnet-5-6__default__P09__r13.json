@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Ciddcd2GwpMACdKLc2AJM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS+QcKEAgkGAI4AUIIdGhpbmtpbmcSDIvw1/25MUGyCjdfRBoMW9fOM4gDkt09MbJFIjBfdTc2W6FVJWktnHWMFxnoduQTWr0+9XlrItj18TwS9rTHWSPXe6LpS7LACQzO40oqlgekK+49pBQENlU5l3KxjNq7Avhl8gsdx9Xnu0FT1GwdnkbQlkhEcKaes2Fe6FVksz1AhtkZfwfN9nzwKyKP5hsm5JEp0xec2nQKgNCmZq2jXZZc9Xjrm/0+BUnLFi8KpySUwgcLF6LSHDrmPkYn+A0qZdr+ScNCS9MQXc3EX0h5pw+GnkKtkr+TsMVUCX/3H2dj/DwydUBmnM6jF1pFte6eTuJrUx3Gd4Vdm5nqnFHZeGOTcmshSTjkPGOyJ3DWYhz0UEXo+lgOnTDgfjht1Gob5Aj9g8o2hR4KcgQX2NWq6ghL0BeL69epc9IWVgn70St9OO3EPBNGVI8yh9UPhf+qSPU4BhHXsU8moZtQ0zt8JfxFBG3Z+9ggnRCcvUh/yXmocUYDR6Mxbhjs5d5hfpAV5VXBmZEA1/nS9umtNZmOBVVfl6/Not7btCcdwWQnmujRfuaF+vTpQVtllrhnVeZ9MK0nyx3ZFnZfGU+AbYRYTIBKNt9xp1rFrEar7DMYSy6PHpUBmn5+f5+bgNOqj2zdbMG38thAnmkTYYufOSA6VbpoTZ+Wdp0z8Ujg+Bl7YsF4807DWGl+hpX7OYjI0XLfdTcnMKUzT6H1SI62JTLgKCin2ngW6F0UjwVSIBfwIzlPUWzlXCWpuagdY1Qt0Bo7QUe8h1L+KDw6mokGHY99S6rKHoHxjlc034kHS2INCntXM8nQozv9OBZql0eqoAfl1w+U+C//4KFJw9/4OMJu2HdQNCTnhViwCtOFbFkUKNWuuXL7ca0IP15Y3L0CbwGoTJja5lNjVBb2l7ypMDvUfAN7uX4O+FCKx9APE34ql23VqcTKfLmXPpswUp2+dTxxnY7S0qvDjCIg6lHLWBXuhN/9N3/IabimkcxRpqqUpctZlcVzVZB0CqMYrUOrKZZ9DucV7hsJ91fztHoTLagLWM8buxcOnFRJAzp1AQ3tRKNbid3dwCV1iPPsh7i/RC/0OGqLaVsA/tnGQtuEKrQ3lRYtAC93QaLcZ4BGvgnLDFO9jJmcB3siTeZgph1aX0tYeWSQRTYviDtCGX/curDR4K7cTMZllO0g9Qi/Ik9eOwJbq4gaQPM5HjN0rzYJdH6PTx6mnoVtcslV9UAApGFOsrize2ZhQZMrTLsOELVkM20zRWCkOUv8aWS6m2gcI4TV4NzufjOSqYBkXmvyWZmoIw29BCgjLwEej64H+dL6xRux+8AzAGcYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No alcanza. La captura es, en principio, admisible como prueba documental o indiciaria, pero es una reproducción fácilmente editable o fabricable (por ejemplo, alterando el navegador). Negada por la contraparte, la carga de acreditar su autenticidad recae, como regla, en quien la presenta. Sin exportación, metadatos, hash, acta notarial, pericia ni otra corroboración, no permite verificar autoría, integridad, fecha ni contexto, incluidos los mensajes previos que pudieron condicionar la respuesta.\n\nLa sana crítica permite valorar indicios, pero uno aislado y controvertido difícilmente genera convicción suficiente. La conclusión podría cambiar con elementos adicionales, como registros del proveedor, una pericia sobre el dispositivo o la negativa injustificada de la contraparte a exhibir registros que tenga en su poder. Las reglas concretas dependen de la jurisdicción.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 469,
+    "output_tokens_details": {
+      "thinking_tokens": 132
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

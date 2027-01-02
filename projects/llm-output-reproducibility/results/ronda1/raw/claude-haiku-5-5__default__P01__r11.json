@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHEEHgj4PKcRDGw7PL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2wYKEAgkGAI4AUIIdGhpbmtpbmcSDGgMmL6nMVHwypW6DBoMuvmHA0bQ5Nz8tcfDIjCRpOx+PbXpuknfoLaIpuFyA4QRZbmP+p7I8VAcq6fPky+Sv+AW5iJ91WUgx9Ajbv0q+AV6B3xYO+7KCsbljawm6HU3ziDOXXSNtt4wYUJNcUjwI4AgMXpmgzOr3lp7Svl1BjaPgSi/9xydeZthD5Q9eEQv51CPzj1XGJhagG60ifbdwHd+fPiEBcPWpQF6ylfCPZLhsOB709cE/cHM6jBiaEt1FELCUi2BG366D+MXvXjuQIwTOI5JeCIO55WGfeEovKv6fmiIt22tS0BZudL8VWlxFBEt7gTG2aCwvbsM3BXZ8RcbGdYj/vJf6SVscPpCVc16WZlSSneDEg7HE0q382mccKrtqhV3T/E2vjXuxsm2+lXHaLh7CoBLJVaH20FtlDUpXt5Or68fFDxWu2Q5iKFaV4DLWG3n4gbbhfFvQ6ReqcDtW54vWM60gpUuoCsjy8SRYNAnGUNh0l8oZxEK0b+61IoBLHW8wdNXfTCdqZzjWumJG6IvGmZ/pColbHpO9Yiy0RDHBY2jxTgbV0nVmPx4r/HA8AZgvLp9uKCWuF7MpOo1lqw2oRxhgAFMoIciDH69siqAJx7LEMKMYbx+JFxu2GMb72cA6ndleBEPepX7BV/mBpVhThho/tlaQNlilrwqu/RIjQYIx7JslPakYRQoImHQusRW2wX9sSip0D9YKHpOGtjm+GW1pCOu4pDsX0/LFCMtUBF/pDOsJZm9SANpcv00gn5XqiSJqjeTPQ+7A6tp4lTp0UHqfgP92ShINvnl8HEKMw7hnRDE5gZWJEnXzuGJr0HDEqfa/OMKCvPySlcZtw4FcqCcfAebr3vAdI2S4we0s5tpqPgA0ttZbjKHSxsf8I3vgygN+KFihV7FICvPI71Z/lxqkKgYn3pguwMCwoD4449tKiO8sU8lRSkXFRj+9qw63TwwsfEOk3VuzulsKchC5S9qgnrpQoeO7Nwyxxy+PJAAWajjXnqnvweBwRZrySbhx6+ey8cO5W3eqgzydLDx/iEwd+SoEBX9Z2xBcx+doAL3DM5KfIOPKqtR+KQ7c1oHv2K1MzfVakxsEYlbYuVfPUyXGAE="
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación el 4 de octubre de 2000. Luego fue promulgada el 30 de octubre de 2000 y publicada en el Boletín Oficial el 2 de noviembre de 2000. Como la consulta pide el año de sanción, la respuesta es 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 240,
+    "output_tokens_details": {
+      "thinking_tokens": 100
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

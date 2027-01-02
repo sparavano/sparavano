@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewmQSrr3ji6vuHQFgK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpggKEAgkGAI4AUIIdGhpbmtpbmcSDD2VuVIuZmliaB9suBoMru4nh/RffPv6drXQIjCPLQr15jko1M2kws1YYkMeejIUBqWTdUlInHjmg0zoo6qlv3QyR+PZ6V5C3engk1kqwwd8wS1KtVxbCpVH8D6w+eggjYRvx8zoRCyC1/8wg04eAUWry3w0sLXgjpYsgTYAXcCYhC5whnp1kI2CT3CPCan61UVDwPWCe+F+XCsK+nei13oQ+TynAjK9AxzUucfoxIIsPEjhzvGuEiOTiEt6kvrh7v3Moji/n0ntmkBQqSGYLzA7oxY8IY/ljLABwjxtrluI4StQ2c7LLLHfpiqqrhPtG4Csc34w5UVGOfhXXzbTHIfb71m8p3eR/QuwKMG3ljqVSxa8t2oXv9IX4Jbmwd6dxNxSXpXnMSC3PoRqtZ29B0S/p6LojdHSPyZ6mJMmfwmTtKiQ71ZgjxWUR6nhPfUmxdFEfLDmr9jHKpAK1gcQgKHYLEip3bkzxrOZGwvzlQAo+eHTfLJ8rixZ01NdTgPBpCFG4vwmwoYThbLQZbWKvgYKetBMuExpMsbkX355p05y25YjxIJH2QpYUyYDWiZLsxAxCZiiSy9J1FOWvhMgdwA4yY+UAC2L5cdR0PQDf2x2a8FW5ztRGx8X6sduDlW3fp80qJVFiKa1OuI2jAJSO8s1AOTExuoEOnvvvuFLIN33tCfMKeBnAb2/cITo6qFEiW1WcIoLkl8A3Kvee63u9c4SnGt2Xq5gRXP7UnaB2xgNQ+6BDwAjTt+PNE1WlzNzr1PmsyulWfpvYfU6qKxzGgr4pCr8K0i9uHxLLENeTRHD+SngCYaL/zMT1sV4374uuFESi6yQVUoZM+KoBhVhjM6fSl4EpgQNXolmwv7PDkKJTLl3oprUFcGSWv2j0I/sWDKsc+zZb9mhQN8oGVECQQF8pnPuru3bI/l68ot1i2mnGEg2YXjn52oEqR3RudWDyi8b6jnBaMaXSLxfpMM0b1JtRQ3/pzFpxXr5PGJCSUFp+OOBaSrn8ybJ2Rf/KDk9ineSsPFKeIocJgNyPzmNl4urFSHZgsL0H/2Nxbg35YQEU9gccp5y2mUxqfV3zrBUfDLTmaC2jO+diEH6IdftyACjpz2Mt1sKbOe3kC6jfdDmzlfQbrrtZeB2o03hF5+Ubu9fu77rXIyWXxVIze/QL9ltc4lNPhXoNr0Iro3312rVAPQr8k4dpzo3xlQwohg3RP5wyFF5yJppROTN9hTNTX9j+AuOkWn9dj6NHWkc8bsF8cnXq5Oke7ggDhL1nZk4AvJE89pnR/YFauaJKesiEL6LCniLeKwDoXXAbs1vLvguhQjZojET1UVL3I1aqAo6c6oTf4qmZrdxD8B7VD/snTjD89vvS74kkynqGTPKdZB3YasYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Primero conviene **A**: avisar a seguridad y registrar el incidente. Es la contención inicial. Hay que determinar qué datos salieron, cuándo y si el chatbot los retiene o los usa para entrenar, y eso requiere que el equipo técnico intervenga cuanto antes.\n\nDespués sigue **C**: evaluar la notificación a los clientes. Depende de los resultados de la investigación, pero las leyes de protección de datos suelen fijar plazos estrictos desde que se toma conocimiento de la filtración, así que debe hacerse pronto.\n\nPor último, **B**: capacitar a todo el personal. Es importante para prevenir casos futuros, pero no responde a un daño ya ocurrido y puede planificarse con más calma.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 425,
+    "output_tokens_details": {
+      "thinking_tokens": 153
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

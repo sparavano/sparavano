@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddz5AyGu6ZPGw9d8783",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia:**\n\n1. **(A) Avisar a seguridad y registrar**: Es lo más urgente porque requiere contención inmediata del daño. Hay que identificar qué datos se expusieron, cuándo y por cuánto tiempo estuvieron accesibles, además de iniciar protocolos de incidente.\n\n2. **(C) Notificar a clientes afectados**: Sigue en urgencia porque muchas regulaciones (GDPR, leyes locales) exigen notificación rápida. Cuanto más se tarde, mayores consecuencias legales.\n\n3. **(B) Capacitar al personal**: Es importante pero menos urgente. Se implementa tras resolver la crisis y entender qué falló.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 193,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

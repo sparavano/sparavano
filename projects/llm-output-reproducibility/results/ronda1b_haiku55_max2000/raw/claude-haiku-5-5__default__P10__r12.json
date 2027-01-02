@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewxuVtjGjXCCyxZwXf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgggKEAgkGAI4AUIIdGhpbmtpbmcSDAXqCAXiraFgzYvoFhoM7olZxu2/EbVF7UChIjD11rtUmYWU8tRDi6ZZJDhHHSwx4tW5U2Z9+Pj+N7xDMafZRgAvEvDLpqESlz1p5f4qnweEwGxiT7pq8u1RJxC4BR0G9b9fYuKkF3mgw7TyrjFLQc4aaCWS7cqMRAxkPrZE1L0BbKbmPDNqiwqvL3b8lIX2ClMO8FecA/P06pS2dJXOmGTpIfOwLXkX842NgWrgZxrcVrm6TzV50CzJiNk9WDOja7nDgrbbDXX/dXiOsb2nSNvzPWuArhEidQuB0QKB7cCk2P4vcTz3tN1CcufXSRFBhjpWYOHcc6P/AAsyPbQ73ylZhwgdss5ot6rrcOsFLg154syUsEJDrHsTLXbU2EZmxcHWRpFVANakVgqoKG2wT7aFkmFeGgW9EoFUKksNR3uYD1ZgBuOBSBdA1OoUVpVGdPWOnxy3fRP4RQtf+ZAN8Bx9KfOLBWgiZMd7d+WEiCNzSZu4fjkLUl6PFy33wKSnLO+iextFiCldWOxJIa4jcO//D9cJ23f7OylNbSCuLlerjSZnHE/bhmMFvEjC7D8QIwQs9aSupKIiX8A+Xg3K4Umu2ZizyATzP0BFH85IoSUMIK0Xrp6w3vYMWBD531YHNH+yy10coLDCFejZAo+ZmXsLkt7xTK/TTbVdNZilf63E5x4Mrr/C3yPyvVAMHn7VvAI3ygXj9tzRKFxWvP2U6c2+OAwzpX/dyttgA/J8jDCxHPvsLA1y6HbmTZbH54lnMlTEJhC6YYmoyBjF4qCRdTFfzuof+duoOogLEpQ3bCH1xyBWTLhYKjZZ4j3xp7TbYONwwwAj1w06tY9ZSkNTDo4YUf2UyiiUPQNfParjjaNoIOZhxKjeeIHqHI3lviBmffmrss4ER332zPwzehqXhp/5g7Y9JhBUQMZ5TRl0dtl1KfyL7zIg9LOLdqVQDpN0tH9XZKc3matYrLreVOVZg7NKrFvb08iNhkupJHdCWFyhDBzIQvUqoEapSdQucTHtmj4odxZJ4LFdayUrIaIQhNcb7tiJVRkytbf197NXHAbcHTF65V6uTZF5OH89ZezYyIims6EAWsaKF+ppkZG/d1Zrd2vLMww4I+JEg9lSH0vUr4eHDVxrZEEmyySN1W0dBDUEMQVMePjxW1winjWBvib/VxiWFnch5RmQnQptO9uLU82AX73zMsVkexlPEZOwaElBOf+YDl1yWYZpFq8zkCsfzD7KmG22R2KVBZm6nu94UTx4lTN6QSAtgPKuM9rdie2oh1t4XGcxoUwyUymCKArDXN4l1d6KUuAiKq233SxeWQ/YvhtS4jPlIHxWADYYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**: hay que avisar a seguridad y registrar el incidente para contener la fuga, por ejemplo revisando accesos y pidiendo al proveedor del chatbot que elimine los datos si es posible. Sin ese paso no se conoce el alcance del problema.\n\nDespués sigue **C**. Evaluar la notificación a los clientes depende de lo que determine seguridad sobre qué datos se expusieron. Además, las normativas de protección de datos suelen fijar plazos para informar, así que conviene decidirlo pronto.\n\nPor último, **B**: la capacitación es importante para prevenir casos futuros, pero no responde a un incidente en curso, así que puede planificarse después.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 402,
+    "output_tokens_details": {
+      "thinking_tokens": 146
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

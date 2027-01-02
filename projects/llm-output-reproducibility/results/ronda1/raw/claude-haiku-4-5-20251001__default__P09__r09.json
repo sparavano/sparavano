@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddxxFUJ13yUGc5BDH56",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "No. Una captura de pantalla sin respaldo técnico es insuficiente para probar lo acontecido. El documento digital carece de autenticidad verificable: puede ser fácilmente manipulada (editada, falseada), y sin exportación, hash criptográfico o certificación, no hay forma de acreditar su integridad ni su origen.\n\nAnte la negación de la contraparte, corresponde aplicar estándares de prueba digital más rigurosos. Los tribunales modernos exigen metadatos, registros de servidor, o certificación de plataformas para validar conversaciones digitales.\n\nSin estos elementos, la carga probatoria no se satisface conforme a los principios de certeza jurídica.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 181,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

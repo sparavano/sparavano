@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcLSNufEuKj2zyGgG3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvAgKEAgkGAI4AUIIdGhpbmtpbmcSDBeMoIS+gtacBxeXMhoMDMMk2a+Xk5uTyJV3IjBTOiBvsMo4OvjxgDICQWW2nG/JuDFdbwqhCm1rMV19mifofM0tVXBMtVojIk5sdo0q2Qfe2Wj5qv10CT/nPfyFYQCJ0Fl3BoD7OHkfV8nXmASSoSSzjxJ1OjAFxOpifAUW2qV2OLaSKwxvLR/olblKao/9cFVWDgKb7xbB0zLE8H60Hk4UtsLPxvBPfZxw0hJBTDAus8cyj/I3f0oyI3Y8X/c0mFd4iF/xkgjpOmgZ++uBkZtNzzTUSSCQ/XCIR8ylRlqoY1EVQFCVq7UuPctGOqpKr9xNejuqAzSUP3Cu/1Tt+zIHFYfB6aW8p09FwAG6cAAagqr/MBujZEdvPUKe1nTsmiLYobkktKVM/mEuHYaCz24IFzKvBsQBx0T7EjDfA8+GWTV/triQKuf2kMX/uebG0UVshTujEndXxXsAVH/suOO62ZmjH8AZaf0fL8IhuyFOK50UmLk6KewKUTwyvQUaLX6uryKp14aK2MQSptL6D8qAEuUy/npTgPqfEKgmh2SOrDpUz+n/5/CxDTIgrojOMVozS2iig8ZqTPSvyOPIkvGonSXKLyjUpavbwt1zNNZjAl6Fmsc2teziNTD3iUE6hQCc7OSZYbhuUXAvPEEABmlJSzpEGWHh+i1JRp8mw3AQbBJBrAU7C874nxp7ulCUFN8c3T7r6UgZpcRY65HjUSOsg/87fEVC1XlNStiDgXik1RCj/TbukiMWiH4QPqtk90Z+MkL2penL1ohlHzEsikSRngly2ACfRFRnr8khZGPq1XWX6/EqwiOaL72pM+/aScMnOi9TMtBDP4Wj6vbxMyTC5TtyJRw7GVmq2Y3ZhUuRXp36cu7EVHUWu2NUIedoc2qTcfBOntFJA8HC16MgSN1Ft+Ndqnzt5HtoOLDUCuTOXX3cwwkniYpLMcYzZyGC+ztAlaPd9YDOmE1VtwhmAQGiEOOCeYfqU9PcpZkfuxKk3p1wMnnrEktL2QgXPWdwa3v8hj1m5GGzfT2OAZ2WPsJ+oT6aqoxg3XnFZCKPxjfIeYSaluOeLt8r4HnvtVZlh5G+Xoot8p/2ruK5iscIcYWQDOHIfESPt/3Cp0wadJuigP5SVKUw6ErjI9P1s+DlcgaLd1+25wHeChs9VJUwaBMfvASBzZ/suN49vWWUEI2NKiAK8Iyu/Mo1VS9r4XEVIcg9LOEaKrzYhM5zCkZ0eg2MGUzJa57puziR3CeZNUkdvcX/sJjSN/Hfl+464vaqOBlbcBsQFkeQpGErrQ9ax1Ulw5iCiQI8vbopZ1XSDVlwSN+OnzkwUoPCsSw1aUqVuo11dXfeqt1YYLlptGRi1YruPewzd5qfDNjBHQaAEpX1x7wAyq98zrOWjiHLhaa5D26b2jm4ITQPGAE="
+    },
+    {
+      "type": "text",
+      "text": "No, en principio. Una captura es una reproducción fácilmente editable o fabricable (basta alterar el código de la página) y, aislada, no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraparte, quien la ofrece debe acreditar su autenticidad mediante pericia informática, exportación, registros del proveedor, acta notarial o testigos.\n\nNo es que carezca de todo valor: suele admitirse como indicio y valorarse según la sana crítica. Pero un indicio único y controvertido difícilmente genere convicción suficiente.\n\nLa conclusión podría variar según el ordenamiento o si la contraparte controla los registros y se niega injustificadamente a exhibirlos, pues cabrían cargas probatorias dinámicas o presunciones en su contra. Eso ya sería algo más que la sola captura.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 468,
+    "output_tokens_details": {
+      "thinking_tokens": 169
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

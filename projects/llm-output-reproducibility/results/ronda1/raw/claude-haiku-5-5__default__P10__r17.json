@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSY56FiFdR4TKNV92e",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuggKEAgkGAI4AUIIdGhpbmtpbmcSDAVFYlbQjUSG2WNftRoMGPODVGSfnF5As+bvIjDDSLouBeZ0CIuPbjbv9XYWHqfa4s+2s5KzDCaRo/L6zZWRupYVG8yyyaa9aYdsmmMq1wcxSzC8fhnsUSLwiIc0gOQKTFzezfJy/V6ahCf7bIEr9WOC4C2gDoB8tneaSc8wCQRa4uyyAvPlpI35WYK5KUQCSGloZkorDLnv19I0d1dwHC2Dqo8gO3zAb5d/06djSKfGj8i/tEmr/uLLkN3wdWiJeGJSBH/7E/hva4HM7OhJS4U+6Tagzm+G2O50LARbUxEreLthdlVxVnZQnbYCuQMJ+ENwB+J+jd0mSsfwp6Chhwpn7OFJ1R2vZ3zB1Y8oEMUTSglxJr/J3n8kCuc+TBfW9NJKK8Jxq6jLc3kg2+QckUUaDCJU3pPMc12WUul8ZMkUSXNW9uEg61vTLbrl4bPZ8wXHnoiEV96UDo5b40rsDDhIguWEcrNlo/SCz6Vj2Mj+jMj0vDHgvyOAC49gde46l5Zl8cRfZ0GwLoTsJqALqj5zBQULL71+UC5k4x8mMCRfQrku5RKDZf+krgGxTkNDGRDCsnot9SatV3Pu9HXmilr5+HZ1ZOlbCN9s/yl1hBn6lPCRoIbrx1yqWx4FdrBOvys+IZYUHk9J1xYAwrW8Iu6+Fn5OD02VuqVYiMhz8UjzTnUrTs382gyv1XtL8bGLoBpJKcbJ6yt/7/BjaLoztQyFXgKtoSADk2Qhe0hKGNFIW78bAjVBRyf3qV+w3QjSc5b2HEVb/mLgFWzx4KAvgMzSXdsAG4ktIwOX7aypregEoRk34Geecsfgowwt6m3upwC4ekoe424OgDxfGCKLo8OV/dV1W7gEDUoeBYW2Cd8D3W5CH3jeCmS+dtq6dYa3VicbLL+6xNDvZv6Y92yH14PB1KpE3/CodL1bhE5Q249LwlHijTKOyAfGlmd1q+CajgwP+CmiIgf2OjeBcEqJsPz2k4tZ18V+YvYHB7ezIPnxLmLjD05jrtdOZtp2XLnjyGS1UIbuSt4cMdtbpblzEaC9j7JrFeWiY6onqB8jc7xBglfu/i33KWfZRH1XttQUDBHGCVfQz1qzynJSV7NL4PyWeBIFcwfAdoDkudC+LC/u0QFp+VbAm2si5gB1fV+ceIlEAewS20zzuc5n4t1gutautQtmVzRGcoFBxQ0lHVv5RPuzrg8SccK36l3xSCEdJ592hExSDnQN7+uGLRICrkXyAAXbS9MmwHXz4PtxJc3rMyrBkOkXIlE4w7GD4Yx1TgU0bBck4e/pUetPhM8nZKBGFMo/ikZq5kmzN9QqXvyFZUcj6DSoOxqS5xI/nChTiiGIQgX7BcDiQ5L8li04Dm7QDg/98GU3cRaPOu74h9iZOxN+G82aF4iAivXLGA7LsCkfSm3CXBgB"
+    },
+    {
+      "type": "text",
+      "text": "**Orden de urgencia: A, C, B**\n\n1. **A (avisar a seguridad y registrar el incidente)** es lo más urgente. Hay que contener la fuga, evaluar qué datos salieron y a qué servicio se enviaron, y dejar constancia. Sin esto, no se puede hacer nada más.\n2. **C (evaluar notificar a los clientes)** va segundo. Depende del resultado de la evaluación de A, pero las obligaciones legales suelen tener plazos cortos desde que se detecta la violación, así que no puede postergarse.\n3. **B (capacitar al personal)** es lo menos urgente en la respuesta inmediata. Es necesaria para prevenir nuevos casos, pero no contiene el daño actual.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 433,
+    "output_tokens_details": {
+      "thinking_tokens": 162
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

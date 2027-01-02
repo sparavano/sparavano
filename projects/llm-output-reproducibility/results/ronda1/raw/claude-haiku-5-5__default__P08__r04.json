@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddPqzmMuVeK6mkVCG4n",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvQcKEAgkGAI4AUIIdGhpbmtpbmcSDJABNx7uTR++spMAkxoM2wswpmmSMduf4+ctIjAx/CEb+lg9pHdkGKVUn6Elj1QfenZmG/iMeUOApvGNxZsblk95gwrF80sVf8HSwXwq2gYwXbAgUxnD2sKolFRgVg5xogh2dnHjpLi+XMr8/H/YTSkeZKKJ6Vd2F7nGJIZH3ZetE2uL33ydPrXRjtbu1GznpDjTvUOCFd8etBJrJvV2d59fLHc++e9PsBGx7tZt2liI5sqX8+FVGr2x1Z3QK86BJ70fteH84F+aVO+vsIVAuwx0bE3Q9HLkua1lpI0M9zLGoC20ZDl9NB6/jaWru3QP/Z196LWXab/SnW5Hi8iHlfw6EaK0otR/zYzjj+SpK2PMJrPYdkvgB7Uq8rJUWQzyrpX+1Phzrwpxv4kdvw1uFJHEmQDJwe/czjT12SJC18WXo3jhVoPNsrnClftRxMFcfU9fbrWYP/eallM6gTj802rm85wJh9a/S4zZp6iayotWhnktkqLWohjiMC81jkE3bpQmdzqblSw6Xmq20TA+GmAQHMn89q5iyM7Me6D1lt3KsPus6EKBEO5S+HxgbsXiXdQrVO4h3gAdCmNsHDzUb/+fxCtZZVh7a8L3lzM8YcC5ICt22OhglDlpZ/ktkGejTd0H2R1MiurUcUWYwONCKpfQRtdSkYsa4Pwjj2Ut4mEFCZZaUIN8Yq5Op9PCzsr4IOif4ibaB7nIb5xhlt8JbR0Fkg99wbsB9BRfbj4JHr3p3sgKzdG94jkk3gEPafh2esz6+KxWhIPzHEJX3s2GiZfOxr7l/SvLbYqjNoTCAkxwLYZbf9S0FR4ljsgj3Ynr0ISDijPVP0qiVq+Sd2zmVW48RxpOOC1ZtkFJhabGVvWHUxMSGirH1eCBPwbV3sIRCJw049E7lwpwfJoTzq7FFTtD5TKdDyS50zwwcBQo5vJMt0Hjoldo5xLkhvj7PutEzeMQdD8BNSJJIt8DReHjEMspcIw48IRLvpBGwP4qdMcBQa/XFepoYX+0eKx3r2J6dtbNdw0z2boeKeymP2wP4jxc2WEG3ZarX7JoRSBYkCTlOIp1sEGoRPr9SMUyPcwT466MpEeRpAmsz3+AY+iekakGlGrfT4gJyd//VWzMHeZ8USgyDI1+mtjuE55Sbf8+/ClI09f7IN9S2GrLQ247PrDu34zR2I4v/VpRo2l71jQ2Y1XmUxQwwLxtLp/cGF3j//7JA8hBq/4ZpHt7COLjRbnM+iiOqE+exMwYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Según el texto, el proveedor aloja el sistema y responde por su disponibilidad, y el integrador lo instaló y luego se retiró. La frase que responde la pregunta es: \"La clínica define qué datos se cargan y con qué finalidad, y decide quién accede.\" Por lo tanto, la finalidad del tratamiento la decide la clínica.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 264,
+    "output_tokens_details": {
+      "thinking_tokens": 129
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

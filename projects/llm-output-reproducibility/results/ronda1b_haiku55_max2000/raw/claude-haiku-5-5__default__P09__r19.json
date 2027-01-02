@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewL8fvLxMpufiJ2EGs",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, esa captura por sí sola no alcanza. Es fácil de editar y no acredita su origen ni su integridad: no demuestra la cuenta usada, la fecha, ni que el contenido no haya sido alterado. Como la otra parte niega la conversación, quien la presenta debe autenticarla. Para eso suele hacer falta una pericia informática, una exportación con metadatos, o un requerimiento a la empresa que opera el chatbot, que normalmente conserva registros. Sin nada de eso, el juez podría admitir la captura como elemento de prueba, pero le daría poco o ningún valor para tener por probado qué dijo el chatbot. Las reglas concretas dependen de la jurisdicción procesal, pero el principio es común: la autenticidad debe probarse, no presumirse.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 911,
+    "output_tokens_details": {
+      "thinking_tokens": 628
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

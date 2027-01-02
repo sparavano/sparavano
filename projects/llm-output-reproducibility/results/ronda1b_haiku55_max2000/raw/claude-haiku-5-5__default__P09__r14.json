@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevsQaNNjLor4nPBjNA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura normalmente no alcanza. Una captura de pantalla es fácil de editar o fabricar, no muestra metadatos verificables ni el contexto completo, y no prueba quién escribió qué ni cuándo. Ante la negativa expresa de la otra parte, quien la presenta debe acreditar la autenticidad de la prueba digital, por ejemplo mediante:\n\n- Una pericia informática sobre el dispositivo o la cuenta de origen.\n- Un acta notarial de constatación que documente la conversación en vivo.\n- Un requerimiento al prestador del servicio para que exhiba los registros, si es posible según sus políticas o la ley aplicable.\n- Otros indicios convergentes, como testimonios o mensajes relacionados.\n\nSin eso, el juez podría valorarla con escaso peso, aunque la decisión final depende de las reglas probatorias de cada jurisdicción y de la apreciación del tribunal.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 647,
+    "output_tokens_details": {
+      "thinking_tokens": 308
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

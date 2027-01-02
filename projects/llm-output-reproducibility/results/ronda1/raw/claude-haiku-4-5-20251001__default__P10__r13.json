@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddz7y9ip59Qe48vzyKn",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Orden de urgencia:**\n\n1. **A (Avisar a seguridad y registrar)**: Es lo más urgente. Contener la brecha inmediatamente previene daño adicional, detiene la exposición continua de datos y genera evidencia del incidente para auditoría y compliance.\n\n2. **C (Notificar a clientes)**: Segundo. Aunque urgente, depende del análisis de A. Requiere determinar qué datos se expusieron, a cuántos clientes afecta y si hay riesgo real. Legalmente puede ser obligatorio notificar en plazos específicos.\n\n3. **B (Capacitar al personal)**: Menos urgente. Es una medida preventiva importante para evitar futuros incidentes, pero no resuelve la crisis actual. Se implementa después de contener y evaluar el daño.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 219,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

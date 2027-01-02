@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddX1dtxEhemzpZYTrrf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDDhDipurxnTNU53pzhoMPhycauXUDytK1m7BIjDcavkvIoRxD1ki35DBX2ljS4/biUvoSx0O4+wE1/ixPaGm5oODCdt00NF2jMIN/MUqtwd0QUMTSBLvj9Koqac+chykdObZfzxQQW0B0m7SyK2U8j/RACiSIYNwSDmtHLz/MOZB45E5gyFQHY61IRaxqO+JiXoXapHty0lwEobWFlN5HO3lwVsPpKu8gQrJOzH90Mbr9GmXvV6iIFr+il0R878K/MWyOB4DPIWnWHebfCzw5j/etF/sUDEp6uoKoDRLkLFSkWmuanyh6jUoVwenDse0k8GPWKOu7iuZrDF++ANoKrS5bIgu9efqh01hrwtunGVc0lcEtqzYf5RQlIBGK9sRTRVnTuPxbqLCwLxeXATfBdrxNwmD+xxtxaY2iWKasoLCh/Wmz867ekcKqsyEWdVVzm+otP9GCUnksz6SceiQonzm9+ulAMhn438Y17k6jBrjdke/0ykjvL3hVfry0Y1i8veDEmWB4F2ux8vJVMT475yW4BpU3oSQT0O92fOiXnRZu6lchPIKSJbnjt5h0tabwUcw/5ZG4MTvg5LOt0kc0KONxzwYnSR6yRBZBKeN+XN8EIonlVteuvHzqETxVssF3tjA7cylhaI7B4BRMSIOUFxou7TFon6dzBCWIdlT1HOGSaq6Y9YJpRBe6+wY8175aeceR7hIuXkMHipdKUMGUd1lVUP6Usgo1+zsoeM9wzoafoltd4thqgft6TrNCTHNuwIXLv4jiQAul5cRUbynYZZESFjO7jrs595gpm72F0CK0/iBLcvWUR8drzQu3dlv+bYhNq3HP9aA94JXRpuZZKNZZnzFSCWd+vMJ5ItFLo2Vh9r926m6bQFrvWAJlPu7pwLm+s9tliqlNIATBQLCnekEWTLeQZ6zCmkCk4PbSzgcyl064Vxkivby7OcVLDLxcG5hCKgpfdbLFAvrrVqy25rSafmiW/tVAk0XZIdzc1aTXIC4Rh7jTDwSbLZTymyQFpBfPq4odmItTV1XCr3pJuhK7h2203d1maUNhbhmH6Kg9IsElEQTlZIDT+RFuMIcqVACNgHx1vp7XU7vJarRr6CW0Re26zljo5kz4jLObnjYoqPuyqfVnTqasTAIzecUytva5Z8j6rGWROCu7p1fGMmk1Hv9+kWXUjZZrlY4FZPl50oYeISkojsZ3l+ky7GeZpgQbtBdyWK2S8BKXcxFUn6kg8P2SQL8iLKuhlI2cFL9Vh1ciSt9WjNp939H7SF4qAARdlNWNkA9jFGGlTN+wBi9ryE/t3YNF2blxlH3wDkF5sFO5WNVDKmqMswe9G1A9aO5imb9HBI8asEsQYcbLv8kRdlZ15kYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El contenido es de bajo riesgo: no trae enlaces ni adjuntos, no pide claves, no amenaza ni apura, y remite a la app, un canal que usted puede abrir por su cuenta.\n\nSin embargo, no se puede confirmar su autenticidad. El dominio \"mi-banco-clientes\" tiene un formato que los suplantadores suelen imitar, aunque los bancos también usan dominios secundarios. Faltan el dominio oficial de referencia y las cabeceras (SPF, DKIM, DMARC). Además, un mensaje inocuo podría preceder a un intento de engaño posterior.\n\nRecomendación: no responda el correo. Entre a la app como siempre o consulte al banco por sus canales oficiales.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 434,
+    "output_tokens_details": {
+      "thinking_tokens": 164
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddJLiVpsW2ZQN6vsYoG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDIoeeIUgYHh35y/nOhoMkNrzsTU9fo5Dgq5iIjCzQLkOarOlddrAZ65Y4yT72qlMya2OKQK/r4n1v2+KGw8htoPM+HRVaemuqzak9WsqjQaKTTmQJFIAWkCbvXKwoxbFxJ5stHil73J23PI0PYUAK/7n4m2mg45OEDgJdwYm0h/02p1gKWQq13jKUpcrDJNf4fotJH6dSIv3UobvzinejfGn8TxgJW7xN0rykI7qIb2xHSYvhM9UOhFcuDGcbYZyT99gBzpIrCB2o9RHBoVsgI7aHoCjDnlX4QycIUg5Qnzd2h3zBPFBqgcO11OkQEDktaFW6xNT9OV1PxmQ7JweBKesLjYUqfLldEgUuvcnoH8v8A2pAH00Poxe5OCHHG6s9HTL78kyHG8Z2ntVKTj9Ulh6/UUaLtn6k/A6EsGJot0Qkr8YmFvABAl736Za0+ZlWJVh20ygm8M9Fcw/HcKWrR7uOssmwDPlKzLzDXi1HwEgjn9Pcdv6nlgSQcV2Z+8mG7IE2CZDvMHb5rpAMDjcOdZiXXyvg18/9CiZeeBepN+hc8CunZ2A140fsQohjWagEgI764DFMD7Vtw3uwx0F39OSWMJ8dIa8sztsgE9wxFspMYL2nkC4VhJPwBGH/NNr4dhbZvNPHQ5fHiLBY3C6Uq2yGTN4fxJGH+mBRArFtDEc21y3z1WaJ6j/tIIeiAKjlaKxmzsTDdg7TpGAZnjaxEqs3QRikQwA27DSk8jZZ2aUOUzYuK3yTC30Zdl/mliBFUpDWPzx5RPSb6llN+Mech7Q4Y42IiTdA6UxHCYGAYwIt8wFukBcK25s/Cs9ev8dFtQjFGP/nFNde8kckm2ITvR/K2E/7FyG1/FMT9ClTjJ9Xh0vfH6A+fcpmWeNF9TVZwLFmY1gMn2IzaHmPPLQ2wlhVexT2t4SKP9KhYdtfJe2QdWeh2LSr4nL+sn6/xGLFPIuO1PSifq1bH9h4R1D797+NHFelNZm1X0yWJMKB+FUtt4luSn7H5MRnZHGu4dvbjbCP0SwEDkAjzbdRpUJY9DXTB8cJ2QB4nibm6E+de+hAneKIrGdRCNu3nf0Ip41Sc4MHSHWiSGY+vV3o4qfdDSJCrsTGAXz1ytg/epS9shzPmesxgwZPghmneo/GAE="
+    },
+    {
+      "type": "text",
+      "text": "Contamos solo los días hábiles (de lunes a viernes), empezando el lunes 3 de marzo como día 1:\n\n1. Lunes 3 de marzo\n2. Martes 4 de marzo\n3. Miércoles 5 de marzo\n4. Jueves 6 de marzo\n5. Viernes 7 de marzo\n6. Lunes 10 de marzo (se saltan sábado 8 y domingo 9)\n7. Martes 11 de marzo\n8. Miércoles 12 de marzo\n9. Jueves 13 de marzo\n10. Viernes 14 de marzo\n\nEl último día del plazo es el viernes 14 de marzo de 2025.\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 387,
+    "output_tokens_details": {
+      "thinking_tokens": 145
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

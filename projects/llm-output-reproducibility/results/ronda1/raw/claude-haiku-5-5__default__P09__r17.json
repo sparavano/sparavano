@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRWYHPxwCTfbTbsrDb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, en principio la captura no alcanza para tener por probado lo que dijo el chatbot. Es un documento fácil de editar, no permite verificar su origen ni su integridad, y la contraparte la niega. Al ser impugnada, la parte que la presenta debe acreditar su autenticidad con otros medios: una pericia informática sobre el dispositivo o la cuenta, un acta notarial de constatación, la prueba de los metadatos, el reconocimiento de la contraparte o testigos que hayan presenciado la conversación. También podría pedirse que la empresa que opera el chatbot exhiba los registros. Sin nada de eso, la captura tiene a lo sumo valor indiciario, y el juez difícilmente podrá darla por demostrada.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 641,
+    "output_tokens_details": {
+      "thinking_tokens": 374
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

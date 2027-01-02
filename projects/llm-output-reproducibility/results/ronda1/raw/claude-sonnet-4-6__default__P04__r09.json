@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideRHqAwLA5N7h44JfF7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "El dominio `mi-banco-clientes.example` no corresponde al dominio oficial típico de un banco real, lo cual genera desconfianza. Sin embargo, el contenido del mensaje es cuidadoso: dirige al usuario a la app oficial (no a un enlace externo), declara explícitamente que no solicitará claves, y ofrece la opción de ignorarlo. No hay adjuntos ni URLs maliciosas.\n\nEl problema principal es el dominio sospechoso, que no sería coherente con la comunicación oficial de una entidad bancaria seria. Podría ser legítimo internamente, pero un usuario promedio no puede verificarlo fácilmente. La combinación de dominio atípico con solicitud de acción (aunque moderada) lo ubica en zona de incertidumbre.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 201,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

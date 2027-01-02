@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cidenb6q2xC8iGaYSYJ5W",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4gYKEAgkGAI4AUIIdGhpbmtpbmcSDB/s1wrHPRAf+6LDShoMNRzU7zT/dIFn0/iVIjAp8DHaN++YuiCHIbYs9pNW6/YJ3NIT3SP4N7QhGat8ZpwnwGS1tlQ64az7GeLhj/Yq/wUjhQpkoUSdK3SYnHgahMuntojpRwO32l2RcrFGGSyi62y3HmOHzk04f/DPfSJg5P1Jg/KoJxlC4aqEsVW6BDybmQnS/SY+eRdelQnV8hDWXuU363NG2FcteLyuH8iuAocBpxbd7OhzGSOAPuzIDgbGIsfe0E7X78x4/dv473JLQEC2UBvb2NdwpqjQ3A61hoCjmlFqa6ZjtLXY4L+LVj9fTAAsK0eqSKLwOJ+siMG68HSpyO6N7haH2PPYm3npnv6C9ICjJf8H9mPYDkJHkXeUMpN9JqoOsJPEampH+qvR2zMctt5ZbXzrQAbP1W28JpDtIsHQ0vxnGf7lBjYFTkFn1QXVJSGIbg4HRw5sO7GLRYokvR/M8QgahpA1JpAg5vr0WkKxhXyCm/oqW1I1LavkamiEGxCblWa+JfrGJSQRDr2h1sXhhedBUqtXh68TJ8edMsU4cFtNIAccJLDq01M8egaNgokLg6AApGQrOjh5c67Vk2pwVGohXfgO6AyP7WCWm09a3zplJwaSThfyhzDWVtdx559suvK4gE3AWjPtRN6piXUj6Wp625kJslMHVAzNp368MpkEM9VYTPA845ikazwyHYKibjMhIWy0kXv24SRH+LOP+ZyYb4AeI7GDvpT6X82JiGpwmv+GuIoWGFSSetSsYxwdQdQEiX/Wvw9gti9Ga6Xut3f/JKcR3/UQZxjbuyCq77//ivysvbQvoAZrTVzTH6Y+Zy6pPj2+vJggGfj6qdf8dGZdBYsghn6jn+0xNhdSXeqElhEazSKUtBjbjRO/g/tn4J8b3VVE8zQDzPBfPifzv3CHWKmPGu20qVNanFiqYIxyAqIN+dHDqB6Nd4SpT2fXnI0D8035Z7lbTWWqTP/u4tS0sdiThgPchMlxQf9VL/suKffxiWOYE98Si+HtFCQLVXIlBMv1EhOy28zzXI7XBOACn/Z4JxBGfaUBSstC42ZM27T8//Vx4jK93VdyMR4oPHQtz93DxS3pJpPP+rEDt9Xd3yfgHzlQXhgB"
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales es una norma argentina que regula la recopilación, el tratamiento y la cesión de datos personales, y que reglamenta la acción de habeas data. El Congreso la sancionó el 4 de octubre de 2000 y el Poder Ejecutivo la promulgó el 30 de octubre de ese mismo año. Su reglamentación llegó después, mediante el Decreto 1558/2001. Por eso, el año de sanción es 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 288,
+    "output_tokens_details": {
+      "thinking_tokens": 105
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

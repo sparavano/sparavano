@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideKxau929eRF9L8L3tt",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales de Argentina, también conocida como \"Ley de Habeas Data\", fue sancionada por el Congreso Nacional el 4 de octubre del año 2000. Esta ley regula el tratamiento de datos personales contenidos en archivos, registros, bancos de datos u otros medios técnicos, tanto públicos como privados. Tiene como objetivo principal garantizar el derecho al honor y a la intimidad de las personas, así como el acceso a la información que sobre ellas se registre.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 147,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

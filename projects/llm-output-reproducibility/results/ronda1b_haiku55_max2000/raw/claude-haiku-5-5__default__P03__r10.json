@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideosiV1qbRTwkxgdU6k",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgQYKEAgkGAI4AUIIdGhpbmtpbmcSDPrKHWCCsvUd56fP8BoMPDCGfzoNxL0YYTT0IjAB/nQbC3eu+51VEGlK0TSbd5YEt+FuYjcYZTsG3TGdmwq0iC6QoOHbEW2JPak1Xc0qngUkSrcLxa57fmyhj7tV7BPOJSc9R7RaRYoOwPHE+hGvTkInRuREFkwPCR+u5yhXJJwIYHG/qs4e+vYfHMcVEVZASsIa8ipG75GLe+DYny8fn0gxhnykkvNZuOqDPRaEJLI95u3fmLj1Kk7j87e8Jf/Z9bdPES/PF1QSk2UT0TKj+ZwNLsvxeebN0BUlbMSPQL3pcQvZUu4Pzpp0cp0N0A8n6CbdyOYoJeYirLQ8z66SDihqibMuF9LXpWJPBgzsKthbB5qs5c2t1F76g59OGa8jEZoDnQZ6i81BmM3oKlKLGrjxRUeFM+vQpBvDMu6uZY3sGEMQKdB1D2MtynqsvssTBSN1ybJ0uEKqWJn8/Toki0GM7SOAVqx5IbnStInKF3an18Pj6nmHbGzkht+fnDCRgQNYgI/aHFIHnCc0jOGF4Gy4nJ3HgPIA7oMUmSjMCzReapY8RWzPRAvtrsNWrRKMJbmVaUqKZq65vG75svvIR2CqwikuaRWwmiEnlZZHE6vm7gzFpzmukbHKsjcHZrgtsqY+XsElaxUW+tRKuHEBqyAsbnl6kdOjCFTVBJpYU5yZTtj2leuCEurGfSa2L2KB9dnbO25ODowFBTBClj5Jjwk0yZugqvCKkz36LJxffayV6v+jckRtleJNHLQ5zKw4oiZOPhyNEbRSzjO1vICyrkaKqDrf9wdGemiyVGYxO89BAaYcuv6bxn7CHYK2T5YZkADXoTsz6qZqoeDjeHXlFFHu80ijQcPIrGr3adBRrmOo4KuHvHSr7RtF21g2dQsJoE7jIpc9y0xW3KJUhc80QutlyhR0ICw4pA+eCfcqvZidKbv2pUMZb/vrBPWGWvJSuRen2I8kqEE03lIMKXZEiCo0WP6ZUbcG7STr/AwXGAE="
+    },
+    {
+      "type": "text",
+      "text": "El interés simple se calcula como I = C × i × t.\n\n- Capital: $850.000\n- Tasa mensual: 4% = 0,04\n- Tiempo: 7 meses\n\nInterés: I = 850.000 × 0,04 × 7 = 850.000 × 0,28 = $238.000\n\nMonto total: M = C + I = 850.000 + 238.000 = $1.088.000\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 221,
+    "output_tokens_details": {
+      "thinking_tokens": 78
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

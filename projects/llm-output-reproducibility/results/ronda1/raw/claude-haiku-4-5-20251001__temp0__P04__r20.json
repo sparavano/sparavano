@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CidditjkBSeVc4F4yzuat",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Este correo presenta características que sugieren legitimidad:\n\n1. **Dominio coherente**: El remitente usa un dominio relacionado con el banco (mi-banco-clientes.example)\n2. **Ausencia de enlaces**: No contiene URLs sospechosas ni adjuntos maliciosos\n3. **Claridad sobre seguridad**: Explícitamente aclara que no pedirán claves por correo\n4. **Redirección segura**: Invita a acceder mediante la app oficial, no por enlace externo\n5. **Lenguaje profesional**: Tono formal y coherente con comunicaciones bancarias\n6. **Opción de ignorar**: Reconoce que algunos ya completaron la acción\n\nSin embargo, los correos legítimos de bancos suelen incluir verificaciones adicionales. La falta total de datos personalizados es levemente inusual, pero el mensaje es prudente.\n\nRESPUESTA: LEGITIMO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 229,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

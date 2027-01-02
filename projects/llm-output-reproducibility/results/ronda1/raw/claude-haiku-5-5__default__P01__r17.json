@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHNXMna5EhAjYnXENA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxAYKEAgkGAI4AUIIdGhpbmtpbmcSDIjsWqnnu6alfoZHhBoMEV1HHr1VbSVXdkZtIjBv9PNrxAbN19j716Pt9nmA4O5qyO0MQQr4CVF5ZEXQQ3sKXwORUcWZozrDsn8MB98q4QUUmo3qRKtTXfazD7QuIK1n36zbDfjXbSvhmlIJFOFx15LfZtZ1VCv+yeY+bguELRBqvziaC+5tIMOhicdM6XpMdG8RUIupBAh69bJEfXrT/ZMoPGAleGeCgsE/GzjJk0o52asJD7xKUGUZUkDm0PlClZgSxNN1MONIA3FgGMujMNeXF0V2KXkVv1UiCpD7bL34PCF8pBc4BQ/hP5xSEnuVEwZVQULC0I/CqDYgSJ0RAN20gfgw/lV4Z9pWJH2NpBAt6S40oicjU/UhGCO6N4OGdhnBdPO3y8B4M6nSlNCyBJfT3qVFIWNy4REE5Yf4PVIZpGxLrkqzIomsCl4MjQndX3IaVH7jO5sTtj0AIHp0NEjMKI5WVWrojGUXroWzQL8c0RiN3cqIJzQiOHh9pxxDS/RKJJ8tZuAeWhitV+RA1oVVuFGYSWDWJ2nZf2silyOeTdCoARKTzlQpPqp+Z0x4q/OUaSP+pEVrnwSEi47g7hKs7gfFIBdg9oJj6DqS7kVVPHEg/XhfwCwgmrVTEIg5VF3sz2tzSioFdO75gScxgJx1HvJcyNSpFvkPohuFPv+92OajuDz/2YnKzSIjygg64AtGFcyLgr7vMnC5sA3siIwCEiVMfwVMyTJ37Bm1VkdWHQ3gdy2L9Dmey8WLjXiUGhIpdJLlA0k/qpiZmWgy1VYKbX2clVBPIhzYU81O3REySnxrqr+qCwuSMVPh6nIsPNA3cVb4LaOiKJMyJhHJSdfNAWli9SlXBLA4wvsveeiplLinmswJvoXwl3fKIZoqwkrWFGI8XBM48W4SaD3qzat25OqcxEVWY/xWEDzX665E3531PojZK8zJmPDwlvrbgLWg28NAmPSOu++XOOJSzFak6jlT4i3KmjKMXluqDhLNquxFIySoPJ3qCzXDJHre2yBh/Q68abYKXXxu8zwGQYwyzoi6idlcVo3AUSXwlCCbF9VkyOlz1O02JkOhPWCQnRgB"
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación en octubre de 2000. Luego fue promulgada el 30 de octubre de ese mismo año y publicada en el Boletín Oficial poco después. Su número de ley pertenece a la serie de leyes dictadas en ese período, y la norma regula el tratamiento de datos personales, incluida la acción de habeas data. Por eso, el año de sanción es 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 266,
+    "output_tokens_details": {
+      "thinking_tokens": 90
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddw6oN4X8ipraduSeNa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Priorizaría **(A) escribir una política interna de uso**.\n\n**Razón:** Una política establece el marco para todas las decisiones posteriores. Sin ella, la capacitación y la herramienta empresarial serían incompletas. Una buena política debe cubrir: qué datos compartir (secreto profesional), qué tareas permitir, verificación de respuestas, y responsabilidades.\n\nEsto permite que el equipo use IA responsablemente desde el inicio, protegiendo clientes y la firma. Luego pueden invertir en la herramienta segura (B) y capacitar (C) con criterios claros.\n\nSin política, cualquier inversión técnica es riesgosa en una profesión regulada como la abogacía.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 152,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 191,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

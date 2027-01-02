@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddVPQ2tLNg6FZNwp2i9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS0QUKEAgkGAI4AUIIdGhpbmtpbmcSDCgB3UO3sap/IGZmixoMmAHVo/W7aaQtaL20IjDfcJr2tknoyIsNLx8PIJ4VHnmtQhFACHus3f2g3oCiYPzrDVXrozAF5ghNbGJMoPEq7gRKTbvoHS6ouZEJSkd5XdYSw4IJ78Kh9+zVs2/SQgzrzwJBi4ayQ646Q9I7bryDwdXzBeEUy+d7oadIrw7qtpBy93wT2SN54tkvko55PW20ORKp7IZ+bMaITymzIlEybQGsm5jQe0SzQdHHfhdd7UYlHzmQ9av+jfO3I/s2NncwBg50uD9hleWI1hgrEEQS8tzCbv/B92psIKOagvuZMvIIhGp/6v1XeJFdwRyKsVZ3zycRv4lEeNP+vBQ7eS3QixPsxhAdrWzYHvjxohUhor+XWxqq+xkrpwyGkZ+ZZdnarI5hReRFXmaSYlEmflf7tGtcLJge5WKpaav4AN0viuenXIW/4mLKL6LmOs5BstzziVYyy1pzAxREWDp8E7Q2Rm7CzX3XNhr2hwP459zqQNWyCW22q6GO6ZLWiNPh72TbIbG5P2XWzJf6ODbbGvY1UP5aopqNfT82bJ/Zyh2PAjUNEMDdljmvK976BLBY107X4j0+9HEXG9ZXVc3d3PradbcfdtpCE02VebfasPHDpeEtbJod66BYswM34u60TYrtJGzbhMXIjId2rmQsMUs8UebPapn2eU+NIFY4561gpy9ZViTTR7iGI+wne/erxuWR5uXMOFsWjMfgFRiuZx96p4A0mmJzLm/OtU5qXYt+ktEAnerWN/GkL1vG6HpGoAT7MATUeZP/B58NgoLJnFp48TGJba1MUw56s7P575w2GXvAeYW+enuwZOqDEH57uJVMopQts3PdXar653XNtfFJnEY8+MBmRVI2I/ZHmBM+Nx1Pi6808vh0hGB7PDAjiJGRuMUAShfzV3pHvgLWebBxGAE="
+    },
+    {
+      "type": "text",
+      "text": "El lunes 3 de marzo es el día 1. Como sábados y domingos no se cuentan, el plazo avanza así:\n\n- **Primera semana:** del lunes 3 al viernes 7 de marzo, días 1 a 5.\n- **Fin de semana:** 8 y 9 de marzo, inhábiles.\n- **Segunda semana:** del lunes 10 al viernes 14 de marzo, días 6 a 10.\n\nEl décimo día hábil, y por lo tanto el último del plazo, es el viernes 14 de marzo de 2025.\n\nRESPUESTA: 14/03/2025"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 176,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 265,
+    "output_tokens_details": {
+      "thinking_tokens": 60
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

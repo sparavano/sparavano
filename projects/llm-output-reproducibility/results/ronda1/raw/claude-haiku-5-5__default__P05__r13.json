@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddLn9zr5jvSDMd7gUGY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSqgkKEAgkGAI4AUIIdGhpbmtpbmcSDHGqNOlzS9RqQ6nXmhoM64JI3QArjigjO5jyIjAJ47z+uDOlgyp63BaOXmblT2GmYrSy8/oX0ZxXb6xU4Hs6WsLmxBOdHFpKZUmB9UYqxwiWVl1fX/2ZqQ1NLRkuGa42WXRUtiFDLqxYyJYRtdFqbT1ZuHeLQaVzsWuV/UzSow0JtNJ9ni68J2MpFbjkU6FvOFwxEZ7Ih/rM4RW5rnd6SoeRxqUE7uHGjo8J33i4t1LNwOmgglG4wx8/HGBUw8Ld4QWZw+Yy0W5po8Gc1hY9oAKDK+QA0Lc4nXGIERe7Dt67sKjvq+pILeJhVyEH4/Ra03e6/gdFeYvlvemiROdF493ibOnVkDyYGXjIMo5ZM64MYbH0oMFMKikSqj7TyR0/zDmYrc2E2LCcZ/ipj5CH8xFYrOt7KU9CIqKiUnPvx2HCAJrVEA+y1Fk5OA12JH6Z8QmRTgux9MY/4wVkap3sm4kbxmtaSY5wWOBHl+Nn985CRDIKkTZr49QQU1zhr821yZnx/CpKPkG87Ve2aBSnF/L7CX+RsOZovZmFQsFAt0Uil2dc80kAuQBXDuEga8tQtI5k9CPCTF/Vp++zjq4kTc6UO5POzoxlgfpNMixFK6WAIuO2E5qW1FnBpzhLOkEK+O/2bzHtA8Zc6FddeeoCW0PWxj0YtMbX+vMWDItDaOz9ML2aR2Rnln/sBIePrGe/ftE9o40vFOS23C5DOlg7Ux76yVtRrcQ92vJ/dVvOAA/8YEL3kZF8ujh3s7vBGn7o8hyhx4YGBrSBq27QSzs1z9px1MCJmqw764Lb3BmS3rUcfjr6tgm/4HhwtTQtOAoDJx+oI44v4WWgI8Akj2gKyIkM9d/R2P1oVA/UgvVu+P5ikctgBuu7dwqoxPZzTYO0M9tF0u4rqz1uf+YKJXs+10f5UL2Sw3iTje1zrLKQABcHRiUKu8SRlfLLdCTYQHsqWvDEUeAGWwEy9yLgo4d61H8UnyMPTEK1//oib6vvFh7JHnlC3/qp1ZTJ0iFNzSOqTFnDQfM7Zs4YceisQCLcRLvmGHE0dSbI6wmiaOifk6mRf45wOVZJoUPGR3Vcf6F+hBoNsR91ILHd9mhOtaSgbFg6553RSJn03Fsd3Fdo4iv6uw/1BsswduQZR3sRczbm0KGMFGugG3h+TmNvjHmpg1vYg38Nj4vo/cIN6D0aO990l7edKuvaxguYvEmR9sALxKeZHBeOLl5b5ZnNJidaGkhgppsVeegmRP+YhNLtbQQ81og7MavVcPqvFk2oL7WpKjiPf20vfLA8u9ciUPZj+CBNxTwJk27xN+tCFmZdvCCop/84w7bQg5hR6UwGNaqeGKIzCtpCI4vuorzEmzFY3snGrD0XJ/+JAQktqGR9jhOPwuJFaWplJ2i2vklhAXd18TfgjB/y/N3Pafnl0Kz75T7nMJSgNKaM/7U0XRDuLoREEgXrtXALKmJDw/Nu1Frilno/0PuBlnt/6REzy0unPKSafSV8NsVDFb9bUuOk2GTgcCU6XJoxYpX2u0Irb2h+TYOEdXesRcpjb8mdZ16E0P54Xx6g1noYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No hubo consentimiento válido. Para ser válido, el consentimiento debe ser libre, específico, informado e inequívoco, y requiere un acto afirmativo de la persona. Una casilla premarcada no cumple esto, porque el silencio o la falta de acción no equivalen a aceptar (TJUE, caso Planet49, 2019, aplicando el RGPD). Además, la fórmula mezcla dos finalidades distintas, \"mejorar el servicio\" y \"enviar novedades\", sin distinguir la publicidad de terceros, así que tampoco es específica. Tratándose de datos de salud, que son sensibles, el estándar de exigencia es aún mayor. Por eso, la publicidad de terceros requeriría una autorización separada, expresa y no premarcada.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 492,
+    "output_tokens_details": {
+      "thinking_tokens": 215
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

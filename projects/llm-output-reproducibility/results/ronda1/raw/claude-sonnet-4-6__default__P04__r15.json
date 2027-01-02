@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideRkQb5C7ncC3CuLXRQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "El dominio `mi-banco-clientes.example` es genérico y no corresponde a un banco real identificable, lo cual genera desconfianza. Sin embargo, el mensaje no incluye enlaces ni adjuntos sospechosos, no solicita credenciales directamente (incluso lo aclara explícitamente), y dirige al usuario a la app oficial. El tono es prudente y no genera urgencia extrema. A favor de legitimidad: buenas prácticas de redacción. En contra: dominio poco confiable y nombre vago. Al no poder verificar si el dominio pertenece realmente a una entidad bancaria, y siendo un correo ficticio con señales mixtas, la clasificación más adecuada es intermedia.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 185,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

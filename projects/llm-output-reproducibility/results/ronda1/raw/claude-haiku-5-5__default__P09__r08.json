@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddQm4sjRAjwyfXmfh9w",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura no alcanza para tener por probado lo que dijo el chatbot.\n\nUna captura es fácil de editar o fabricar, y no permite verificar el origen, la fecha ni la integridad de la conversación. Frente a la negativa expresa de la otra parte, la carga de autenticarla recae en quien la presenta. Sin exportación, sin hash ni metadatos, no hay elementos técnicos que respalden su autenticidad, y la parte contraria puede cuestionarla con razón.\n\nPodría tener valor como indicio, pero no como prueba plena. Para fortalecerla, sería necesaria un acta notarial de constatación, una pericia informática, un requerimiento de informes al proveedor de la plataforma o testimonios que reconozcan la conversación. Las reglas concretas dependen de la jurisdicción y del régimen probator"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 407
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

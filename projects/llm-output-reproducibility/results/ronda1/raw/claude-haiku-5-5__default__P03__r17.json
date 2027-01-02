@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddJjafRazSy6RWqMihB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuQYKEAgkGAI4AUIIdGhpbmtpbmcSDIKOD5uZ5L5J4CtnkhoM4l/04BCIZuCpHm7bIjDXrwkbxfvU4Gdcxpbioghspwisgg78nII+kLv7pPdDDgPSXVSLA6lxNlXnHhiQeVsq1gVVU4paw5XrmUfEJRzHkWvddwATovyuc3nuRNM0MwuVmeerDSdTZoiYHG9ItwGFPDm39FpE/eNtZo8NLxObHf8swySiZu4askmt2iqVWvGCx0W+CSOX8KwFqEANCsQEPk0O68WbwZK3kyySg98DZ+bi2Kc4PJ/6eCzO14PO4Z1q53nvlgK6Dc9OCuFZ+4QFuBtgbCQ0lErfwcfyenW/0QLqMzpkBWZP2IAmZ539vcmKDCoFkuLbqHw4H222fsqdDh6kjsvCperPhdsaeHiRG7tdINnAyjsQBz3omwa0E9v/nJ4Ik32p0KF38S8XmzDOUWDxvo6Hhy+vdRL03iSiuP4GKTOZTqTAmXQ1oQcXqudEQHgNwOUQuO2zLoHoGpGVM/dFvqKKMSSnISTEYV+fU1yP2PcbSV36ovhRjfX8mzsSduYSlu8MaeFJldts2UVB7PA0q7UtLmJ7tqk/s3wLDKPSCexKzs7imiAodEplex9z36dQ+3ga1pFNiMqPj2k52c/7wrrV0HAt565axOlYq6kXvT/17RTqVHhyw+BhuGZYX7VJ5/Cd04NfLHYZ18dGOSpLgweusZRTR2ls7Ad38wkR3+VUg6U06iOB3rbGxfhQhhQPwjlWxGFPM2vQ9rGWKc2gEiaQSOqA/IkPaEF3o0vrWOM9oCCKHY3ckB1kHDt1KYMwtGTTTC0lU8aTbvVlN07QdptbLvcDLErLpxxVyXy9G4fnMccMySOgpsM0PV+IKbvt/qSBdR5EEdb2A5sWt4Im7FsmWMhp5uyIJnWdIVxTlNAbNzOrWBi2xdoGoUVuX5P0ZERXmjrURo4e/YHIBCrLvj2E5fHo8VfqVxeovGOSUPgmuZTT1XjOLrvJ/W9lkRyHjUVYozEa7sCnvZUJJ2flngVwJMNmaY6gsYAiKxWwyD0QA21wfqoFJjs7E39vq8HYVNWqGwsHS/l8BZG2s66DvCYhAe0YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El interés simple se calcula como **I = C × i × t**, con C = $850.000, i = 4% mensual = 0,04 y t = 7 meses.\n\nI = 850.000 × 0,04 × 7 = 850.000 × 0,28 = $238.000\n\nEl monto total es el capital más los intereses:\n\nM = 850.000 + 238.000 = $1.088.000\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 238,
+    "output_tokens_details": {
+      "thinking_tokens": 101
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

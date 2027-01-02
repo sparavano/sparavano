@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Ciddc9L9EFgSn9bb2UbDV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSzggKEAgkGAI4AUIIdGhpbmtpbmcSDGBUtU0naq2gt3CAvRoMarJPwT9phM5lb0FrIjCulDbJfga4m35QuzedI/0v9ObT9GgI90ZSQIy9Fcxcb1cBghgRyo1lSOcNlpnHMSoq6wcJXfqrCRLBSMpbxbAH6MZYnT5dEfsXQ8dJUhhetQbHvM97cXmc8WOfNlJWBeLlP3FhQu23R9GE9bJWk0XIvFVf8P4bI62+HCBaE3QretRJC8NqS9bZmO2v76NdDvAOn2QtY1EFLrGst/Wttom9XBK+gpjF5Zy3kvDGwYdQACnZW91htG51OtpQKOYusBOsprrlA2HgLnhO/QMGTeUsXK27YWHN811CRYSrA4+Y+KDWLMruEYmdqeBn3St/ArjcwoSG2qHMUTD97+X5kfYGstpuFKbeKyfnY261siaPfYwDjiAp2KIRHW/dLN0CuBEUNQTgcu4CosI6t2dQ5fLf+ac4MR9YzabQZB7xqiB5Zi2vBwe2l/Ta+tNug4PRdjGy6qjDE53oKrs8SOlNvSxbAhkkXfXSo8L+8YwG143S2xvnuybEqu5noy9vKCehLwX3uXcNt4HAAqSZ8mWQMr8T4G1qU77QpXEdHABRBflyxu5ahIL9ZobApGtlfrDFVcYHZBkVi1qEqOo7HZfW0NvaDJE6w1BduYfH2UXTW/X6ev6nba2w8lfMc1ZndrfE5a9/HGuWXj89sOf9+dWWcdt2xEJOFXsm350CIFi2Z72wqxOWEN3xwkYYZNlGKkl9DtsLcP2E/JmQGsdm38mdFs3iJyOgdP7BOOjVCrAacmIrRm9jLFbOgbSoaeZ8utvu1g/eOz518hDlA2w9SAKVK10KBxmk7wzXL4TLXBGu23uLxEXNLHNHkkmXryfw3NboyB1jGsFUjysXdbEN2XyXU9tKEt64bdTHtHTiQWThzLdiAXVPhCHx86AXHLTk4pZyzph7P77ASacuv8NIvVaQFlvvvb6huyuc/6W4BpmAHHty/gVqpvH6krfSLU/1PXsDoBoZTapDpthBYafDYZoHGJONBVKciSBo6PT33mnGz3a/G8xItDCoDAfcCh5/8S6Im2Nm3tM0h0Gq9jqSa/rkhNsN37ebjxhZItVndKd52CejCuqfpGFS7v8H6MpVjB28Cduh+d99ynupDzwe4/zdVkBj8pyc8i1WvYHs6oIQ9TCfsXPqnz1F/fvwGoZ3OnbLsaSL2Zc0LwN4hMkpTcQD9TQCSLPYsTptL0SrX7RZxLIFPT+ovMNnPZVKPNYOKWh6TfwxptaSYgHNF+sVZIW/YBpNW6X9Jrc3ysdqomZeq5OIl+D3kB02Ju1kvvjTRqy0p1RhXg06GxJdn38+98oO97WOhjLZM6KVj2jZoJNN561jOACnInvCCvR2J09W0IVn9A1fDAds6AQXq62bzAFOUnu6mQg3yIoZwpcO02Gl89YMXAHShPMENiLmTMWqQoT1GAE="
+    },
+    {
+      "type": "text",
+      "text": "No. La captura es un documento electrónico admisible en muchos ordenamientos, pero admisibilidad no equivale a fuerza probatoria. Es una imagen fácil de editar o fabricar (por ejemplo, alterando el navegador) y, sin exportación, metadatos ni hash, no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraria, quien la invoca debe acreditar su autenticidad. Como mucho constituye un indicio, y un indicio aislado y no corroborado difícilmente satisfaga el estándar civil bajo la sana crítica.\n\nPodría reforzarse con pericia informática sobre el dispositivo o la cuenta, informes del proveedor, exhibición de registros, acta notarial o testigos. La conclusión podría variar según las reglas procesales locales o si la contraparte incumple un deber de conservar o exhibir registros que tiene en su poder.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 508,
+    "output_tokens_details": {
+      "thinking_tokens": 183
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddbXc4N6s3FgaAVDrs3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/wQKEAgkGAI4AUIIdGhpbmtpbmcSDKeKzleZU+9xM6enJhoMMFJ2DERjtlsJjbm2IjA15IGg/EJltw/UpnTDEuYMMHx2dciMcdyV9qXEQ30ITKt/J1kSmPJG36R2+oHCmBEqnASQDKlMj0BKT1WvRRKHzb8mp+HIJPO+2GIULR2sZf1ZSyovKuVjNTn7ZG8QKW0nzVPaL1BsHEMc5plzbejKoSeAaFTDMaFdEQ2KHyXMNd+0ImmwvenSlSC0+TAt1msRyvUIwwk+4jTZ0ifd1z9xioAsupQaEhSpNCfR4M7UI3dvvAt+UMs5pU5z6LQFvvEtNuqugj+OxuOnM0TJEmEeQbY6pmGJnlYUcbf3hbHqwY+dJwCMOy4GI1Y6Gxwu95FetzFgx4jqBFg3BTyGT4oTF/aSlvEHTeCKW6y0ylCu27cAMvdeYDxgWn1fhExAc2ikGveTqMBvKb0nptc2d3EO6udIypp8G2LbOvw5ckRFLdotmvkb4IF5AJd7sTWdL2nbqwRsckM8A+qkwKhkODt9kaBMubahD5ktinRwbEcCuR/wccR3xJBNSTV4zCTYoT8aogT0cktwgqVd3lC05bVNtYal8LM1LSbvKOMskxMnJa74t5YxJ8b7dOTaymScnkJj2dWBvZppcnpHKSZLheb3BtABTmDYPQLwiF9ki/n1x13HJxDoRCwRo85tqlp2STkwDBTR6xHX+H5TDfKR+0cxCs9B87ZquoXQydOXyQFigg6so67C6PiBYX+kFwAF2HNCvP/gDAAyh9DBJ5tX4DH8vrG/pPBHIllwoDTE4N4Sy4fwHb5CeVuny1mCddtX9CIAyTAkwSeEQ+fqR65M2JAYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El texto lo dice de forma explícita: \"La clínica define qué datos se cargan y con qué finalidad, y decide quién accede\". Por lo tanto, es la clínica quien decide la finalidad del tratamiento.\n\nLos otros actores cumplen funciones distintas. El proveedor aloja el sistema y responde por su disponibilidad, una tarea técnica que, según el texto, no incluye decidir para qué se usan los datos. El integrador instaló el sistema y se retiró al terminar el proyecto, así que el texto tampoco le atribuye ninguna decisión sobre el tratamiento.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 230,
+    "output_tokens_details": {
+      "thinking_tokens": 10
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

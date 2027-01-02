@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideuDkt6r3LdmhEeWYyY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSiQ8KEAgkGAI4AUIIdGhpbmtpbmcSDLKu91iKhI0qTCTDiRoMkDd/ffoYtd9yaqNYIjBUjD+CuClGakI5EZ5+auwUd9khxqwa/XKQgJQYUZNfjUGubH0+Vy+zlGxmT+yuXHYqpg6AY8XM/sfJLaU9fCc85derv6qYLSR1kkZOi/mby91Xhkg3jS3tFnPGrkI4CZ9nyMPJIKeFXzCUDe8pczc6VFW3kKVQE6uXR2oHJjKHmDQ71tsON8uo/oQILT/E1v661sA84QEh5QhzDiDZgNfZzA4b22fYDI+AOyzz62yh5e5a7hCxwG6FTafFnCWYGJWNj4r172nCzVR/g7RR1caHIGz7ekVBOFyO0oXxPyUqiuOyIRSQIrMw9/BmPqJkRy19YqXPzm9o5UmBulLltnURgx9YDJYJYkRNeyfn/3xq1dcyOQaCt7T7zqaAY02ysi+srDYga3q1XJSHzrCR0W3aXjgEEP+BM/3gD2pJs7TJgYjWfywwXiyePUVqaA5Ivm+LQu/Dup2x0GknfHHqdb+G6dshiDDdw+4kiWthTTZ1L/JcID9eQhfULPJVF7GndK6+zs0Yxeq4CUIGRHnvZg7pGtdCQriwdnpgjC+o+o0y8q97ht3P7C4ZJ0rDDzuGTU8ItT8dRY/CzNt/+hd6edAsMpfURTXQWtAN+fuT279fJfP2TExMA0B3LveYyK2HOiuFkDKfJaJgR39oop188gMqXQFf8MSEt6U2TMwy2zNlBgtQ/RRt01K40NluwDonxHt/1BgmUr2B4qdFLfxZZU3VoSfrdtf6qw1gl/EdNe9fZwuc/82nMytyO+HHFoJoDpkmLfp5EfaSMGpFbHDttYrRW1mjDabLmxmg8/5vmaw+30jl+Ey95d/dfEDq1mC6ma9JwYDcMqOqT9sBu6dUn4z8NySaeGK3OtBfTJlhqAxTe5n0lajrkwh7b6iTIKum+PLaWYdkjBDSJWcLDXbRN5b0OXDTQZH8nFd+f6zLmtTkm4eWJQrsfXXhtGUXqbNiYstBNXnb9gAlnJ4HFiYDcuypz+Y8MI9KdEQvXSdHSbbaKgrvGvPVSmw6HcISNg3wZSZzV7xuyM13lluX2wR2uPwWawoeb0WJVA30FQuYvpkRozH0GlsLK+94Sj3hWy92ML+yzjl2Fbe4BMYD81mueBzJMVJK3gNA4J1jpDKcOMP9vp1yi5U3Jm2phl/msAISBnTO+ylYijBRGpYLKrhGMw/iSkeKpjYIt/73iBFI/vQrjGHHltlsbUus940lhU30TyEYG4DGxzBLCcxVwP70NZyWLqYMup/Zue6kr8aaMBXXiXO8dcYu5sWRJrtlMQzw1OYXoc0t1hpBFdqayxk6UCfNjpAU5lNVgsk+pZbu47aGxWf4w66eV8/2XJrWORcgpyqMhIvpMj/hNJ5MI/1L0hzCv11nvTWzGuzkY5gJYz/tv0+/DXl7OPAcs8K6k012avOUpaBkDU7cjE3YKid/1bju7c5hDvAT+7EnXTgc4glqbZAslhfaW2shc/RxCrrfkB5lP8xMC2w3338uzPyMoQQWqqnxjuO6RdC5mkIEIYECoFcXChYcN7NDAaVo+yYIG5vBkHDdo1ahQaE8+MIUuQdU9EMNIS/uslyhLmtct9saIgEboS+E1AJQ2/tJRL6UkbQts/uD00Pj2rymatjGVSxDWjciVMJ7BblnGrpACJIkj9B3msKrBwOY/UTASBs4BlDQRAR0Lw3lofcJzlehjodpI+Vlob2ZCJFCoXwODD0Jyt/rkjj6NfcuLxP6BguSLZ/A0Qa0KzKehijAKDm9zENJlkGo1gbCnBB7jcNTBj21B8Mb/0WO9ccSRVgr9HED6IyF7XO17lTkIe+DEKm/OwOhbhLVEIoCXzRJM4Sgpw8uybSIL4gRnwLhwORxOBoRvwrI063anJNYCkvfGNw0wSrabiSkiKtZgPTWnxPGsVN2shxKA3IALQS+NzNjm8FJloHtoaivM1fBpUZO9ycaLaSU8YBNreBTX/gZe8FtfH5I+jOU/CG9bExwPeaQEgGFX+kVCYwazsEpZw3++xHv3IoK6IGSWODQ2wOKtdCHgFCklWlXH93+2AgmOS1RMbANmdVmzVV6VUT8yz/yhwYUR8NB/F+moCG9VTnd0li0kGz8T5y+W9C9NPhh0HjqkJH6Jk0moor+FxmdhiEK7KG0Zh39R7sPfZbZw6qhfkShFzDnwVE2ShHUBXhdrtXO9etodlYouSpQkqnLhkJA8cQbP81euXshL77+pvKK8JymB2M+O77RU9a8E3HgdeK/4jIAfpSORmWLHekPEFPjRxvnSoWG+xci1Wip5i/9l6Tp0bnQAEKNiaguW0ion3mnlp0hqDTrSrHH2gsFEnXw1cvdU4zQbBluPxcVbiQFDl38V5dRTn5zO54/PpGTAdAVAG/rmfpgKRb07YKZtBEMJ7loZPPw3a7FwFnnVNdKybOuq6sPPVAEDQxFSpEnBSI+UTlWOeQ7FEPV4wHbu84lVeIxutIiEw20z9iSwFf3oJhgsNGyj8zLWBCTjFSqbNo2kajfcNmq6XkVdVM827UYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **A, la política interna de uso**.\n\nEl riesgo más inmediato en un estudio jurídico es la confidencialidad del cliente y la verificación de lo que produce la IA, como citas inventadas. Una política define qué datos pueden cargarse, qué herramientas están permitidas y quién revisa cada salida. Es barata, se puede redactar en pocos días y sirve de marco para todo lo demás.\n\nB sin reglas no evita que alguien pegue un expediente en una herramienta gratuita. C sin reglas enseña a usar la IA sin límites claros. Con A en vigor, B y C después se aplican mejor.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 657,
+    "output_tokens_details": {
+      "thinking_tokens": 429
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

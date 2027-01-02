@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHTQYf2TaLGYxV3HRA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7gYKEAgkGAI4AUIIdGhpbmtpbmcSDFw30eEHWe8Cda4XVhoM+/N8uEA5Q3WbaKkOIjDepzojM22AbszIh7U7MLnqyV8h6tNnA0ClO3/yqIWzjD4AWBsH38owZpktdl5ySMsqiwYHzIubbSdyjq8NIXEds04l2/nQQYI2M8ToIE2TUR8H/elPAIwiJb4AiHW7KJ+/lgHcaPIV+kI0Spk7/7aqtTfshkWTU95AvRUj3AZLdxPmxlmmdYVvEa7+8PiyIpywFvujWIltL6zPwilaWg/5dtl0BZcVVxnw5rxh+pkgjL8uLo3b3WsUBHD88fzwASUUAltxv2HcbOPMnwoasj/LWIqkVoRRcoC7ZNfCR6CMg0QhSDQ5XYMzoToVSLVL9+qGfJeDg8UbmzyKHHYzieYzSYaAbwqEBgvicIiIAWuV6+017ql0HOP5LpLoCN00uKQ/iubKuJY4g6sg9uYAwm9F8fFlGzOH2ufXESLaHInj32JxumavzvaYd5H8Cg3Q1itccTLu1lztDJ1VYJjis8LxoMkVx2/kWQdaPAs/7g1BksIVbu0akrOROUNkIGFAGQtn52WqB4kAaeSt0MmITyRvUuJWeg4J+rOWwvPssAvs8Hz1zyep4EaLzMx6uVUAxVJWmD+WU9fb2N+pxHV+j7Xim0cim4wv7WLFSErnSkS5HJl/2Q7eeLWs7xAZNoRz9eXRBJutj5Im3hUy7Q/3+WFbaq/SPthgKZgW1AjusDwZqeZK4AYt3lYc7uIyYoOstEy8oT0eGwOv5wQk97GyDnq+9TlGXLF6CZJx9hxotLbHPuaSY8BPB0L0hL0Ppez/88uAbWU4wRJMp34dCHnOSYE6FGfG41A2bRdjZuUJ6UOtrHtZszsSpEvto1vlSvkSIaRzvB+f5SaK+Ghuj0RmJFxnyoB/qeZ8zpNqxwD0Kf+hnaRYZXu4EgC8z4esP+emTx6lpSzBpyM/HdrsstEOnGUQ+k1TCH3E8NcJqjNx2RjD5+at3rDLm3f4RPVTGeP2RaxN+NJeMunP0l0Zdxn4WRyMpgPFTeBDaNgscnRCSBJoyBsZnUofJCGPf1a/JdlR0t/pajSa20pxSXIBZTCM2/1IRQCZa6mH03zpX2f9IsXMvMSfkS+jgcgfQAlXgwqQr3sH+Fw9keqclsZ+1kTQTRgB"
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso Nacional el 4 de octubre de 2000. Luego fue promulgada el 30 de octubre de ese mismo año, y su reglamentación se dictó mediante el Decreto 1558/2001.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 226,
+    "output_tokens_details": {
+      "thinking_tokens": 111
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

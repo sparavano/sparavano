@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011Cidecho8NeqTa5FrAmNhd",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin respaldo técnico (exportación original, hash, metadatos, certificación notarial o pericial informática) tiene valor probatorio muy débil. Es fácilmente manipulable mediante edición de imagen. Ante la negativa expresa de la contraparte, el juez debe valorar la prueba conforme a las reglas de la sana crítica: la ausencia de cualquier elemento que acredite autenticidad e integridad hace que la captura sola sea insuficiente para tener por probado el contenido de la conversación. La carga probatoria recae en quien la presenta, y no se satisface con un elemento tan vulnerable sin sustento corroborante alguno.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 176,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

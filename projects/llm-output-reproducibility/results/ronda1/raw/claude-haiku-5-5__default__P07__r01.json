@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddNBFqYAakQ9F2QidQL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **(A) escribir una política interna de uso**.\n\nEl riesgo más inmediato en un estudio jurídico es que alguien pegue datos de clientes en herramientas no autorizadas, o que confíe en citas inventadas por la IA. Una política define qué datos pueden ingresar, qué herramientas están permitidas y que todo resultado debe verificarse antes de presentarse. Es barata, se puede redactar en pocos días y vale aunque más adelante contraten la versión empresarial.\n\nLa opción (B) es valiosa, pero solo protege contra el entrenamiento con sus datos, no contra el mal uso. La capacitación (C) funciona mejor cuando hay reglas claras que enseñar, así que conviene después de la política.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 605,
+    "output_tokens_details": {
+      "thinking_tokens": 340
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

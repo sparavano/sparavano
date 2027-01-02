@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRdo6mZhRtSkwUcpTs",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola no alcanza. Una captura es fácil de editar o fabricar, y al negarse la existencia de la conversación, la parte que la presenta debe acreditar su autenticidad. Sin exportación, sin hash ni metadatos, no hay forma técnica de verificar que el contenido corresponda a una sesión real ni de atribuir las respuestas al sistema.\n\nPodría tener algún valor como indicio, pero para tenerlo por probado convendría reforzarla con una pericia informática sobre el dispositivo o la cuenta, un requerimiento a la empresa titular del servicio para que exhiba los registros, un acta notarial de constatación con la conversación en vivo, o testigos que la hayan presenciado. Según el sistema probatorio y la sana crítica del juez, la valoración final varía, pero como prueba única y controvertida, la respuesta es negativa.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 626,
+    "output_tokens_details": {
+      "thinking_tokens": 315
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

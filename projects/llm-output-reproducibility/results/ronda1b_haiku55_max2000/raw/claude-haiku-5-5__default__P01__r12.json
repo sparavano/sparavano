@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cidenb8p2iJ2JdKWszJNj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS8wYKEAgkGAI4AUIIdGhpbmtpbmcSDM26QgN2aV4EGfKBSRoMheC7bu9rBIR+bIxpIjCwdbNJTtx7vvNSL2AKpa853i1bsVbsy2w62O8ZKhR//EuZmkH78PVS8TdJrhMtpTUqkAbYak/LzxJ5a0f5H+k3hmwqAm+snX7L6V0VN+Ijs/AtGQ2IRGZeRKEgRZJQZz8dlF6Ccbt5Z2oChUJZTgZnS/DOC7ou7PfkJ0WcFdae65wiFC3/1NLv9chuMDYz//mKgJCDHZTGFFsSe/ilJ+P6hSxO/d0QvRFGHs/wWbGYACwTuyPDO9CylazXLeeOZTrgmLDXP9z6wJuF56yPnuli/kE1C+Nw1Zo9Omsdifte6ejxePTucHE630sq7J9cUMlnoQTwwlOGGnxKiMmGFf+JFfo9D87GAoONRHowPOkYur1+5Yw5iSaAGoM9f0Zpo8YF28OmYXVZHuPnXJ1ZYU/PG3PbNZiuRFF1JNbijpYONkoscEezqgyvCyo7P/eNdwHrtwnd+YK97WW1miC6EUb0wM5u8/NydmWmFwDsV+wkRftBy8/7WRS3BE9k84AMjKPwvi9v3XmYtNT5sYNb68jXDJTLlF2EyAX5tVbxfp0HSQTerxwj9YWtyrnA2t/p3DPV8MtXrKZii3f4/b3dgP8Nc8EVNsvJu1CNkBj5A6pnCA1mDdJx+fXk5xfoiwQgfVZQGSBVyWCu7PajEtRmhb/2lOpxGnbKGRAT37skjufToBT3ifw8bkskVtU2HPxuUMUpw12izC8EB+Lio+23n/GmK/IXGxJu/5BQZUg1VrlcUqYVZ7TlqX9pyWGZWYEOGnkIuG+zwZf2du8XaMBlFoYnpLEOby2/YsCACiTCHnbDuB3Ikb8PzhhI7yYDN8QWZG3mdXmkZTmd7098p03EKFFniiMZJPVVTIvARzjoYRudMmkKItPRNs0sA4fIseLo+/9IiOE8tVBmnY/ngETgz7F2AVOt45Z53T+oYV5QmAoW66+zbwuoMsI61iKezaDCdN0wX3B3ooSExCh+vM1S5CeKdY+qlNHXuh8syckStjAvjn6yXa+IIOStytcQmCGc8D7QiY55MnoSij+GLjQHcvsDaHmXAfmr0vMmbRLSN7t5a4R+B6cqBD8WBlzCx7RONFUFmcyOvfl+XjO8kSoNduRLOvCqGAE="
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales es una norma argentina que regula el tratamiento de datos personales, tanto en registros públicos como privados. Fue sancionada por el Congreso de la Nación el 4 de octubre de 2000 y promulgada el 30 de octubre del mismo año. Su reglamentación llegó después, mediante el Decreto 1558/2001. Por eso, el año de sanción de la ley es 2000.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 281,
+    "output_tokens_details": {
+      "thinking_tokens": 114
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

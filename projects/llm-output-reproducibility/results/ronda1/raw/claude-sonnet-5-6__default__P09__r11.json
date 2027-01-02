@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcQde1TBLX72mxchLH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmQgKEAgkGAI4AUIIdGhpbmtpbmcSDKn4F2/qGA48oUycVhoMSwD3iaSEY7zfdeM1IjB4faoRvN4K0zjszrddH50V622Dm22XEI/mi+seviNI1j8YcibTFKhVXY0AhT+Q8UEqtgdCQT96ePEfTU5z0xbvUijHhW8iMvINB07TrdrKOsJXHNqvTpacB4JXe4wWUr+U0iSE4VPDCEOIBtcROI2Kew0EnwiDAQyveY/xeCsjv4/ZG5tdyUMUDC2gm1+1p8ubNbOrhSDcdPyWsXrtzEYzVw7l5vXhi6JQ5x+uBLpWEkLHKoA4xf/vV5HY703ch8gMRsLk+uLsbffWG0z8l19T3xfgV1Dgdk74+MjIHo22dulJE7H+Hkk6/Z7l6716Bfoib9ElyLCkyzGRUaN0M7z3l47Lnyx6OCKdfhbKOHFfrkubJpu2SEavRvNqpdeWcQxQSNC6ER4dmEIKQPlR6Wal4HnIop2PqJTPRadMvpiGzSmVq67Nvk40feLYZmPXQCiI118m6QM94eYKGQ2DOabeL/+Pl9MzUslxq9gMYNkfrpvmgnjvQEyl3CLUsKH92E42ZD/535Nyp59r6XVYVaJ1VutIWHhp9U9mEPojHVgcCpHD+oA7+mUEupZDJPk0i8Fmd8k2UIvzQ6Dbex1zbnG1BWX9jHRTA2r9PkdmCgKM3+Ul56G6Wb8xyPnJ8ymVYp9XBFKw648hZfAD/7guTl5XM9e7jTGQd07fEiVKls7xUZVI0+KPScnA72ePz1yxoFujE6Ex9qSbe7+v0j68BWijH7R5xngW8a9NcQ4GewY8Y2L7og18Fmc7Oak5SANzDkcO7n9YsmmQ/XS2Ad2BzHla/Zpawt6iee6VSSiwSxK+617YnXNlRBBqr5ac8BIHquVh62+k+OIJ3Ex2agFt5WGHq7bGP/uz6TOSMeRfn1GnPwFIPrJBV3BIl/0hz4PGvHzwxthxVNrFs2cVjm+Ni5bTc7TUZmi8eOsbciO2DjIhlXyE2ZnEKS1aXsFrc8atdPm0V0yoBTZi3/6c73Yw5meEwXBwqDeqo96TMh833EL/+FqNMuVlWhbM/FliV83sFTGsz6yMK/Xqc3MSWCzz999qXZW7Cu38Y8mwLb6MyVX5fB7d4gMTmeZ7iUASktYNPw3D6UljkSibtA7uiLXLs+zkz3qARod+Y61ooOoFDw4F99i8fLV1AdUC6yp+y971dvvr15iV6FSX+mbFO+pQcoVia+WdzDC6NXMwq/g/pcnItdw9owDNB5qval1sp6Od8NIKQs7AabToOobIJrX0eWCaD+2KsO5qaTa8eOySPHU5cpb+2MmaTkyenpC6gSLdcp07rGkiZayb867gRXKEJ1oamauxTN9Xybr8EAD8KNlsR3X1LnagZZ+V1RgB"
+    },
+    {
+      "type": "text",
+      "text": "En principio, no. Una captura es una reproducción fácilmente editable o fabricable (por ejemplo, alterando la página desde el navegador). Negada por la contraparte, y sin exportación, hash, acta notarial, pericia, registros del proveedor ni otros indicios, no permite verificar autenticidad, integridad, fecha ni contexto.\n\nPuede admitirse como prueba documental electrónica y valorarse según la sana crítica, pero admitir no equivale a tener por probado. A lo sumo es un indicio débil, y quien afirma el hecho carga con demostrarlo.\n\nLa conclusión podría cambiar si aparecieran elementos corroborantes, como el historial de la cuenta, una pericia o la negativa injustificada de la otra parte a exhibir registros que controla, según el derecho aplicable. En el supuesto planteado, nada de eso existe.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 460,
+    "output_tokens_details": {
+      "thinking_tokens": 152
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

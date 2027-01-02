@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSR8NpV4Fe2RcQ2asx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSnAcKEAgkGAI4AUIIdGhpbmtpbmcSDG9RJZEyPcN1YfNi0hoMqa++wpwAVnNuQL0wIjDgKUJOG3JgPunziSjnqasX5DP0i0iyvzz0k6WQGwxyyIU7lS6nkLmZLzDpm9OMcR0quQZXJAogl5bznfb6TvolmDUQtWiJ18lYk0xSHSNf8VIVweScEl7TYTJCYNBtC5P0Ne+Iq9o9kmZFHfjSjlMNK5DeVMUOJRA7wZn6IDWrhYgfKR/pJKQKusEOX/axhz7ZhWOLjMBqkXP1yeRtds1KBOBpbCOqoonfYi/9jA5qZ0eKm+UkeY7FL46MUCS7WKrz2jyrbO4hRpGlDgEqsWLUJ78e4LmchsQHLKpxaBnbKXEuWG6Yp8eeQCZqVpktu1UTPX5dNIYZ6SvPGmkkDgRNdJR3Avn46lND3+9QyN1jaGgn7+XWawA3qSGxv2rOtreo+83eD3TCwXDGr6riZ3ulZlYWGn1pjyMcAg5tU0cRhuOqLvoN9IWvFgUTGnNjb9ctCZSsHP3hqjBJRhisOk7br0wsvNDBkWMQSLR1v1VDG8s5ZR+stHUUnobpPNkuaNAXpd/fMjYMGM7ldG1F5zeR3KlKuRl8wAPDu/JzKMKmkFc91xT5qbYko6SVurLNpMQVIfMLlXiyz9qFmkZQLh3qNqKFtAC+j+n4c+ab8euBsinfYDIyHHhoj2XWpWVYW2KP7TDnD0LxrOuiYrIu9zZZj5oyk/qbZZPHTBTtUR5BuME6ryILtidXsr0cM+ilm0QJdSHk3N0QvU4kFdmQ7R7OCrhPzJZDRU/FogVFhhxJ3V0gkHlOkt4qp9yk7FpzNUCbnrnXigpf2n3gHQeicw8utiNi7ZM6cRi8GlsPs80CAeR6SRb9b1P0+UfO+KEr6FhQWZh1CzsI8UJ4IV8byW/Jq5BLJKOIseK0b5+Jq6IZ4Tty/Y214pAkz0z4JEbr1nCgJJfJ3ytl+mGAjul4RJ4oslt244ht3/yE0D2MdLzp0w8/7yWeNPatlCmRc3n+wrncQaz4PpC2UbpkDB60OwUZTHM7k37+E73r9kq6U2xNPY0SunrEGBS7uqBm2oa4hCJLSZpaixdDDu33IOZkMtC8P3gvJODUNdkVNy5kGMtg5wZqh4+WCNY9diqz7WiYAMoMvGRwF7p/nuRfpvvKTjQzX6GkzFkCBiUlirpeKxWdmOq2ioWD+jVMaMovC3/3LO3quMP6WlVqkxcv+XwYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**. Avisar a seguridad y registrar el incidente permite contener la exposición, por ejemplo pidiendo al proveedor del chatbot que elimine los datos, revocando accesos y preservando evidencia. Sin eso, no se sabe qué se filtró.\n\nDespués viene **C**. Con el alcance ya relevado, hay que evaluar si corresponde notificar a los clientes y a la autoridad de protección de datos. Muchas normativas fijan plazos cortos desde que se detecta la filtración, por lo que esta evaluación no puede postergarse demasiado.\n\n**B** es importante, pero es la menos urgente. La capacitación previene futuros incidentes y no resuelve la exposición actual, así que debe planificarse después de contener el caso.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 386,
+    "output_tokens_details": {
+      "thinking_tokens": 104
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

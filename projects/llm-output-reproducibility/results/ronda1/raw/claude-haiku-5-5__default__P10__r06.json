@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddS1u8hPeZPDA758XfW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmAcKEAgkGAI4AUIIdGhpbmtpbmcSDOgfoldojg9EbuvqvxoM3r53zqYJiBXp8io4IjA5KeDjmUdnfrux1K0w32ncTRkoYESLIQPPsodrbeNfQXK7Kcug5cxSdTuFe7yucDUqtQYuSeWjMHUw/WB3gTE9QPK+AKfl2QOMjtqr4vuLewl7vypVZJrSLZwYsJlxHgPmcslrd2uA03Y3l4N7q8L2xq2OV/t7UNMc88hkwwYzjUNBN1hrUi8t9nkAigUktxj53gWymuUqOv2WrqE0PaAsMn6ZDhDAtv6xM8znuaJpm8I8anzzG3nwTlrz60m2tahgCi/VfWuroYwBTXkQdQmBsGGAs3/GRidT2U9gRyamYXXOsjHxU+ZqsBRtIhZwPj4CEQWJPQlkfQ7iG1i+0STkSSige+tqJswmfVc1GxrbH1jrUuaA67Ora3WGLiZPsiryK6A5f2emh03h2N94X/RrGbfq/nuG9AoohjljdEvFcY4ZySxGbP0GpIWH040Exwe/TzfDd1aHaG9kucDrh9Gic38O1o//WJ/IlovDlN8qB3WANMFZMLfZ8aLmEyHsKkHDPpu7+RqTL0T66hYhqLkbZJNgj+N5KFWzwMFRtOYFLlDutlpaxQw1T81hhZ2sJyfJ60STddI447jhUv6zdJ6hZbSQ03vPUe9UZXgggY4uukaW9xlYF8ce4LKp9Gdu06MD8e/aMe+dNyqDV/oIu70AGPhCi6KCKxNx1jaV93AmiBfaffmgg551DveN+eQXV4ZdKNj6SkM2i2AQnD1v4h13azZ2XeJ/wfofI4oYK7Um9JwucqHFeFZ9crpNRRS/9wG8Kq/pzJGUOeL+MObCPutT3n3sXQvraiPEoGF4qffCNpp4WgAIhDHnQ51h39rVt+b2QNOTF8w3xJJ8P4a1ld5AAD9ATNOxOdk3hqmnlOlrZeE93YXljsmDDONT6aTYpr9PO554AXmAm3C4Ol32jYm7Ryu8c0MyDwlrRfiG/Sv4AlKq0Ry6SjKNNYoEHXLksoTK0a209zkMiKI2Z4Q1C8zKdthdqb55L5/IktUVwA9m9wpaosd6mMwI792dGW4a0LbjMs7WGUhokaM+hTVSfIrUx3llcLa12PaAQLgMkLRCTaXb9JnVvoE8f/rxihKV0XMrQnlZ2OLxMGdS3XKLma0gMGatGst+7UCTBYS1c1eCdROy17zvWG+og9IiprvAwgVMjJ+gUgm6sRgB"
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **(A)**: hay que avisar a seguridad y registrar el incidente de inmediato para contener la fuga, revocar accesos si hace falta y empezar la investigación. Sin ese paso, no se sabe qué datos salieron ni a dónde.\n\nDespués sigue **(C)**: con la información del incidente, hay que evaluar si corresponde notificar a los clientes afectados. Muchas normativas de protección de datos fijan plazos para notificar, así que conviene decidir pronto, pero esa evaluación depende de lo que revele la investigación.\n\nPor último, **(B)**: la capacitación de todo el personal es importante para prevenir casos futuros, pero no responde a una situación que ya ocurrió y puede planificarse con más calma.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 370,
+    "output_tokens_details": {
+      "thinking_tokens": 95
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

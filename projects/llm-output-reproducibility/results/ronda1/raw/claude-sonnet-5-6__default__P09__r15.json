@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcheLQJCYuPJYWuKjk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSmggKEAgkGAI4AUIIdGhpbmtpbmcSDB72YlopUSwg/8DDMxoM9j5rs1UjCi+p/BCAIjDaIgdBh/Ugi/v/l2CcxwbCjPxmluCq2wz/jZ/d7+tMzNtifueddxAfCtqoRDHLTJgqtweu50frLk3ZJt8fv37KO6MlcrH7vWIL3t4UaINl1HvKzsKr98Iv9Oi1iRRs+017iCgia5Nmukt7XxKi4fcxor3RlnrAQV4HmR5Ac9mcY8CWUZ5ysuGDjVE2dAjH8HyKAwYBj9K/bqQtGXstAZoBDwWqGNCPW4+UTRzxYY2HkRGJSeLdyuyNEfeqkkhTX2EJvECMjVRlIcXdCaDi8NROxKXQIVoNsZ1IrbzibgkMXgKoLp03M3PYOtm5/7HuSvyEJtmcEIJvB6Rt46juL0O9XYVfzInqbrO46Kd1sdXDiXpuxcuEa15iNR7gxVkOyqVHe0sL5if4xsSW67amBkeV/uWuo+4uI7uC8814h/N8jhdB1kRmfAyCuYQke5F14l25a30rWfDutmE7hl0hzhQ/cDm7QFBInlrRlwhdEfx6zg97fFuNudimwmVRSPXo2YscOLdnls3H0b60FahFRO5CHbXeHPu743M+qc5nm9X5LXJ6J2khZbvsbOl6aTQGCI5FLFRenFa7CX1WzsPyvqKzIeHQ+3iBNJGT9lfyBbskFZ9a/Dw0mZGz572eKHDsHzfRFXy7fhJJMR6opKNslqebW10CjCsA6n8o2Fn/KXdM+uEnEug9FfaUwgW4s+zCjjpUftk800e/wwwJfLo0kdXT23R5Clzp66GIdky0WPwO2NoOuyKjbFRsHUIXAMfgKoAiMct6S70K0STiaDg4wS0+xmBQYywhdIKjCnS0Prl6LBpHGzq7b7o8d5vSSdQv3UkTZeRnTZefMmh3FXu40dSIwZXVd1UfDtW25YwJ5fJgYQA+yU5iwo9U4VFePExJAOSBq73m2VlkvjAPQR1WgD74C+vm1z+yOPnXZQAoMOHDfUUbR0P6cGRxVgTuGEcOVP6Ju6sJy6Igwl7HvZTzSkxNgpolYEVF3IPv07QpQ7X4JiVglNdW7d+S1FeSfiyUKpK8OPH1LvLSGqxT5rGyfVf7AAAm31TM5Z1leVYYHlVXFyrNo+FPGNUmPohCPqyd2LWHCg//94avUjoHhXWqdSAcQiD0Q7mlW1Vc4F+2oZr8cX1NkhVpOpcNCI4n9ILgJDg9t4QsZsoCp4i7FoA6UfdHQ/qG3pAyQMQL/ANKlRATXjMHlkVG+pTM2i8UhUdQpP/XxZTMN03uAizUrifaxDV4kZPCocrqe6fBE8N862FvynNFX28JlyXt7QlFXHyxzgp+WO1g/ObwLnHOnTfl+VnIf0ivbkbNM824PTq/eoNZ2wk42BhNYkZunn0YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, en principio. La captura es una reproducción fácilmente alterable: con las herramientas del navegador puede cambiarse el texto antes de capturarlo. Sin exportación, hash ni metadatos verificables, no permite establecer autenticidad, integridad, fecha, autoría ni contexto, como las instrucciones o mensajes previos.\n\nNo es necesariamente inadmisible, y la falta de hash por sí sola no la invalida. Puede valorarse como indicio según la sana crítica, pero negada la conversación, quien la presenta debe corroborarla, y un indicio aislado y débil no basta.\n\nEl resultado podría cambiar con pericia informática, registros del proveedor, testigos o una negativa injustificada de la contraparte a exhibir registros que estén bajo su control. Las reglas concretas varían según la jurisdicción.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 469,
+    "output_tokens_details": {
+      "thinking_tokens": 172
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

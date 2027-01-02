@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddQ3qezhy5PCjWiPjJ9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7AYKEAgkGAI4AUIIdGhpbmtpbmcSDKkRM4EzbaAgB/EmnRoMwcj09GKhyCWkMYXFIjDwtJRPOjJlJtgp5sgv/64cZOBqsOz/RmcKB9WQ6+Umk0rVwZpU7aKx+h0tCEuKm4sqiQbvgfR/Mr2IcCfYGwZKAMZF/u5b3GKV1PW4qvz5JNh1IC5P70g42Q5pTj3AEMzptFVogMmfk2D5FgobCp0tSCZeSkeUZwVDG22ZOxZJt8x7Ry/G8qyGFlcNurCKfNoR8olGZBVuoEStk/PTX5tpR3o0BKeKile2ARiVPlwsdn0ejr0dHKzuPfIm7oee1+u30zoc2CbtE8F0MtYtUzrOcNsgqk43O+4OOes/rx+/+H1TCniaXGNGJdbaixSnXkU9EGVbrjSShrjEe/0ObkCI7QNrrzIZJGfp/LR8q+at1SaBM68GfTcp+Lbahi0qNwp9JPfLQ9i83SyNEJVEfIdltNzmP+3E4tUza04ALNZw5CJXeaGceDq2JtbMAuvYmoVOC8sN/Iq1+ICM/bdOfLenRpb3icuQOYEJDKbWN8N3yJycm3QxktlVdXn6HJmHIXjfe6KMbeqDP4H8dzs4/LFrzfLLFG0u52tRajx2TxA//zSexoG7PA6Fdtv8R4IQKy7SvoUg7l9tbSHoLhODVBYO7TR4Ey236jNz7WEgNrCnB76I2lN/b4iDV0FtkV/9MEXyP7cac4C8bNYPlJzx6Lllj5OQTXBUE04jACMd1qK+T53rA8AKEu6NKPJeXwwcCFklPyWQBxeERW5sk0kcUtc/NJvR67STleovLV0IqGW17VViidFzXjNdRK/RkfAMTriTFm+YRkpYzz8S1J5Dr839WSsxCdlDrKaJ3hCMQQJldZWvgnZQNBxwEWB+xYVYuGt55yMpQYYCKa2EScQwAPFd8L8IfEBLE0bqfJuY+efL2DHxh6j9UhjZ+3OlomhpKwg8Tz8gJPFF7eb3yEyqOeQZfx8IU/NQh38JNlGBnshpIvCc1qwf6DXDN4nzrXnYHZyLgr4CPJSPhd2t0yxJKLVFvUcUvLCJF6IuZe44c0wBRwgxG8E7p+laZKo/9y8ILWyMGLBhGsY6rWk4FUdfMSQnF5nTZ9jyp5H5cm1K2Sxrb6IAq6mx5Ef/Dmf0Adg0q8/w6r3k3akWSwNRVFoYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El texto asigna a cada actor un papel distinto. El proveedor aloja el sistema y responde por su disponibilidad. El integrador instaló el sistema y se retiró al terminar el proyecto. La clínica es quien \"define qué datos se cargan y con qué finalidad\", además de decidir quién accede a ellos. La finalidad del tratamiento corresponde, por lo tanto, a la clínica.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 246,
+    "output_tokens_details": {
+      "thinking_tokens": 93
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

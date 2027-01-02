@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideS4hB2Jq8KGxs5B7YY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Análisis:**\n\n- El dominio `mi-banco-clientes.example` es genérico y no corresponde a un banco real identificable, lo cual genera sospecha.\n- Sin embargo, el mensaje **no incluye enlaces ni adjuntos**, elimina el vector de ataque más común del phishing.\n- Indica explícitamente que **no solicitará claves**, conducta consistente con comunicaciones legítimas.\n- Dirige al usuario a la **app oficial** en lugar de a un enlace externo.\n- El tono es moderado y no genera urgencia extrema.\n- El dominio ficticio impide confirmar legitimidad absoluta.\n\nEl mensaje tiene características de correo legítimo pero el dominio no verificable impide descartarlo completamente como sospechoso.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 197,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

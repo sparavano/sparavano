@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideQuu4gpp1Pp2LVYMYv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Análisis:**\n\n- **Dominio:** `mi-banco-clientes.example` es un dominio genérico y no oficial; los bancos reales usan dominios propios y verificables. Esto genera desconfianza.\n- **Sin enlaces ni adjuntos:** Reduce el riesgo inmediato; el phishing clásico suele incluirlos.\n- **Buenas prácticas:** Aclara explícitamente que no pedirá claves, lo cual es señal positiva.\n- **Redacción:** Genérica pero no alarmista; no crea urgencia excesiva.\n- **Acción solicitada:** Remite a la app oficial, no a un enlace externo.\n\nEl mensaje tiene elementos positivos, pero el dominio remitente no corresponde a un banco legítimo identificable, lo que impide clasificarlo como legítimo con certeza.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

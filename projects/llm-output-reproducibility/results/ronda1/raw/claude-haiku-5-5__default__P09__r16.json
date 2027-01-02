@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRPzPcS7mSHmoMFTzH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSxQkKEAgkGAI4AUIIdGhpbmtpbmcSDLOKrSRviYykGpqNUBoMf2KhM93/gMPXcjQUIjDi67jpJZN7L+TNsn2/geyvA5Gth8602XfKxNt73fj0WT8SwV8f1cxZ5rBVN2R3Mlcq4gi9Lrb4JuEsnEybwNi8iZKFhJ3D/TQWOQqQPlQ3RjNzH44ayfvlAu0CnTX1LoMSQUeZQQCjM0KNE4d1XJjbPpBsNz/HFVmQGGpS027DeXylVvYAPNkxZWQVDcnTvcb1fmd//ppV/Fpz/s5TFqswPcF0T0f5jdIrBnswJWuaU9gc1VcKvYTsv7ips+GXalfoEHnVCcs6BpJbxXZmEDZOcqS1QLEvIn8BfO6Ciwm04R17CBlabkUcvzbZ3sNDFHhdk+m3fueNlqe68cwOCvHZa1dqUMguOan4ihCe1ojA8hN+yKa9sWRib8U+pSWVnS9K5yYfuHN1UUnq3sIwj/osQi9uYUeweK+jCUSWD1cEjzAFRIQn8MZdx9Ua+NXX+k4JmnGr/iDdM5ZkzNAfcUffx8zztzksmcVSIY3zOCoCBSQSAvfvkwtQ4GmPC39QM36YzXMuc6qKw567JES1Q/T7GUVkBTwSh3W/dw/vX1k0cAPTvZSvZO7SK7dW6TKLAXbRh5yzIDoPybLwK1bRBoOwV4fUQuCGeL1qB+75a71H2rS/BHQdPt7B0pMQYN5YKgzEc0KEbB7KXzcfY+ZSp9eHVLlZfHlXlFn1rVRA1VWHmq6n/dYr9izrQtMNVNeXqRNbMa3C7JbjARSdzr5XJA0z/hN3lc2dNMbaz+31TJp/Wdlc4flZm7onfvkAUvuCULY4xp3i/AqQwkcuwZ9U8canL25AfOugDBHZ3KfXqMYdCzEHsd+QrpA+KLJR4f36OOVlvjeXFvdeMxAKBA9/8QywtNK0EOimAPdlaeNLhZfCtFY+IRPPbr4vwuUK7jHWxzlUonL92G5GkeiwBXPGty4CmIzaWckIUBYLaq6sx5nTCFG1kAKNlw9hg08ohqLeOZuZ1t4vvxvvTyC45EAN3Sumz/0pAk5CRNdKqH6B30lONJh2zB5RkHWPD9vc6PGqyrKEHuRro/QNe/fZeAqOUtPL1KTYe0SVPY32YQZeFuZPle1osG58/1l34yw4zYWLFZmpwKn0zuV1aX/g7fYddkK6nI9OzBBcjUnPHJpCVb8M9B9isR1XaiboXUN3RRW1dCFZv7Fjo+yry713TXG6JoKUjadeGTw9hbAXGHxeHk2pfirl+IEXh775GkznW82i/Zxb5dUsmUbhxR9URwsybDxEydlkdhOzlbxKz8nT0TmPzkb3xgvmrlaWmQSbXY3MFDhpRRo+SFB3MMSSzGBjqH1IPB7+o3BHGVU0x2aGNWsEFYbPUOPDhmOyvuSYUZTVVWFc52idq48KYgVCIYQDOtlwO0MtMBlcRlaLF04rttqpu03EP7nIQGkpNsBp9VSRUec3qqrcagm9MWAv5n0b1yisgqYjTKLZzxh1NBaVEolgU1VaRSgyaLBLn91B3VQCZDlfr4imrf3sekYZbV+Mnii0zgVR22s3BFzlT572FUqahxCfL7eDUSpMZgHmuY5KE++EFgdlpv3B/9ciATqGdirBo+MyTFwYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No. Una captura sin respaldo adicional no alcanza para tener por probado lo que dijo el chatbot, sobre todo cuando la otra parte niega que la conversación haya existido. Una imagen es fácil de editar y no permite verificar su origen, fecha ni integridad. Quien la presenta debe acreditar su autenticidad, y eso normalmente requiere más elementos: una exportación del historial con metadatos, una acta notarial de constatación que documente el acceso a la cuenta, una pericia informática que analice la captura o el dispositivo, o un requerimiento a la plataforma para que aporte sus registros. Además, lo que dice un chatbot no es un hecho que la contraparte haya reconocido, así que su contenido también debe valorarse con cautela. La captura puede servir como indicio, pero por sí sola no prueba lo que se pretende.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 519,
+    "output_tokens_details": {
+      "thinking_tokens": 215
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

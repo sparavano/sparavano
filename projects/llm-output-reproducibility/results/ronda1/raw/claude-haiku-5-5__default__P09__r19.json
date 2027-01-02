@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRZBY87nL5zKowAJDu",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, la captura por sí sola no alcanza. Es un documento electrónico fácilmente editable, y como la contraparte niega que la conversación haya existido, quien la presenta debe acreditar su autenticidad e integridad. Sin exportación verificable, sin hash ni cadena de custodia, el juez no tiene forma de descartar una edición o un montaje.\n\nAdemás"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 576
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

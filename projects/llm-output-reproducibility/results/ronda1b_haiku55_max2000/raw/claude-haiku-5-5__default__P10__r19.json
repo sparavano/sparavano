@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidexJxznxxuWbSeDjHNG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS/AcKEAgkGAI4AUIIdGhpbmtpbmcSDKgxzlPDuRJDs+9YSBoMiAn4FeGnGcHQr2QSIjAJLgZi5u15xMBu+YNAwm1FjKwj5J/j2yCzlP3WE5o6qMBpSKV8ZcyOt1jknYNrYmsqmQeXY9vQITFjf//EA4Al6BM+7OqAc7RKM7KW4RfIA+t3KrboCyh2PZRMaYcOBB1GMO2xWCMfOn/4mVuvyZEZTGFLZplTKkba61W7MaQsyR2ushj2r8RlAyosPeEOI1o/SHxRerKOAT71B3eHvbWqdcdMZWsQ7mWKKENM6g2qgM3qu6IzoP0ddTsBFCC0kBrA1vy7sGeqOBgox7isTDiaGt9E+MicyU5X1hGLxbEXToEizNp6C3R+9yWidu1EjFnKm/gXYmGxPc9HOsdyC68mhPr/6iViHMtBZmB/Yj9lO3G+I5RQMCd3vY5vjhjBx5udJbguqW0V+m7I2emr4MF2oK/wx3TmcpHWeZtmo4tynPzH+iMqXotAcFHTpPuCp6f3xeEYx7+vyilHhXv6ovwxLI7jMQ9GGbb+71ulzdrRcjsqYnEpDl/+2u/LKT2MMUOPX+uo+6BrdPT0r/+NCRW8A4SQq3SLNDcQ9yjHNCcoBa7QrZAQeY7+9mDLoKQ3uaiAXGu/4Eu4GSqxlJCMkYtN0+Hc8ajw22SaziXVAw0cqbVZ96K8ajHfNX2Zc7KNrFV9oEvEWCiKDW/Ix7O1CA61/X00XnlCF455I9aFY58jA8g61iHdy48YQNPiiHoGcUqxORbEX5VRsEMxKJtMYno1EOOzeus3IALZOVBO7Owo1GhdfxOsK+kpv8zOLUBBs62+Kj2qsRB2TMjhV5tgsmMhgDXUTduVWyW3F6HpGb1p5veOeq1YEfg4qFav1N58UC9LFsS/72Jd976eFmfZR+6wpxqovgk3oHPsFDjADNQD+Tp/hBgjk4kTJ/XncgrUgOs5PT10ItYgMyygiA86otpEO7wm+SqlNBSO2JIWa8id0dt5sH93AOFU9y4hjemUGGQG/bSj+02xBIQtK3xLqJ1JyF6U8NqMzWgF9Brk5Uz0P2d1eJcIxU0OeKb7emp9fjO2FawymuQJ75bFFvLmVATZYy3/dDvUo3+ipifmVZOknx8zGdiFsZM6JI2lAe1ZAcdwfab5E9mdTKEklJWtOth4jjjSjiessVJtBDyE9wjErrJp0Drp1XNCPwsJU1ENqV62WyB19hazT02wzo4iBGxaaehoZYfk/3Q0CI5Z9aJfe0a7HScG0VJcCoB0Lu76JggD2zrlo17jCEW7lBNLgj3x9uDv0qeWw84CfT3SJKGw1zwF7Q2FrmYW72CSfVb36VB/h5gNzFe41dG7pMMYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Primero hay que contener el incidente. La medida **A** es la más urgente: avisar a seguridad y registrar el hecho permite evaluar qué datos salieron, intentar limitar la exposición y documentar todo.\n\nDespués corresponde la **C**. Con la información de A, la empresa puede determinar si hubo datos personales comprometidos y si existen obligaciones legales de notificar, que suelen tener plazos cortos. Evaluarlo pronto reduce riesgos legales y daños a los clientes.\n\nLa **B** es la menos urgente, aunque importante. La capacitación previene futuros incidentes, pero no atiende el daño ya ocurrido, así que se planifica después de contener y evaluar.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 381,
+    "output_tokens_details": {
+      "thinking_tokens": 127
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

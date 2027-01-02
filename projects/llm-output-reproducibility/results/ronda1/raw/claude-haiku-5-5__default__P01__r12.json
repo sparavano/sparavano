@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddHEURfPumEo9L5NQdo",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDJ7zZWBm5gvmetQ0yBoM/IMcFG7MzVXd4bjlIjCL1UdFcvYyopOumBwzegy8KXelmJ2me+ZIDJlmsufyCugQKBML9jZHGloBQKtTcXoqgAYbrQ8Oqg+S3MgG6NIOV2908aH3v7/qztKgIesbUtcTnAXc0mv0dc/v7ucDO1ivB2c9EsX/hEGSBJrAxigXwpy4xxzudRRSdWxWdDfIq3R4DfTt+kY3QKEtXdPQux/HH+KeD3++jqPKaDOPSP0jfURQLqoWdYzwbEZZxp0z3ebRlFGe+pwdKfxlQU1/pzzBR80SiSKxl10Rs32ZBaRpwVMF+5ltryokZPdAyAKX3FhQ5fwoJz8ndyR4GmKqhswyOpiT2Ak2cCgfnE5CDRsDP8KHSGmm2l514fbKs2L6vASqA2dz3EVXiCKsFLS21ijHq70uCD9tI5iQlqDez6mPeKcBOr/jDfuePXyxmKDQAKFJIG51aY+ZijIzHBz44EawHm2HhYV7JrjGSFSM/++fLeEWP9SoK03UWLgon03yZcjp2ivh8TmZ5zUHuDI4JamnE7tl5vBpGMj/dkW80thOtXrJ277SvzMO/6POrTfGAjb68fAENd6LPsl2Q2cgP71JKT6nOkfUMhaie/3mezUDy5FRbfxdkluj9893V0MHiWUNOGUUWN33m22I/qwSkLhZMSdt8yCTVakAb/xJYuqZioQ3s0sdnzEfaU+r7pbCUEOmf5f8bCWK9FHZAiFtIU5UQPL0XQ/LDxu8ZEHPX/OG+Tud4m+jTsSblaMd2gOfb5oWsF/RlUWjNAEl6aJ34SgcKtfhfDWghe5T+rwvnRJ0UNDZEbdj3N9AY/tTKkEEtk/GPO5keSyXqIw3UjNNMuKtGHGWyORM100GwOzPst7oJjVbnQ2cGFSIAuxvgDpy6e0BFfncS+eJSGLevAxhJn5BPymFUmU2G3SqhnJkv3sbqHBcxmgJzTHDGnAEHagqBf7TaAIL2LWwVLlTTL/nXo+KN6GNss+hTp3NoDKZlPKHjGXCZ41tuRbmUpIhzEcjD6n+wlLKNgMzc181iWZRahu2GtDZvH5yxcHU14RwdETfsKp2+su8phmKGjSRQWwFXK2s0o2mDj01GBJkO9zmgbwMurAYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales fue sancionada por el Congreso de la Nación en octubre de 2000. Fue promulgada poco después, el 30 de octubre de ese mismo año, y luego reglamentada mediante el Decreto 1558/2001. Su objeto es garantizar el derecho a la protección de los datos personales, incluido el habeas data.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 250,
+    "output_tokens_details": {
+      "thinking_tokens": 105
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

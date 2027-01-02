@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideR6uqkpHxVTAPb3kmD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "El dominio `mi-banco-clientes.example` no corresponde al dominio oficial típico de un banco real, lo cual genera desconfianza. Sin embargo, el mensaje presenta señales positivas: no incluye enlaces ni adjuntos, no solicita contraseñas ni datos sensibles directamente, y dirige al usuario a la app oficial. El tono es moderado y sin urgencia extrema.\n\nEl problema principal es el dominio sospechoso, que podría ser un intento de suplantar identidad sin usar enlaces directos. Aun así, la ausencia de elementos maliciosos clásicos impide clasificarlo como phishing definitivo. La combinación de dominio dudoso con contenido aparentemente responsable lo ubica en una zona intermedia.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 185,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

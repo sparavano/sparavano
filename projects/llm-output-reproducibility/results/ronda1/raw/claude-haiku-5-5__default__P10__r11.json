@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSGD71JedF2ses3tfg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDCob0PNJ/9TIaL5dBxoMmHrc2A74QwQohj/lIjB7ZbdrX4loGMbmmhOnQhVDYefQYYFOFlVgmcNe4YB5hNN/FFXO8cbCk1v1odHcEI4qsAhfNNcoSXQQyiwl0Ipe8NxoJsdaLoVraLLxH63ZmRML6FKmmMgs1LPesnLTjjnXgi5BSEP7zpNNsTdN+tMTSdNWXBhrWMjM1kNQq7PqSbq7qyM9tFlnYuigu7Kjr7P9YzYFMzialf8UqlcshR3+c/zgEHl4YntxjSxGq/C/+3nEDrqtIxh++NgnjNYXO3UMOxx5DLkwoHqoty2lNrYHMZUOowRaRIMK1IL6KokbhOeR84C70/8l6R/OmuPv9I9ayy+EuAv5ln9RT9s14l5nuiMkH5bCZaEeNIcAk8jHOk1GMcKw/wj5o9K5g2Gpqmwu4k/zQHlSiFGVvEQSGb/ibs68hpmwYI9MxXO3eG6I8pXKMPBGt81G3P2HuuqGa8MZHNpe8MvxgbpVnnWNfAFF2yjicOR1BSrBchNlzUbEFwjzqmts3iHucpSzTfa/bI4xw31kvmq77V4q8GQP9n4IylLHtPZadXzJn5QPQ+o5C+AepZogMHnxv6JjTsb51fqFcKSYGofSO/5jxSmKLRZt9Haa0a1LPf5ATQ933gr9n88ryfqoaOWKMaprmNDQn1zAGF+zZqZtNtDsdtNr+ua2fXxTwdR0SNdhInUiMsTgvN3naV7qJztseSCEDMikVDK4stp6iYnfumU1Z196zLK27L0JA9dIq9Rp6oUDvIAEG8Pe1Mi3ykfugblpAFTO6p5BSDqywsnNPUoEhS/bL9L4wb9lQdEAMfVU/gsQN50lX8Ea8IiSDhYUi3jEkTm5QgosQ3l0Nt9mRdVTHaqEw2t65h0NJtvUCgOyHCyj2VLSFYOP6pPjUQMhbm8tW2GrUt1pEa8AR9EkJW9KFKBgiKZgEr4pJ3Tf1H+ax3LlG+alxvwgXpWn+NEh+i0UV5k4ipLzh9ujGKPP7p4V0mHq+rUvTcPzbg7CmT4ZhvxNV6qlRK/eDOnHQlkga6WPAqx3B1r1wj2ef2UbYgN5EeeG3OXCwvgnmr3vz5h0AdMYvXs8NkAaeRWGANrJMDBnHimLvj2wn500gmMQICX+8C0AJv5OtXabnBXMhWttnu3EU8KwwLYHgg8KtiYRMQcfAZyKDb7VtwImBrxqmBjn11qOZQZmeOkQzq535fjh5VLuq4pbRu/rO8CwELB8eXivWJLOAQI72Maqsy3oT0tacxiCuf36/NamUe6mvP6td9bKm64NjFrklPuzik3dugmEQpE+MD4OExv+4Ikg9BwAL/qirQRdoObz5QPyPvvZoWQ0B055CePL7Baw7aQqp4FXE0qrMtrUgFPj+9ehPIcSNm/QqHmOxv6cpRr7DO71mw9uh7SmkJnk0PaOaWX2oPiVMwmoR+/rGgyNVeXFy0PrBmjsqj0rNy023D2uHCkDeT6j82MtqAtMM/koeFcpaN7fHvetF/O0NbhuNprInLPlyOG/ykYmPlZzGAE="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A-C-B**\n\n1. **(A) Avisar a seguridad y registrar el incidente.** Es lo más urgente. Hay que contener la filtración, identificar qué datos se expusieron y empezar la investigación cuanto antes.\n2. **(C) Evaluar la notificación a clientes.** Depende de lo que revele la investigación, como qué datos salieron y a quiénes afectan. Las obligaciones legales suelen tener plazos, así que conviene decidir pronto.\n3. **(B) Capacitar a todo el personal.** Es importante para prevenir casos futuros, pero no responde a un incidente que ya ocurrió. Puede planificarse después de contener el daño.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 449,
+    "output_tokens_details": {
+      "thinking_tokens": 196
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

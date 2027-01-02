@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidesSXXnQajBmeawSHa6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDCiUQf8p92G7XYNouBoMi9Cg0yafRazUEeeiIjAC3x09Df1t4a4dhA85BG0yKc7JzeBVrjOxNAkJu7ZnI1uZCqFoekJmXnPRplyO33gqxAZE354hPEn/zmq55PxGIES3A/N0ykX9I38+ILwS0aM8xhotp9iRYMLsGpMdDF4dFTt+79LWbguvDZ8ngj7tqZGbtOkPKPEi+FnOZufTclR5vBQcB/1jyvbHb5wZvReF1Yd3L+2w7JHCU7gg5dAVvVj2PAQ1ATOHvZjzJGtcAOPEL8WuepknrzpsLSfqMmQUXm9dIj3xBiOFqSfow54JFzlvqKgWtqMnqlD8C+sIAZQWkWwwgQkEr9smt5uQ9fjc3iq67RFXDYTc09bSA5GDZ1OnlpTLS7uMgvBtxMlNuGHYwiNvfW5wiYDBhawIensi4Jc+Qv9yKlJ4m9j3EKoSKkP7AIdZ37qr49LhqjrIRWDZwLgtr5yS1b+HaZBy4M2Sqk70lApAjma/6khqkx874aXloHV6vxeYn0DaJYll5KjGG4FMQ7TqKI+miV2bA6PHNzZ9606k6c0Zoj1CHaGOHNF/VP4E3Ioe4a+mWZUzXC0cZkRfOsZ0aju7YAdeUD6190+Fbr5lJhvzwHwdc4Wjm230g+pzCy9btXyE9wWRB5Egl2jQTtu3wygExbLGKmYYCxvrJemoxZSbGoFwPL1ltfI25OC5V2ZJSX9pDOzRCuf4eCE3yZKElLJY00jqJfcrjknyCDZj/lJKZe04qQ0W66jm+rcwrrBg33qe1ktdIUt86HXj5mvB7Ynkzp19jfk6yo8EPX6iZxEQwn2cqxvOHN5Ul6Tgc8GpajhD5QLYRNr8cNhPZLP4LrONBW2m0iDgkTIILOQxu4yvU8XqyrFXigXrXPjIxLYRfHXOvXTCWpiHKe6nR9auO6Yun4pH0S1zWGWK6+g/zryQtD+DheyZAhdnYPKgLfYhR3Otsn0RxVDgUjaqveqVXfo69jop2JtkshBlmOD/0bhrmuao9/IuEfG+0AMDL1AmcblLXieeupoD1DNOUDe6tcfxQZCicuKxhcIfSpM2czti4kQUm1lzQb380VTSQXAn+gOHm5YDOrGJV+y6HnFJXTX/5SOpYvuLQM5/tI4QFdgoD9wAOWLExXQ3S6Z2si3eDV+39v67fcQ6UioJ4xKJAy2f1XRzxT+VGqmLNUoiekW8/wHw+v6h+GjNYke/DxgB"
+    },
+    {
+      "type": "text",
+      "text": "El riesgo es bajo porque una persona revisa cada borrador antes del envío, lo que funciona como control principal contra errores. Los riesgos residuales son moderados: respuestas con datos incorrectos sobre trámites o normativa, tono inadecuado ante un vecino molesto, filtración de datos personales si el modelo los maneja sin cuidado, y sesgos en la redacción. Como el impacto de cada error es limitado y corregible, y el uso es de apoyo y no de decisión autónoma, el riesgo global es bajo pero no nulo. Sube si la revisión humana se vuelve superficial por exceso de volumen, por lo que conviene monitorearla.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 360,
+    "output_tokens_details": {
+      "thinking_tokens": 118
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

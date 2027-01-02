@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSdJ7c5EpnS8LwPMt8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS7QcKEAgkGAI4AUIIdGhpbmtpbmcSDJjBrZYeyHzASSgbXRoMTaJAy/oYRuF7cX49IjDc7NI55ikAQ4mXvJu/Y9wOfnRfT0hZBQzTglyvJvBp4KTPZVMJGEEhyotknn/3GdMqigcs1FJOH2uORmiIO21BPSXY4916nOZT1tKZKQcvtzWpETwMOZBoNur3I5Ab7SrHMjfoT4ENZNoYvIek5Ws0z2Kns/92AUTnKJkwjVKto92q7On0OOD0sOdqaVYxcakUZtmh6AdCDe+glw6OMGf8s7WD1KQnBXDkf3VL++Sn31VT/DXtlAjQ4WCyrIvDY2gfbRH31HwB+p27VxPvOeMTqRMKw95A6sT2rICcBHTkZETYtCPJ2M0pGIkVgSkn4ynC5BmUxm9oFkYtvn6HOx9fwqCun4GaWSQe42mxXZe4VdOlq11jLzY+UsASZ5x7Fb+7+ODBGqHS4EhIQNSCuHmCNyta4yUjOJ9OVI3RY7tnF4edizFqBi8a7+g8h0P2erxCs6zOpV6AD98x9RR8WgZh9/wMU45aXSzX5FCMPY2v0gkIHUOKL+9ibizs3RFF0eDRxJNIAf+8Q7t4DipMGI+XVy+QMcaQg4meGcaWow6o5RxX2AuXg2zcrXM2bAe6ueJfcftSdMk9ACBXDsNbP4szCCXoaTP7dULSvjGk+IhdP+uwXD/7hPJmKsAB5NYmk5doHPZKu+krZoW8cFqhPvv8Tu5Th1ghNnfNm52qwbvhy9Cc0vGNiocarLYlDSZ+BIGFvNt7qhf7rs48JCt54NrE4R7dKVhODo7on+RlVjLbaBzUMQnNPlN1jnVDBdv7jxgZffglkvPAFBB93j6WIEfwCbhDd94i7mP4Y2eAdy4KnD6jm9CSUnjaDLt2FfU9GYuGVGNSx2AlwZjUbvTqkHAwyJk1/lZEbLvC21k5gWZ9KErSW08MZMwD0WMNy6OAdhpmGv0n5uyzDBL3EkVl7F/aYA1VE91nCluodkl3v8C8YUjm9OmWKHPGqjEPBqXIzeXbcYA0BDSN7wT9WsWTbMKoV9VQ7LEw/E6RsEhrlLML9alBuRREuJxSJbnFXpV6GsJcuTuxClcdPtWMQA/7knHQhH8fy2wLTfGvh5PHr1Hax4/Kvr+cQlgX6y+w/R7Q75BvYUNYxz5Pk+AmjLTUbSjTfzQ4gLY5liq4TpYRBL8YAcnAhipW5h8IuP0IYqiHN843jLtIJX0tbPHMBvWgKPHO/wV1utnbZMNXu0NqWGkRj8WNdPnGcKpXfA8tYi3w0lqENX+IBKwppvQmX3qPbMa8ZQT5LPYt3FcXkXmGRGRkwkc4w4jpG+PX+d2wcn4YAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Primero hay que contener el incidente. La medida A es la más urgente: avisar a seguridad y registrar lo ocurrido permite frenar la exposición, preservar evidencia y activar el protocolo interno.\n\nDespués conviene evaluar la notificación a clientes (C). Con la información de A se puede determinar qué datos se expusieron y si existe obligación legal de informar, que suele tener plazos acotados.\n\nPor último, la capacitación de todo el personal (B) es importante para prevenir casos futuros, pero no responde a un incidente en curso, así que es la menos urgente.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 351,
+    "output_tokens_details": {
+      "thinking_tokens": 140
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

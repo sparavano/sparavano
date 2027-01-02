@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddW8zsswhfthCK9XmRL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSpgUKEAgkGAI4AUIIdGhpbmtpbmcSDHYol/HhyrkFvhqq6hoMNFmCcpr2jrpdEbY8IjC8GLEyrxrytnVpwxf0UpCZPj2FYdM1qvY6YJMLqsGREZn2JRn4JVNqofQnH7jaQEYqwwRjipxO5ZZ8rNdP5LIinRF9Un75Tib3DzfO6oWJqpGG8w7qWmat1IPlbUfNEaWjomKe0IHwMxHx6VqYQAO60TQrx2k3aMNhpU1dWamzrGp5Nd0es5BRwqNfJ/lPWq8TjpI6eyyLXY2o1RNjyur1H8FSBPxcHZc+pFwI+JTueXm6o/KSyIctNtzBhgrhCMGJgfS0kxB/qL2xfvpjdp09S7flDml1h7gmgOuAfQ/HJvXpWYJ5RlOJ2EoeecNgXWg8fVR8qNnv383eXC6Ek3VXy+smfX54tJAirj5GjuM67x4iLYwYfJKll7cZY8f7IA60UTigUkaSxOowPFKpXK8rK1OpeQx4u1pfWpqj76rjIYTVv6GgFDBPM9cR1KGAO4trSjXMqrrsIhnI69ZJgASlub2qwBnxb4yQSDtUdDh+UZUVALc9Hq/NE05xvQMZFKlFb5Dd9XAFKQC/W5sdpXvifuM1yk+O1gIY22+VGsdHnrptUIS3b3JQmAqYNabj+bo+AWc98P+tUmh3EdxVgMlyg6Z43vkO/j4RGoF6yjBbppALaN6OcoXGTCAu/OcMIydQdrW85mOFbDTWj07kb2lOYHocn8EjEe1+Z1I62QFwzUy/17OG+9ru6D8Ea3WcXogKZcQxhIiUSiPzd7BZ9zhrTIZbkwWajwSG2iEZjMejhE0b9WzaOgLsOQ2j7MoO0y4N7fAsz9U6flj0UTS+aclzd9jHj4d+IUwcXfjJ44sRezTkAjg9wfqKJ1oNLQCn32Y+jADPKLkYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Con interés simple, el interés se calcula siempre sobre el capital inicial:\n\n- **Interés mensual:** $850.000 × 0,04 = $34.000\n- **Interés en 7 meses:** $34.000 × 7 = $238.000\n- **Monto total:** $850.000 + $238.000 = **$1.088.000**\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 153,
+    "output_tokens_details": {
+      "thinking_tokens": 27
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

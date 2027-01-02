@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddq8vSymmGhJRQ7QmrY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "La Ley 25.326 de Protección de los Datos Personales es una de las legislaciones más importantes en Argentina respecto a privacidad y manejo de información personal. Esta ley fue sancionada durante la presidencia de Fernando de la Rúa, en un contexto donde Argentina buscaba modernizar su marco legal y adecuarse a estándares internacionales de protección de datos. La norma establece derechos fundamentales para los ciudadanos sobre sus datos personales, regulando cómo las organizaciones pueden recopilar, almacenar y utilizar esta información. Fue un hito importante en la defensa de la privacidad en el país.\n\nRESPUESTA: 2000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 169,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

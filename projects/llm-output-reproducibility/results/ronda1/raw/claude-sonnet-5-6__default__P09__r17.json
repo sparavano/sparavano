@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddcuR1QwEu7CM3Ly1BP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2gcKEAgkGAI4AUIIdGhpbmtpbmcSDGkblhOd1hwRd3uYrRoMkguHuZenF58asb/4IjD9UZKkshTsHdxl6xG5XUc9olAzqkiElA9HLlPt25C71zPq1/PXcII4JDHPXbzGZ44q9wap4axN4eMXAIsyLaxY5quU0+l/jJddjYGQgPliTi0ZBc7p3l8Sm5igefNSNpicaq4NFWwUyOEmqmVhLdYcksn4rEa51x03H7hCeTOsbX/i0hVu0WV3IFH0A1tHyS1gJ7Jc09fIF7ryIRaTevB3XpIjNTUS2HWmkyT9ny2CVcCjG8hYOMObMQ1QO6JhvYt6EEhtJ1j7DeX+j+Woh6OGsuNfc3ZXDdi3L/o55KJXC4/QHKSBrkNFLfhlS3tKLTU7gZMQiDQHMvSAoJmRSk8xb+Hgvn7sRnj6VHtny8nLb2HPU2DaTFRRSk9eaLmgr9sEqJB+aVtJzvM0T6HqCQmyM6gvCNDafr1p8SV3LgEj4OGFuDTJkNVl6j8cIqN1syzb4Ibu7CdDzvUeNu2kVRG2/8DJHO+k0CGecMGjaDMZae20NeXnL8vCRqQy2SWyzY0iz5G0/ALM63LkD+cgsTiOQ5tQP8KEjuna8OpTgOTYChhvTqRQIOfBDmBFRkSeKGxYAP5glhqbcV1zUaBZPw+eq2zWAXCJbPhAfrmF9PRVxRMAZ5OWaguFgeTVmWXSIzJo9vsiEI7tvqGAJ28SMvPvD5dWB+JcMCCQrGGHMOSuWVivaXzvdXf64dkECyTcx7DZHt0hyNkMB0Eilatc44pezbHIjiouY6KQXgQ3n9D+5wftvAjIbQTsr91scVWLnYKpizkK57jfzT6gca5IRt6O9uxJfzxG5pK0S8mLqimgxEezuDlODpyzfTM83OIFKgheljT7UVSfSeDdBooOAeqHmNMPvwcopQ61OPv/6YDFCyFMo1k0QUmmHz4ilJ6n3Ye1IFXfmEVnnDPB2JAxs5rObGRQmgq1IraFTDl3+lxdbL/iEHoi4vRlgU4Zfkw6xUd8cMQDn7cMHoZHxOP4lzpIDL7XN+oKrbFvRfW/f9rwL22K01RDacSaz/rufdoOQ9X86Vk6OS8jtcZDciavMpB+L/eogL0/0sKiJlXXgzztDo2j7BzxKekOZ/XSIhPS5yg3EXQQoI7mewvXtzoRCbmBdOKarO5f81EtDqMFdLT7s8PdLIrluir8e+hBiIPs4xi9QH7aQxBfx3pDyrPGRqXKYlNz6x/Dy6ZsHcD857iUcqvtN8uGELje2xNtfWntdWbE+4W6vFaacaXyObpS2vGztHh9zzE3ZNoHCRgB"
+    },
+    {
+      "type": "text",
+      "text": "No. Una captura es apenas una representación de lo que se vio en una pantalla, o de lo que aparenta haberse visto. Puede fabricarse o alterarse fácilmente (por ejemplo, editando el HTML) y, sin exportación, hash ni metadatos, no permite verificar autoría, integridad, fecha ni contexto.\n\nEn general, no carece automáticamente de valor: puede admitirse como indicio y valorarse según la sana crítica. Pero si la contraparte niega la conversación, quien la invoca debe acreditar su autenticidad, y un indicio aislado y no corroborado no basta.\n\nPodría reforzarse con una pericia informática, acceso a la cuenta, informes del proveedor o una constatación notarial, aunque esta solo acredita lo que el notario observa. Las reglas procesales locales pueden agregar matices, como valorar una negativa de colaborar.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 454,
+    "output_tokens_details": {
+      "thinking_tokens": 139
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

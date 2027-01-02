@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidepkKmPWL6h7fEePALW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Las señales de phishing son pocas. El correo no trae enlaces ni adjuntos, no pide credenciales y remite a la app oficial del banco, que es una práctica segura. Sin embargo, el saludo es genérico (\"Estimado cliente\") y el motivo, una \"actualización normativa\", es vago y no se explica. El dominio del remitente, mi-banco-clientes.example, no parece ser el oficial de ninguna entidad real y no permite verificar su origen. Además, el aviso \"si ya lo hizo, ignore este mensaje\" es una fórmula habitual en comunicaciones legítimas, por lo que no es concluyente. Sin poder confirmar la procedencia del mensaje, lo más prudente es tratarlo como dudoso y verificar por un canal oficial antes de actuar.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 750,
+    "output_tokens_details": {
+      "thinking_tokens": 461
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

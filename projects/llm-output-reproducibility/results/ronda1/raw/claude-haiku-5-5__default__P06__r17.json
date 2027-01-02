@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddMywwosHJVNGNJ9ahY",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3wgKEAgkGAI4AUIIdGhpbmtpbmcSDKt8ooyfFjhkTOKlpRoMKycD0trU1j53AfPPIjC6SiGvwNETCpeIKJj0LwiWDpfgsG1/cM2UDzpIS78oeD2tGb2hmAjhaoPw3Jc2nDAq/Afuza9QmtI+a5xCRCFlpg3vXGF1ipRe4r9Shu59X4+F+a69Paal//fQbfFoK3of8ri50+SRZIz4jjIeewiI5Vqp8ZlvGxK4bpNGmt3Gn8OK6i43RAGTaeg6Ud0+fo6ON0CwlA/o0qp0+in/09SGk8cXPOvKDETvKIhQspunfS1p4iPuAH7ySRWXuw0PA/IdRLx6v5jrT/bidCzDr6SxcJGCp0JYrmdvyZlrvxyDd9s95qrYHtlIdKSizv0XtswQZezpZX7K8XmjcjnCYk1Da4Fic+RAFb2UtQ5VmL8lkKl78w4QPczMCMaZ5KVBZRw/3wSvUF5r4jTWMN8qFZhfyBzxJxdACMx/LqYzb18EUC3xWTqCibhKKrEc4Ir4/+jZpKWqVvycYDl9V/6SveWKDWmmRvurcx34FcFSGbzgZ2W4W1DecNTM+rSvohBK6M+Bc8ubWfqjFe4HJ+S8eymUjFvDaLWMVdRHY0r1O+PRAiBNhQ9chTUJ5uxV3PzzhC4xXDYqb5gRVIhnstdtTAW8cJPCvYCpeuHSYVMriNS8bOGtjff1p49YBvMZetcWAQ5Fmf8ilDHyabz1VDCLDHi7fkZO3+2d/qK6W+1bev+HEkSqbIfpYOpw1XJbOF91FdcCqw4j5IisKn7OUzqR0pZ6SwVDQ5ItawnywlsogGrYhWjrLJQjbS4EQsLFnkU4z4B27aoNtv1bkr6p6YiDRnzlpddCaqnbz79pDVV2NyEQdzvh+TN4WrxHxoHH7QMTbDtuxTZhAdqOgSvAAi9P17aurOcte0J6Sru1TJUJ4x9xNUriUnx9R1bMv/K/BYpIS7qx+1gY4sfq7aoqvCxwyNvA4NDOrWCFTgxFpYxzzP8UEV1GQtM2koTkDRnke3/D89N65HOG11nLjIUGVuw1iGh6JP+8wB1yJrOQmlV3x3pha4dZVhV5XC8COhofV1ihuBIAByctTsLT7t/pLbLt69DFqZ7C52PmF77YFU3PybQP/mkZnf+DZsoAZp3WHrsAx2JEYS+5LUz9rjeFkHViiOoQloyyAtyQPzsAsdGCdelzENvuD50g/dNsvMsEAj9DNQ1+F4KNq2pdGCtF7ALPV4x3D8g3TDOBfQMcWnMgvl61ywTpw24Z8zhQpgXl1RXIyksT3uwq0DUhuFH1Liyp1nQ2nb1rqe36nrYs747z19IoQIX9oNK1WDfDwSg9E92V9aO14gnUy+i5wW4pQaZFV9Nl4D8B8agpJ1TSpzg5lIujKYN0W9CxGIEDcyeXgMM3xZ2E1wMSvrGCQSK2Y0UqXE4E1ituIjmPJnqn5CROKIYMCMRle+RBL3+3kWMwJlFDbZh364D/rM4cRy8LgAcus8kYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Los borradores son de bajo impacto directo porque una persona revisa cada uno antes de enviarlo, lo que reduce mucho el riesgo de respuestas erróneas o inapropiadas llegando a los vecinos. Los riesgos que persisten son que el modelo invente normas, plazos o datos, que se filtren datos personales presentes en los reclamos, que se introduzcan sesgos en el tono o en el trato, y que el revisor, por exceso de confianza, apruebe textos sin verificarlos. Estos riesgos son reales pero manejables con capacitación, verificación de datos y registros de auditoría. El daño potencial de un error aislado es limitado, por lo que el nivel global es bajo, aunque no nulo.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 458,
+    "output_tokens_details": {
+      "thinking_tokens": 196
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

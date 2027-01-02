@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CidecLroGTaa39BNQHaF2",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin exportación original, sin hash criptográfico, sin metadatos verificables y sin ningún respaldo adicional tiene valor probatorio sumamente débil. Es fácilmente manipulable mediante edición de imagen. Si la contraparte niega expresamente la existencia de la conversación, el juez debe valorar la prueba conforme a las reglas de la sana crítica: la ausencia de integridad técnica demostrable impide tener por acreditado el contenido. Además, los chatbots no generan registros con firma electrónica que permitan autenticación independiente. La carga probatoria recae sobre quien afirma, y esta prueba sola no supera el estándar mínimo de autenticidad exigible.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 191,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

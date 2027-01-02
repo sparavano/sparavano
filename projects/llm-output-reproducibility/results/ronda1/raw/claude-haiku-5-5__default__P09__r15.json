@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRGVC8ZezKVkVBxe2f",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS2goKEAgkGAI4AUIIdGhpbmtpbmcSDKAnHQR7DZDr3QRSbhoMM5Nmco03ZBW9h00yIjAbvhFAIdZIquwdtxYlL8RbC6lb59Ypx6nNVa7FtixL+mrLNkLO9+SukoW729INtbUq9wl5jrGiOjMyepMJCcOFOGP+1wCeurIPxhcOjxqjcRGkc+TRn0AqHzNSUIVPPeUF9IyWe5CBLYIA7T/Aa52UzZm1RO6q7VgAQpUseF+E0c21iMhe1fZlGX01nv8Sn+DfySExaoqzGwtBFDcx812nHRzx2dC8Sy1XdgNJXnu4u5vhB1GFftqySprvxRTjRF+tMO1YUf1bN6TDrN/Gh3MeoNIl/KIvXaU7gfAa5oosFNTSlM6SSHWs3HtPSwpywCSCM6CBRpWV+/uUKu9OYUfcwbLnNDP2Vl6s+SVeDlygt9R6zscCRFdrLgRTZGYbu4zWztbggm0eAboZsttBf9lxtM0kTvVJRhCH4bP3PHs9j4ee3AkoJtUVkJXzapd03wTIJEWwL/yaBllG8nvTmjkT3CUxWTT23ZZ/jkVb57TW8dSrEiePvyIpI9kNI1iF95scmUKM75uIxtcyP4I/bxfPQ2cTIowNzXdvOJ0Dk0RQIw3jwsDJUZeOHfWlGOnyv9TAz8BaNolw6soxgXHZAJRgeWGiVGKomt4j6BXrEf49EzLk++Y2RXKDWVk1/bcBalHWBGQWJKjLUsbRpSIkCPZv2zKzhaBBDvlm7he+I+EecElwX/3WgDbSI1XB0hTtBv/Ue09f/dn4uznuTmi77e7NlKyG2WcS1S2y/KBRoRoYSGFLytkD0FKvHnkjkUpWB3sZ/3harlcMGltR7gM9NngV12wUhnBvti89BV+ZuT0/ANhKB9SAMfd9x4vmBmFtKej5bB9pwDmv8aKMg5i97f6VSqpv0XOEDHEvCXO1PX7Z+0aWTFgxKBy2xQ5HfMNT4Ma8joy7vGjFKzdD39iYzWel42MBBz3JPhqILu1M5cx1W/oyizjUUCJUO97klXOVjbJ8xB3Q3S+cCRDFl+7tOfzicd1s778k8/CoTIgPMjcMiSBGh+Fxw9GuDx5ObYeaO4dCkSpkQRbhVOc7husYZBpn0si6YTiLs38culpA4oStdKpfTVoRMRSUtWZjcV8/wHZ3mz390Ob0mN8yr95s5idpatkJuM+GK/t5775oeozSQySm3M8Bb3IBrw4Rb8fZGmMnqwELNaIkrNNYiMEP5SQx3pUoTg1/et9XsJ3DTB2ajckm0mVqcblLEB+d3/Z1ZQqz42ageu+A5Lm+W5TxWJsROWvzUloLAj3FNZDamX62jFj6zDUHXLMA3O2xeuVn6Fy7mEP48CADlyali+lmuQQM2x1dXLd5lY9RRxzz4SiqUUxK1BdymmgDM3ebplHF1U1j4cDQ6tKSnOiOJSpfSevX8XeXar6VzGRcpOL8aWOI+X3R5SUSmvmIAwHuYv/Mxq7KzHGDsFmIic9swpqPlq+ke5E1e+J0MlDLvQSpsFtvG11wFa4UP3jOrxC6SGT7ZypH4TO6nTWRbTgb7fcEwi1r2XCAN3xPZ14AxqhdT1rMHGGD52hzK5Q6f3ezK0mDnxvUcKTDlYpbRdZisS/ZdjskNVkcPkRuNOwHg0OIvZ8W16eDAr1RIAlsqsRTp2megqmIzP+/UkZ/2f7sHmXQv1fMeXqGtv8YzbzIMbR5GPZ3ghQij/5/4cCOgqMn5QdrXEiVSVmTDEUjQQsvC9GSfa2r4cwX9x/ZvMF5dNRCpkp8JdK5FzucqsYkLz3AZ+SzOw1Cp87baPeqG0vrMq+5khzWlmdKlaJ3qdP/YRgB"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola la captura no alcanza. Al impugnarse su existencia, quien la presenta debe acreditar su autenticidad e integridad. Una captura es fácil de editar o fabricar, y no muestra la fuente, la fecha, ni que el texto no haya sido alterado. Para sostenerla hacen falta medios adicionales: una pericia informática que analice el dispositivo o la cuenta, un acta notarial de constatación, la exhibición de la conversación desde la cuenta del usuario o un requerimiento a la plataforma para que aporte sus registros. Si la otra parte admite la conversación o existen otros elementos que la corroboren, el resultado podría cambiar. Sin nada de eso, el juez no puede tener por probado lo que dijo el chatbot.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 552,
+    "output_tokens_details": {
+      "thinking_tokens": 274
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

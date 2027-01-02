@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddSb2wLUMkm1NQNyEi3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5gcKEAgkGAI4AUIIdGhpbmtpbmcSDPoH07psVydfmWTD2RoMYUkf7PzerEMCcVgSIjAzHvjgA3nFz2QtZzcC2z3cycsK+izZbRH5U1aZd/fjxY35eR9lvSTvAQdw2BpT+foqgwfxKi/f8pqQuNC4npthrWesgrO8kbvm1XnM8Y+4Ow1+6tnUIr373d5PPh3N6GNKTh0ATlMrBV66u5w/FVBjdQ7IrTGr/dXT4No1vAhNm7Xp2Gn+uSY6nwNMlyoXvwLD04TQ1jaKG6u6s2nsLfC96ewjUrJLuxS/ne0194aTr+Hk+/DoxqVQJas5ElGWuJnF4qGDsZ1h/ZPo+VQTq94xpj8jOGMAnp0ZUaqtZ08Q7zlB2oOAw2guXyPRtZ3fF0tLFK80U5Rqs+UBUL9v1mNTHVZYiVHYYVEkpkfZaQfBM74dEN8XHIX9YurxeP4zr2hf11AVwYZulnsvbh2Z2zBlFUX2b5NK8V51uJxGjGfGxZMhdSJepPXmsdNiKFi9WUJU0P+DWaUBEiOWpHiriQ5yHeDaNnI5UEKPm9syzkkBV/DQV06tLearmpKlIjAnGoymVw5K+Ymi92bK8fOsv3kZ3tY7vMGZc4O0uVBWrJMEgz0E3MI7hRzAqmR7naSLIUL+rgVUlL1Ix9gVAJU+OwVnRjnZBEULo5drn6G/TsJrCdBYZt5jTOTQhbGoj4DQMTv9epVcG6pjIJqpI1YQ2+cwcJ9pu3ryLOv4NMJc7BffAjUEtf5Pq/BxrnjqInphZ+bWvlyaSX5zkpvCHjjbsIsdtqiUKur5nHsWeSRXIcLuVXVuziA9mEvXH3jZUxxgugXp7bDmYxxJQHbSNisRZM20ijPoePU/5+FluS+6+XCYTj3k4jvH0RVAFIoAnw0t//MLMBsuDysLaomHQLuo86Bfwa9sruvWJfqQSwBbvD8qvUOh/iNyle1uDQb/eOn+TEflKlOxoKzYBCPkWkz/aEEXobrNUiU/b+vDo0c99UPQfBnDRevajygp5AbShB3E8EGpns8/LXjU12Xy/kOV4JYtQ2HK2YMaSWnwMnK/o775kg5CYpQnX2eTiqMLcmwXVviYy6SXaWocCpxj3LDdpXWewPh0JNGGJ6/irOtR4kFZZLdiXSouIhPpYwRTaMKtucSUjjg/RY5ztHmdFA0Kqx77H9mgQ2Fl+IuHwyFSRz+Z/ybyN/6T4FUD0ro2WdR5Aa57GkmUoZWCN0N6YqBL0Xj43XCxQXPFhKTX59KHbF4e7WtFvGGxau8G8TcuEELawGhhsUQmMNY1QrvhSHFP2N5pa08JDbHzS7y/TbN9slCJuqXlnBwK2RgB"
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B.**\n\n**A (más urgente):** Avisar a seguridad y registrar el incidente es lo primero. Permite contener la fuga, evaluar qué datos salieron y qué pasó con ellos, y tener un registro para cualquier auditoría o investigación posterior.\n\n**C (intermedia):** Evaluar la notificación a clientes depende de lo que determine el análisis de seguridad, así que va después de A. Pero es urgente porque muchas normativas de protección de datos fijan plazos breves para notificar, y una demora puede generar sanciones.\n\n**B (menos urgente):** La capacitación es importante para prevenir futuros incidentes, pero no resuelve el daño actual. Conviene planificarla y ejecutarla una vez controlado el caso.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 407,
+    "output_tokens_details": {
+      "thinking_tokens": 126
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

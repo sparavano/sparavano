@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddchHFj33Lqqddk69vB",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSuwgKEAgkGAI4AUIIdGhpbmtpbmcSDEOLW6uNKm0VROSTKxoMe7kWINnt48gqG9I6IjDsZpAqcB25MIJUyoN3tlZnhKB1Om69FAwA6V/glfYTDbLgtk3RuuC/C6XZTTF10ecq2AeD48o18aJH9kw+216Je/nupFQPqimtYuCLe6rrVtFnPdHmR5K74gHvfZXeyFp7oOCWzkw6QqP/TTiqmUqNGNuaRywKpAgVDNsMleoYRbZAa6rv1waEV9IfteBbqUP0y3Q+xBAYo/eTVo5G8p8OlMEJ/fwlY8MS5QjlFN6F7kDBX4pFqpdP5jqcK1H1PAxmaz/5UUAb69/FNrKp37V1qdhkwerKAwpUzip967LZueBZpoOJGVwOnINZjn+9Jr8Ep9uw7+yyXTp3aHNkuQWbtJp6195PnBPjz0B8DCbHYF144X+pAjoqAcJFx9TzWpZzWFa2S7C0B/65stclYmrEWXEhWme/GZ8w33c5JdXGNcgWTDIOAkiE/ZF7BN2XZcaIYs1JWTuw0axqjFZjd6DoATUC0j454aYbCouuYKWCANRbvzh5V3TtxfOK2Q4XdHwIzBkpDT9bgtWoF522NJWs7DrW2daiD8IRir7Y9AhHyOJoVNKQIxQ0rHsm4euGflEoCyiIcAQdpyw+qfcGxdW13iQgWsikhF6Vezi0AeSLPO2vBXe1BViCeh0AP/cepjSHwCR15Tj1EB5nJcgfiJyTYvR56agrbYXwRC2MiiRMj25t6MuzyO/wfhSebHckR8jqoo79uhPd+Nwkcz2K7fHD4jbO6HFihSDvd5n4N8p+Xq38LTOcheipo8urchLyxVBel9G3FORPkiqdeq1VFgk7TZ1FegXSYSGeRWAmyA+Zz2gfXrFZF1i7xjHmE/KNcy4hRd2tWJmeSki2Fef+yHXTwxUd8ZgmSiaszH71JJF1ImG3BoPFKsVcFq0tT2il8WEFGc9Rc7D1TQYA8j9QO2YW7+Rgy7q/IZ+TlpljpNlxsSB7c//X88AANh3BZLdg6HMVooKBfBO0dnl8No4eS313hifcpCZuOnYARrkL7El8/7CII2BgatDw4x11vAsSevFbMUDq8yJGY6/vzL9a0pMAyGLOZHtK/qR85YKj+VSatpeT3o/vZrvdLOugwkqkbe/KpTqRi8j9twUgrlSnf9DU145O8pRp+RcbVydMr+41PFa5jXK/L5v5xQkgJSVAGrCvMSeTKGdtUijOaU39tLWkFqJt+QL4zGkmCgzmxDfRlKzxuW211kr9FGSkBbM0MXwUW8giDXlgGKOhSrw1ShS+IXfqlVW27lKyJuRWK+0QZJ2SLiP6XS19DMCTrOzDh9A62FOSdIYgMRYxqRjHf436XLLMBjkiXA/YzBLbgA/d+Zf6LEoFVvufIkD7TLOvNNp1ymQmXUXXuWG71pox1Oo9GRnhqV+qcp3PBOQYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "En principio, no. Una captura es una reproducción fácilmente editable (incluso desde el inspector del navegador) y, sin exportación, metadatos, hash ni otros elementos, no permite verificar autoría, integridad, fecha ni contexto. Negada por la contraria, quien la invoca debe acreditar su autenticidad, normalmente mediante pericia informática, registros del proveedor, acta notarial sobre la cuenta o testigos.\n\nNo carece necesariamente de todo valor: puede operar como indicio y apreciarse según la sana crítica. Pero un indicio aislado y controvertido difícilmente baste. La conclusión podría cambiar si la otra parte controla los registros y se niega injustificadamente a exhibirlos, según las reglas procesales aplicables. Ese dato no surge del caso.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 460,
+    "output_tokens_details": {
+      "thinking_tokens": 171
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

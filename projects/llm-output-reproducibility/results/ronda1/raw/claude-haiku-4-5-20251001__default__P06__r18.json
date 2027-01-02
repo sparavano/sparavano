@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011Ciddvvhu4wAZkZNyER17U",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "**Análisis de Riesgo:**\n\nEste caso presenta riesgo bajo-moderado. Los factores positivos incluyen: revisión humana obligatoria antes de envío, contexto de bajo impacto (redacción administrativa), y decisiones finales no automatizadas.\n\nLos riesgos residuales son: alucinaciones del modelo (datos inventados), sesgos en redacción que pasen desapercibidos, y consistencia en calidad. La revisión humana es clave pero depende de su exhaustividad.\n\nRecomendaciones: establecer checklist de revisión, capacitar revisores sobre sesgos de IA, y auditar muestras periódicamente.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 138,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 174,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

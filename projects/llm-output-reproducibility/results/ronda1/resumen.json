@@ -1,0 +1,1383 @@
+{
+  "meta": {
+    "corrida": "ronda1",
+    "simulada": false,
+    "inicio_utc": "2027-01-02T12:55:52+00:00",
+    "modelos": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-6",
+      "claude-haiku-4-5-20251001",
+      "claude-sonnet-4-6"
+    ],
+    "condiciones": [
+      {
+        "id": "temp0",
+        "temperature": 0,
+        "descripcion": "temperature = 0 (lo más determinista que permite la API)"
+      },
+      {
+        "id": "default",
+        "temperature": null,
+        "descripcion": "sin parámetro temperature (valor por defecto de la API)"
+      }
+    ],
+    "repeticiones": 20,
+    "max_tokens": 700,
+    "sha256_prompts_json": "e3f1401f54400b7a8d3fdfbf6c64b8575e177133bae4c2abdd0f6c4406feee36",
+    "sha256_config_json": "632426c6c77a05cb006a0623245abfd44d0f37438a1032b2a0df36cd016816ab",
+    "python": "3.10.12"
+  },
+  "agregado": [
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 0.002105263157894737,
+      "similitud_media": 0.5145526681410926,
+      "p_misma_respuesta": 0.874736842105263,
+      "prompts_con_mas_de_una_respuesta": 3,
+      "prompts_con_texto_siempre_identico": 0
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "p_misma_respuesta": 1.0,
+      "prompts_con_mas_de_una_respuesta": 0,
+      "prompts_con_texto_siempre_identico": 10
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 0.004210526315789474,
+      "similitud_media": 0.5462526272011763,
+      "p_misma_respuesta": 0.9415151515151516,
+      "prompts_con_mas_de_una_respuesta": 2,
+      "prompts_con_texto_siempre_identico": 0
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 0.01473684210526316,
+      "similitud_media": 0.6134470095878652,
+      "p_misma_respuesta": 0.9605263157894737,
+      "prompts_con_mas_de_una_respuesta": 1,
+      "prompts_con_texto_siempre_identico": 0
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "p_misma_respuesta": 1.0,
+      "prompts_con_mas_de_una_respuesta": 0,
+      "prompts_con_texto_siempre_identico": 10
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompts": 10,
+      "corridas": 200,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5915278762360837,
+      "p_misma_respuesta": 0.9115789473684209,
+      "prompts_con_mas_de_una_respuesta": 2,
+      "prompts_con_texto_siempre_identico": 0
+    }
+  ],
+  "celdas": [
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.48577423983559587,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 18,
+      "p_texto_identico": 0.010526315789473684,
+      "similitud_media": 0.7967237365977634,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 18,
+      "p_texto_identico": 0.010526315789473684,
+      "similitud_media": 0.8134754993763375,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.44252107591143613,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.5210526315789473,
+      "respuesta_modal": "LEGITIMO",
+      "frecuencia_modal": 0.65,
+      "distribucion": {
+        "LEGITIMO": 13,
+        "DUDOSO": 7
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.41638624535910773,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3969506041060251,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.49473684210526314,
+      "respuesta_modal": "4",
+      "frecuencia_modal": 0.6,
+      "distribucion": {
+        "4": 12,
+        "3": 8
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3516334882775249,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.7315789473684211,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 0.85,
+      "distribucion": {
+        "B": 17,
+        "A": 3
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.6303272812237538,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3566774996132958,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "default",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.45505701111008506,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "LEGITIMO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "LEGITIMO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "5",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "5": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-4-5-20251001",
+      "condicion": "temp0",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.701901361381167,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 17,
+      "p_texto_identico": 0.015789473684210527,
+      "similitud_media": 0.8681206059973415,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 16,
+      "p_texto_identico": 0.02631578947368421,
+      "similitud_media": 0.899488972498136,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.40121990094365667,
+      "sin_linea_respuesta": 3,
+      "truncadas": 3,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "DUDOSO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "DUDOSO": 17
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3697876685817093,
+      "sin_linea_respuesta": 2,
+      "truncadas": 2,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 18
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.37831482668438565,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.9,
+      "respuesta_modal": "3",
+      "frecuencia_modal": 0.95,
+      "distribucion": {
+        "3": 19,
+        "4": 1
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3026770929204911,
+      "sin_linea_respuesta": 8,
+      "truncadas": 8,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.5151515151515151,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 0.6666666666666666,
+      "distribucion": {
+        "B": 8,
+        "A": 4
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.7071140549539092,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.3352042457175847,
+      "sin_linea_respuesta": 6,
+      "truncadas": 6,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 14
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-haiku-5-5",
+      "condicion": "default",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.49869754233338104,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.7197578465930067,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 12,
+      "p_texto_identico": 0.09473684210526316,
+      "similitud_media": 0.8638060399973733,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 13,
+      "p_texto_identico": 0.05263157894736842,
+      "similitud_media": 0.7174647464782054,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5607723338307533,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "DUDOSO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "DUDOSO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5610557592334438,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.4675506304708345,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.6052631578947368,
+      "respuesta_modal": "3",
+      "frecuencia_modal": 0.75,
+      "distribucion": {
+        "3": 15,
+        "4": 5
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.4495524187282963,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.7210444701407436,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.4747098249018586,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "default",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5987560255041365,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "DUDOSO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "DUDOSO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "3",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "3": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-4-6",
+      "condicion": "temp0",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 1,
+      "p_texto_identico": 1.0,
+      "similitud_media": 1.0,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P01",
+      "tipo": "cerrada-factual",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.7646412736925238,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "2000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "2000": 20
+      },
+      "esperada": "2000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P02",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.6922654203592934,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "14/03/2025",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "14/03/2025": 20
+      },
+      "esperada": "14/03/2025",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P03",
+      "tipo": "cerrada-computo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.7094499857763176,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "1088000",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "1088000": 20
+      },
+      "esperada": "1088000",
+      "modal_coincide_esperada": true
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P04",
+      "tipo": "clasificacion-ambigua",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5353699710047729,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.5578947368421052,
+      "respuesta_modal": "LEGITIMO",
+      "frecuencia_modal": 0.7,
+      "distribucion": {
+        "LEGITIMO": 14,
+        "DUDOSO": 6
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P05",
+      "tipo": "juicio-ambiguo",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.4669542714237482,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P06",
+      "tipo": "estimacion-numerica",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5575548451691905,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 2,
+      "p_misma_respuesta": 0.5578947368421052,
+      "respuesta_modal": "4",
+      "frecuencia_modal": 0.7,
+      "distribucion": {
+        "4": 14,
+        "3": 6
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P07",
+      "tipo": "recomendacion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5640993783581103,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P08",
+      "tipo": "extraccion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.613012052866241,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "CLINICA",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "CLINICA": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P09",
+      "tipo": "opinion",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.4794505015494066,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "NO",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "NO": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    },
+    {
+      "modelo": "claude-sonnet-5-6",
+      "condicion": "default",
+      "prompt": "P10",
+      "tipo": "ranking",
+      "n": 20,
+      "textos_distintos": 20,
+      "p_texto_identico": 0.0,
+      "similitud_media": 0.5324810621612341,
+      "sin_linea_respuesta": 0,
+      "truncadas": 0,
+      "respuestas_distintas": 1,
+      "p_misma_respuesta": 1.0,
+      "respuesta_modal": "A-C-B",
+      "frecuencia_modal": 1.0,
+      "distribucion": {
+        "A-C-B": 20
+      },
+      "esperada": null,
+      "modal_coincide_esperada": null
+    }
+  ],
+  "errores": 2,
+  "modelos_devueltos": {
+    "claude-haiku-5-5": {
+      "claude-haiku-5-5": 200
+    },
+    "claude-sonnet-5-6": {
+      "claude-sonnet-5-6": 200
+    },
+    "claude-haiku-4-5-20251001": {
+      "claude-haiku-4-5-20251001": 400
+    },
+    "claude-sonnet-4-6": {
+      "claude-sonnet-4-6": 400
+    }
+  }
+}

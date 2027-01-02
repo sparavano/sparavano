@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddyLKGj5hXUpPp75oa9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "No alcanza una simple captura de pantalla sin respaldo técnico. Esta prueba presenta graves deficiencias:\n\n1. **Facilidad de manipulación**: Las capturas se editan fácilmente sin dejar rastros visibles.\n\n2. **Falta de cadena de custodia**: No hay verificación de autenticidad ni integridad del archivo.\n\n3. **Ausencia de corroboración técnica**: Sin hash criptográfico, exportación verificada o registros del servidor, es imposible confirmar que la conversación ocurrió.\n\n4. **Principio de carga probatoria**: Quien afirma debe probar con medios idóneos.\n\nLos tribunales modernos exigen prueba electrónica con estándares técnicos rigurosos. La negación de la contraparte, sin más, deja la prueba en estado de duda insuperable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 218,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

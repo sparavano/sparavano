@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidetKj2k2ULuNHnP8Awc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **(A) la política interna de uso**.\n\nEs la opción más barata y la que cubre más riesgos a la vez: qué datos de clientes pueden ingresar a una herramienta, qué versiones están permitidas, y que toda cita o argumento generado por IA debe verificarse antes de presentarse ante un tribunal. Sin ella, el equipo decide solo, y el riesgo más probable es que alguien pegue información confidencial en una herramienta gratuita que sí usa los datos para entrenar.\n\nLa contratación empresarial (B) es valiosa, pero no evita errores como citas inventadas, y sin reglas claras puede usarse igual de mal. La capacitación (C) de dos horas enseña a usar la herramienta, pero sin criterios institucionales queda incompleta. Además, la política define qué versión contratar y qué debe enseñarse en la capacitación, así que conviene escribirla primero.\n\nRESPUESTA: A"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 822,
+    "output_tokens_details": {
+      "thinking_tokens": 499
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddNSj1gNLVWzMTuRgzf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizaría **B**. El riesgo más grave para un estudio jurídico es la confidencialidad. Si los abogados pegan expedientes o datos de clientes en herramientas de consumo, podría comprometerse el secreto profesional. Una versión empresarial que no entrena con esos datos reduce el riesgo de inmediato y para"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 586
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

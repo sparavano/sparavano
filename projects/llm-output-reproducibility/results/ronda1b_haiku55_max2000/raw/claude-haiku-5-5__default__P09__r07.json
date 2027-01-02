@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevL3RwLYA7Spw8PCtV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola no alcanza. Una captura de pantalla es fácilmente editable y no acredita su origen, su fecha ni que el contenido provenga efectivamente del sistema del chatbot. Ante la negativa de la contraparte, quien la presenta debe probar su autenticidad mediante una pericia informática sobre el dispositivo o la cuenta, un acta notarial de constatación, un requerimiento de exhibición a la plataforma o al proveedor del servicio, o testigos que hayan presenciado la conversación. Sin esos respaldos, el juez podría valorarla, en el mejor de los casos, como un indicio débil, insuficiente para tener por probado lo que dijo el chatbot. La falta de hash o de exportación no la invalida automáticamente, pero reduce mucho su fuerza probatoria.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 913,
+    "output_tokens_details": {
+      "thinking_tokens": 620
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

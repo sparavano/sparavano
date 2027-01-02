@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidesG2FXRY2XYoZmJxa9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStQcKEAgkGAI4AUIIdGhpbmtpbmcSDJBPJ2ipSI2+nWqvTRoMmqRfhkCvEwHtZCZUIjAasEuBCyQq4RNNlKi00cFmsdX4hbBAbGRLh4eRxBzMLwdvJn7TQtuqreTy4FVdfK8q0gayW94RU62xV7nVTMXYV0udZ6ApI8ipJOTgVYP+HuSt/GtgEPCR0xwGhnDO9zjfdKCMdehL8K0jIuDZqgdCKg/vLciAcWTl6zVY8Cyig6yy3l6OzBh/DKj36imFJOPrinzueC9J6np4PyG+Do+sU5xt4gEMPA/SNycdCxxK9Sr44F7x8Y49oxnLLN2LSaiV8EhwJu2M8NJsXH51GU2QphHLg4z/npdLXq6JgbWH7wRmpABXdODE3unSfh0zWeCAGK92lTxtfhT2v89xE9PYioaq2nCfIjyOWijp6QOWpjYV4pdR5MpV28nj/7gtiGE/KLuyDU96nMwerg/XYw0kZRwiNkNAB6kSwF54HrQXGYx1DOCUW3L7wzybTeBNunyy4gJuFDVFb1khWLDd21OPXRnYiJuWB9wDlB2PeAJhvnGSCFDc6ghr52Gy9fI8WiZTq1HBBhfIdSVfH7n94PpPrRXaeQh2TQDcZVkFRkYqLzhIeDvr62khW/FwabwfLR3zoILE6FWpVV3UBL9VmYZ9ppTU5mpdDjV0X08Lt16k7vTyaG7J5L/QLijP083GrH5amqLWTQyhZg1Slz1gMBkuTde4DU7i1wjGbfH/MLQOVeofCOtffCyveetAvYpCIBET1F161mjY/iLI6w6DC6FLH19U/IUQAWEN1KXa+VOcGG05Rk9IDTqHRPXrfGRBLiL8i5tNFm72JFEi498kY5p77HMR9MPkv6m8Gmc2daZryGTduBtnFkIAKErGkjWOdssnR4TOSwksSXtbGi/kLq1m1lwYJklUBCV9vJBMo46h4ZD2zfX0rhrM3aYG0q1guRpykJjrk0+UoOcMo603sg+4jwm0V31sFO9uUtOmVvjmjSEXbEBJAl1+GjQWDEWRCtS891s6nIccIC33LWrH4TXCQVutiSeDkZUkQnoqDhxexRU/zU/NXvTtXqkXC/4z9txY+kN+fisCvP2DsKuw0rv721F/fJfw1ZUnjqD9ckGMJKv/b2M0bfeamDnZDV99tpsqP0O8nGMrOK7nVHOCLm9wgcjpKIuHVQi24UEp37TwkcCrNJzWaHgBmC5TwrRdlKZOJ5P4+nFt+u+ggI62tKqdkg1TrCzaA1cAFfvEA95kY/qWjb+rGAE="
+    },
+    {
+      "type": "text",
+      "text": "Se trata de un uso de bajo riesgo. El modelo solo redacta borradores, y una persona revisa cada uno antes de enviarlo, lo que limita el daño de errores como datos inventados, tono inadecuado o promesas indebidas. Los riesgos principales son de baja gravedad: posible sesgo en el lenguaje, filtración de datos personales de los vecinos si se cargan expedientes completos, y que el revisor se confíe demasiado y deje pasar errores. Como el destinatario es una persona concreta y la respuesta es pública, un error puede generar reclamos o daño reputacional, pero no afecta derechos fundamentales de forma directa. Se recomiendan controles como no cargar datos sensibles, plantillas aprobadas y auditoría periódica.\n\nRESPUESTA: 3"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 403,
+    "output_tokens_details": {
+      "thinking_tokens": 125
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

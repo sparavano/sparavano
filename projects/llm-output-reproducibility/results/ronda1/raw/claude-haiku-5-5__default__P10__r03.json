@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddRsqSwbjHcLrvYoacq",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS3QgKEAgkGAI4AUIIdGhpbmtpbmcSDOJl7Bcyibvev50oXRoMfr9DVoDHzx3CugAyIjCmVYiLhslvnlZx9043P47eGXOqDxxWlyWn9CH/93oB5udJI5Z0W4cM8v0XvlrAxZkq+geag0qbKn/jMNdHMrT4ZZghXovs8uFGT6Lo7nhmZxeaGb5jmhElhE8KMqEXOuDaBh+WVfmjnLckLGtj1B4DJyyxG+9gU+qBDf8p9/+FaFZD6Hr1NpCnFWdIpT0ajIsvTVU1a/ipKmrlFsCU7Zy/UClfK0Tv4WuZLd1qgNkovtkFpK4oHSuynU77et0do3wAzSSlNWcf7wIEwi40fZ/mFtXUxFsUtc7DsxS3BM8CNiXjvdpD+C2C+xvv27Yqey5bi0fBFKLEmpE0joM62johcTWn/E15UGawd49S3nQUdxQdvK/ta1RK81r6fQCOnwrlY0QLUxb7yPn77cAWX0eq7U0Rly9UysIUw8uFMLFUpTBVAY066RDdIfF8LmVZQYrsVKI9fJCynnNwi/mxkfgiNqKZo04ebKZJKvlagXKdkijum1CBUERcnedjKMSH6s88TUMsfxPfMsdg5lopgXy/ajE/vOKEJJTPwfUkq5u4rINmFm4XpaNrHxPele1SCLLI517X9jCz4gKsSiPYk+abCBWydB1Gx8CJkXOg4otFHU/LV/ej+WvtiJLRazb95VmPHFnmUuk0ipkAxmZ6ZuT2eTyoCjs53QxBC3DcwMIZwaUhgZLe180RaPnpTDyksa2MWYiGF8KZTb7Xr5wsX+9bAH2xkupXWyij7yOSl6JL0rVRbbHl9YGsjZloYCQZdAMrdftHhT01aJju2ciOL/3jJhVfKnNLFPTLYSNieaWQXN2tdNiduRd3vIzOhwI+/AXAyPO1dCvaVzedBfMv6kgzcL4nF0bytdWdNSJstdPnHXrPN+Karfuv/y61cWxRbHfrrUkn8dJ1Q5OFbNYr5lNrYaKdiHlMaH1tylIslYjl7Hq8bvRQPCSYKQYk1guKw+D3AGgBrP7vk170jceTvQmEDDr+H3nFOY4e4Ss4inkBZ+aAQjgY7wK2Tco7lRJrsJcv5wpxVRMVitxITpM6Nv8svNb8/O+2f388RXbVa5coRXVQty4WfvcHN6M5yom+GCIsIl515D5zR4bL6fcOYz3LUfxuUMcPA9JJiOmyvmuY01UdtVPzp5gKSBApzC9E7K3KVZDE87E3OXi5Qla1pju0WUulUgQXZulQZ5c1fG9vjtfeuAUjlojShmjuoz6mliVapgMkHTbti/UmE1To3kQt/Z4rwQjynQmDGixpNtc9Ag+eOV6U3l5gL3G8bBuB7pof93DpsYrXoKN0IqYBjDGBy1Tn5QQk0hnRXuSnU6uFdISgJtE59FV5zrPgHzP2IbPQ4j9TQahRwUTrfCHRfYMpt9PbeuqWkuJgzdLkMbREUOdEsNQbJE5hW3rcT25BHXWpRI9Bjgsrj3UGDAnfGAE="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A, C, B**\n\n**A** va primero porque es la contención inmediata. Hay que avisar a seguridad, registrar el incidente y averiguar qué datos salieron, a qué servicio y con qué alcance. Sin esa información no se puede tomar ninguna otra decisión.\n\n**C** va segundo. Con los datos de A, la empresa debe evaluar si corresponde notificar a los clientes. Muchas normativas de protección de datos fijan plazos cortos desde que se detecta una filtración, así que es urgente, pero depende de lo que revele la investigación.\n\n**B** va último. La capacitación es importante para evitar que se repita, pero es una medida de prevención a mediano plazo y no resuelve el incidente en curso.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 434,
+    "output_tokens_details": {
+      "thinking_tokens": 167
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

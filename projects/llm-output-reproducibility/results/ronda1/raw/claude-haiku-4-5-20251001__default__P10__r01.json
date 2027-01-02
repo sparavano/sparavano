@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddyYgfESAybGYoQDz6e",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "# Orden de urgencia ante filtración de datos\n\n**A (más urgente):** Detener la propagación inmediata. El equipo de seguridad debe aislar la brecha, documentar qué datos se expusieron, cuándo y a quién. Este registro es crítico para contención y compliance legal.\n\n**C (segunda):** Evaluar obligaciones legales de notificación. Muchas jurisdicciones exigen avisar a clientes dentro de plazos específicos. Delaying esto puede generar sanciones regulatorias adicionales.\n\n**B (menos urgente):** Aunque la capacitación es importante, no es inmediata. Primero se controla la crisis y se cumple con obligaciones legales. Luego se implementan medidas preventivas.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 159,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 198,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

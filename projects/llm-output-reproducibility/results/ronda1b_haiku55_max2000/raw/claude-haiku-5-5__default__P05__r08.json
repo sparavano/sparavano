@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideqvC7x8dm4tiu3HNbQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSgwkKEAgkGAI4AUIIdGhpbmtpbmcSDIwY7FT4r4APrwJw8hoM7/PwWpyVvmlKYGv2IjBGAjeXKhTxWzZgh9S0pezk50Xbh89lm+1bkUeT0VUMhLjT5bN90VDuggQLYya8QrkqoAjbmmcqlpJHDreE1a2B4KMsMQjLcKQqxNjHd5B/8VcirvBpfyH+ANginNf6NNgjAsyaOi3s36PPH0w14aOL8FbEmhMPmjchkmOgG6wwUeA29JvJ8l4o1Ci5/IdSZvVJdwaSAzYAwSvcv4d+xbaNf7CC/+ECBYTuXjvOdWSIAED99Chr6+4vU8M0t07tK985E98u3fddR6c2tk16M0CyIADwdvw7sgm/R6Ow8hEBEw4yQV75WNcAyNoS551aAovL3Pku/Xm5OFww50D8Ad/J1GrsGbMmtQDb/LccE/mb0fc6Jar8FBzlivhicnJOZ9qEKWLLfDilU5YtEyijK1ddfvNo/QlZoJjoj+di1QU0Kt+SNTyvqrqQmRqlToCciOtEc0VhgLci5aRP+UtvBMVB9FIzbbz2/FUKUTYvlGbo21A4jiQPv3NFJZyTeNswk91KOfwW5Ib4gQmlox351e6iTqeuAgnvn0IicQY5pG2QZmt1uEE7axAUlP3rx5sxc18y0XsBanL2MQHRc3fPX99tXmB4oAPNXWBAaYJzgUyoI3qRbodeXyL3rZfxAkhQ9Id/TYDvlXWK4yVpGgTuHT9oHZmlT55h0TzV1RqFGVOsUDx7SxnSTRsRFFhrKGrDbpB5ecA9S5XKXBEnva50xblZfhlS9clvWPtvK0BJYJQ7YA9udeAWAhfltoLX3sCSMPiTm+XUK1prbYSsY6rJ1cQVQLPQHiJV9IqjRPI7+gWk3wb3NLkKnCCSAt2EArqa2pjONRUT3TqtSuXdtdgLE9pTDmRnoKc6lNEKI5Ffk6r+iDp6gZWhqvpxTXY5rnfCVutraZuM4qNmt9MR2bQ93NJC3pb+BTpGaRCD5r8faq9kokzSDFJ0eAbiLWgD9iRT+szSS7JiyqaB2LjqVWFUhslbVpfxge9OauQ79LARsBeVrDXaGswaxk/Qo7T25jsgWb4DAABexqGHMxB9ApWBwovyOfHPkDUMLO6B7tvhv82H05mOgPRlVnh+sokRZZxHklWRS90mmfvWg0rn9ekNcot8Zh6qxDrnD9q3jxNA+XTReOx/fWn/uiggT+6prWbCrjLR7lwpuq4ncAtHIykvGqrCqy57Dad3WprsSP9ZdfyIsmYp32Kwv4MWCvUnmRKRUYkuV5qFsE43JbZ+7eWDFQOXC+s40Az6XAqaHb7aeNa+fLKFhhtzuGKoodydrkmiUaCWAeRqDV9bABtobQIzE0JjBLhTMtideSXTHQvf6XeHa+4D8WeziOYXSfvzcAZ7Nzpj9/Ss5RWWXCCpg3nbYgdK8O5Y1HhtI6paybMgX97iI2f4bn7MEZNUqDSS9iS58u3ycLHZMqySzVCUayIm9lwLvr/BhMsbaNs6WDxGkf/ORzmD2qFDXO+ojXUGj0/jEcW+aNYYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "La casilla ya tildada no constituye consentimiento válido. El consentimiento debe ser una manifestación libre, específica, informada e inequívoca, mediante un acto afirmativo del usuario. Una casilla preseleccionada no cumple ese requisito, como declaró el TJUE en el caso Planet49 (C-673/17). Además, el consentimiento está agrupado: mezcla la mejora del servicio con novedades y, en el caso, con publicidad de terceros, sin distinguir finalidades. Tampoco hay especificidad respecto de a quién se cede la información. Dado que la app maneja datos de salud, que son una categoría especial, la exigencia es aún mayor. En Argentina, la Ley 25.326 exige un consentimiento libre, expreso e informado, que aquí tampoco se cumple.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 488,
+    "output_tokens_details": {
+      "thinking_tokens": 197
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

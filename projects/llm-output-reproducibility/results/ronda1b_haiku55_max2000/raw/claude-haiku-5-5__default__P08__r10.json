@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CideudtTQ3kfEWYjyxTox",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5gYKEAgkGAI4AUIIdGhpbmtpbmcSDJk2fcTBQIDRZpqlZhoM5QlYiWV7B6GC7/46IjAxDTzIwzrith3VTgxqolU3NXkNMRxawI7+STfKntvMIUX5o3XcO6DewlTBWI70C2oqgwbh5QlOT6aTegmsQPne0drKjIuyBTNnjFg0AXh+RWxQykRRgzHrvOkjnb/JsZQwXetLhHguRTc9rN13JtSE5LBe8XFpduQiBQnmIYlYpOQESAGnJxU3BcbNpXjIOhHqoQu2YOqPRccNw6tQlseCBvrsTtKYsoUsojwghRajWkvzU29aw4jjOAUXbQT5DQfQFvK59Up8KumlH6OaNxVDWKbRccqPp2QL4k7Us55cWNwQkmr4y5auW/BpV1EcttbGR/1zDJC+2WoffhqTRXAS35kGELoWM+rWBlefywjgiTeM4xKerPrif6fLjejJlzxad5dRM+j9GKQ4sMJGaeTR+jzXh0kwbGfSV+hG7DnthVxd5bQNa+d/5s+wLcGjqNGnwUsdo6OtultEE667qQR5DHzZmtIuL0KQl1RjqJv80/eYnLMPVczO1btGn9+zMX3Jx745VZBZF1OXyIyUoNaqxddftNHAyDJsXtLwZNLWFhEK+GYrkSBhL3VEBqjLLKDCjyAGQ4wFL9E34NjOds/ZGEqP8KhWrCwEwIRjHq0YZfIWiU+lIauMwcqVaEA4crw6xFNNAJ/zv8At0I/8gRe3nWylkm7resnCMtrQF7fW528+JusQD4eYs8UYfsHQkZZW1H0xSu0ENqN5MN4feOu+HDHhVoMWLrw9KCLz4nCye3ZDQT2YokUA9ihsp0fAHOL0SAzRnEKzi3OR5eKJUR520JoYYDetoARNQnfTV4Mu8kQwx3LsFQoV1Oyb4GzwM1Rg0TMNF3m3d2B2z2XS1l+1v35vWjQ5Pnxxqvh+C8NgHxnz0GLQtTbbD1RqhITdAkjz587WGbjw62rdeVSeDyhnWT+xU1NAOaJtybCZXN6RJm9RuCtDtvwUHDujJ9a+deMagHG6zhS9J3w4lnOz3HtAfm09ZZwrHFDTwa2ex4N8qk2XGpQrIttJYE+7OOqQ2jjM6bKM/GwPun8K5sueY6PSdXjuI2d1pa6whVOsBi97Q0XNhXkscc6aXseOe2uN0QEDTCe+DZkYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "El texto dice que el proveedor aloja el sistema y responde por su disponibilidad, y que el integrador lo instaló y se retiró. Sobre la finalidad, señala que la clínica define qué datos se cargan y con qué finalidad, y que también decide quién accede. Por lo tanto, quien determina la finalidad del tratamiento es la clínica.\n\nRESPUESTA: CLINICA"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 232,
+    "output_tokens_details": {
+      "thinking_tokens": 95
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

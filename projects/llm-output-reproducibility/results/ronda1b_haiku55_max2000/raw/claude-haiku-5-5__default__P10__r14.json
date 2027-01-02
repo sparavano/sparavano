@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cidex7ecCtBYnJwMFjEHj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDNdTX4hVOND6zlT7zxoMozvKA0Ur9zvrL0saIjDYbYNWQ5aDlfsv/X1yBv5XcUEHzF7KhqwvbS0kF9HrR+lqiVMmMif+P3kPBBkYHL4qqQdbEBpUOc5zeyWBM01lt1Dq6+wesXcH9xconaBBtxDfgwjlfKOamaSfLTEDgQFvVRqbYKKYp9SxMGFVO/XRQR5evqFxaj53D/ilgSB3wgBESGRhroKAo8gKxiBgaDVc22HWzD0IcbF4dwOpCwMs7Y1kOS8+oJUdmFIJi+0AOs0WvfjYhw9e5+R/2JAgVr7M+r0GmgyRNPI5aiNT9MxLtd84CbKvMnhYDk4usCMNHValmFao4Uuwn7fIaa0RmXzw+JQ7eh0HSXFhSx5HK7E2AK5KFXiMKGuAx99Uh68LmEODjGz0kOAqoKo/CLnSD6SW0MYaJtLvrbcrHUM4IVshS1o4crUkR1FopWJfdh80srM1Ty4V3HoxGuoEusCVIxFmEF5bNnI3AQj9u+jB54TapSkThWVTgZbLh5mSmTgm8yWkyI7BDpU+9CL72zGW5GllJH8ybNeFPIn0p+rUgMCYRD6Vgq76LA34Vau1toaYTk3yUf8wrsDdWh74xseyiS6jPgJechJj3Gd04vaF/2Uve6Wf3Cl06XuXAY+Et1RlrmvbelYd/UotALzdrodYYpTQWOA/H5XKK2SAv+vjZWj24Ov5YCiROk2JBeM+b6k3T6q2w71jnXey9Neved3FDervV5JTAeU52CAxcyMoGCBZWW6fToW3byKL04KaAQr1twpF0mn8UUV36Gqq7PXenaUsQ1OTV5DVCM9RJMwIcy9YqfgtVGF8R4mHccRDMUg4xC5D5p94i7BEaY06u09DoChKdCpMUkZQUle3ZdOhD90o8ymKVndoIAg1Smw+IkXflgz5V1QtDijwJj5UyN8BlF/wyTBA3jIVbSikMDlsTetYx/0pWuByvcIS9XW4K9Zz04Rx38OW7ufPHVScXzBWzpARA8VURKEhlI15IVkFhfTKweLSwhJsVQtaHdF2ILri5JCkafDaA2glBfjC2joYqx+yBmgoRylFn50kd0cCCqsi5xlJGIAEWUbkJEURtM94eHHLxQtdkFBBDb7tQ7SJ5/H95t3MEpbJx/EQK7G0ZXbF1QXoNhcSa9AVkzGYJP5utqE09hnDsDQ/T2d0X80etCmmZ3oWg0FkXzCfI/enUtQofb/CZ8EKxSUBrpoI9gNk6G4dLdBVL3T92BUT9Rd9oFgIdBiuLhdpe+gBfF3FHubMhr3/OLqJ59vPGfdlW8W3CJQBcd3gFkmNN0LnASrNE5vETrIiq4zBK51SSIGbx8zlfs6sUeK8gmywd9orGAE="
+    },
+    {
+      "type": "text",
+      "text": "La primera medida es **A**: el incidente debe reportarse de inmediato a seguridad para contener la filtración, por ejemplo revocando accesos o bloqueando el uso de la herramienta, y para dejar constancia formal de lo ocurrido.\n\nLa segunda es **C**: una vez contenido el incidente, hay que evaluar si los datos expuestos obligan a notificar a los clientes o a la autoridad de protección de datos, y en muchas jurisdicciones esos plazos corren desde que la empresa toma conocimiento. Esa evaluación necesita la información que aporta el reporte de seguridad.\n\nLa tercera es **B**: la capacitación es importante para prevenir casos futuros, pero no responde a la urgencia del incidente actual. Puede planificarse después de controlar el daño y cumplir las obligaciones legales.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 456,
+    "output_tokens_details": {
+      "thinking_tokens": 157
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

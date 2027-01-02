@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddJhh4X8Z9VVYH4AV4M",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSggYKEAgkGAI4AUIIdGhpbmtpbmcSDPmmaec1/eWb11pjsxoMrxzSbUOrxwOSV/XEIjD58CBTevJ33IXlpfsmFYEfJWf1pF/XXOoAfH+7bWVGGTfoPrc3i+5utD2Ua8IDTDcqnwVik05wwh43/FvXQu3oCIXbGTsfWwdqTjPAuMQV7fjwQYvh2osp3LcOK6uUCZYsQ/M/RFEjhf9FLqMmTMCa5n5El77pACsR6Y9DtYFPWU7KOtGodWoAJQAgz2lWVM/9G56UHvKmdeXpiKRu9Hy1JdtNI4u6PaBwdU7KaoXpRRTUzrtRyBzVC5YvSMkL/B1bscpCpzpkUw4athVkbh5Mod7Dbryn+5oF1s0BL12mFGVQAxUbLzUXE6WmidkyoQQkI1AvPq56IBposJJnJpmk14UKUUpOit8Wj6DIsrrpU3gzSCDBH03M4U4j/AmpEJBV/kH8/cMoZMAXwNBoKM7mgBjBCfe1qNo/5syA17rbVxMF21LgYOWskSLZKXU2u1JywUJ+DZ7ZliOc9YL2TLtAfvMy3JERhnjIdzJ+c7rrPgGkg/gY6mB01JbSiRd10HyvNjkt/sgvgnap6Vh2UjeiZIQyebyJTTY2UfLbXn1kroB1DtaDWoQF+0WlYyspMnAfTgLO0tO9XGoLW99CvAFRcF2N+qiIjB7FqC7c1dFrHIvDygnrFG46DxzNnF12PaXEMVXdwEi6swcUShYvnmydfSNNM+3EhuVcs5KrbnVOwIJ0brZbZjNxuyVOtVlgAmz/za5uXJSY0i67i9O7sjudh58VddXVutuB0XSKIKjeGGACnyxPsl/WAMDSQ9WZMJ/9AAfgqGoTwwPXXpG/hrhzC3nYy9ShV44fuAp9xIEanU3GGo0sPsVMj6JNoWE+WRGRLm0RZIxfXSB96UeRqwZtUbJaQr4rdCh6/rTBCNq+0UrWRXNYMrnx8aBRZBv2vbHbZUdaxV3JYJx6SyErquIgzC7lw6af1typDXYIQ8ZomOeWDKcYZYmV3fgnq06/jwKEWRgB"
+    },
+    {
+      "type": "text",
+      "text": "El interés simple se calcula como I = C × i × t.\n\n- Capital: $850.000\n- Tasa mensual: 4% = 0,04\n- Plazo: 7 meses\n\nInterés: 850.000 × 0,04 × 7 = 850.000 × 0,28 = $238.000\n\nMonto total: 850.000 + 238.000 = $1.088.000\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 210,
+    "output_tokens_details": {
+      "thinking_tokens": 76
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

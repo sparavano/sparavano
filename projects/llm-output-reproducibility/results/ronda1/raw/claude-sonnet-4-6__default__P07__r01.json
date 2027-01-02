@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideWBbGYe9zsRzaAzEXF",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Priorizo **(B)** contratar la versión empresarial.\n\n**Razón central:** Un estudio jurídico maneja información confidencial de clientes. Si los abogados usan herramientas que entrenan con sus datos, hay un riesgo legal y ético inmediato: posible violación del secreto profesional. Ese riesgo existe *desde el primer uso*, no desde el primer error de capacitación.\n\nLa política interna (A) es necesaria, pero sin la infraestructura segura es solo papel. La capacitación (C) es valiosa, pero enseñar a usar mal una herramienta insegura empeora el problema.\n\nPrimero asegurá el entorno, luego normás y después formás. El orden importa.\n\nRESPUESTA: B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 152,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 197,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

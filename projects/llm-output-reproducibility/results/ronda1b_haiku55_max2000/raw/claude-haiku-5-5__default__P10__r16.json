@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Cidex8xzMQs1kKA9R7Xsr",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlQgKEAgkGAI4AUIIdGhpbmtpbmcSDAx8lPgKuhpTsj0GoRoMdlHr/8TFTrpgwYQCIjCDgIdoD8VoSQXuo9CJOUkelUAViI+0R9qYE51vm7OTbdlABivaaEo5Hdq3lrZeUQcqsgdMMKX5elGOI4WBq3v0p/GT9xivLBA92XiqGDOMslUmqA1lzKMZsWXPCkYQh9R+fz4VSMk/F1GNZRBSQmWJo6FD19frSnhUgcPd6dHWSzC2mp6aT0+fdv+Xs5StkY0AqVaoMJu8JNMreannIAqJ3Y6uBjZHu9xQ0+qQh2PkxiRcYV3FhbvlioGu7yy7mKzC+6Ll4hv45iuI0JIeifflqAMA4BlKxTMcmTpV/CPQSZc41d99LkFahAekH+ab1b1XgIPXda0cu0eRISERQPDU8/Hcw31sGgUpDK8B4OiCkb/lKiaatQWAOAL9C3ID/BVklqidk2aYOdRwpTVp8pF3CZNuJ3iqhrts9sBTLi6isVJY0cRiZCcl3szQ7Xhx5kVodRcmPrKwY3yQlU2jprU3Lc2HdlLu7FR/5koEg7YpxDKhi9dhtzantCnh79AvKZjpHyWmE+kggaCXZZt6lB/2JSpialjaE/Znwg8pVsEVqnWL+eJ46smjQ/IvhlzbE3s8DIcMZ1YV4IKmDrNZ5dX+IoQ4Ux7Ckb3b/C7RBmprNt5TS9gGsVcesKlkxHiieQXSAxzCWsNmlxXK4Dav92DS+JVTONfW1J+GPkmlHav9FQCd+7oAGojrVX+wHwN2QMkaDPGR11Z0ux5yVnAxIK36y2Ii2PVJc9qImMb4A9RxQKda+LScxCoRSEfEkhNupzPkjdlvbgIFWx6khgJL29o7Ko98WeUQpXHUIciNSW9kmMcsZ9XZMylp5DoMYvSDtwc/hv+GtdZVGUfIz6E2saC6XF2stWZRu/cLHle4y7Cbdf559S36WbCWppAvH5itaVRulco+HApC3FsNJ0RZPwEhFXG8TRQOFWC5PbJiPpziSP5ncuYQdQbqeTiXYnKFFxDh4dvYphTKKcv+b0+ZmLjypOcOEL38MrK3EO6P988U7G7dnFU4ESXkEU7D5ohtPbhm0SEWHs1c1P75W4ZtXDA9OedGPwwjn045gxSHifx9FpUVtkZZrCoDaJY5/H7cXzEe+7NtMXvb4srGz/enW/f+HrD/iVpBCP52YKyfy9wUmXaHO19/c8U1GoagO5/qgNLGCNd9d22PYi6Los6tFfqpWZXELePRUQ2mVkVDvuo9zkU4XckDghsgLaOPBw3yJeF7ne9L/7rzlV9V63I8wWGLdSq/W2kwNdC+qfsGbc904b+8vtA2A62Gp9nzjK7TlIGoWyqbf4B7Je70U4Lnhwc+OSC1z8B8QwLD8hur1J3T8uzSzaHbGAE="
+    },
+    {
+      "type": "text",
+      "text": "La medida más urgente es **A**. Hay que contener el incidente de inmediato: avisar a seguridad, registrar lo ocurrido y determinar qué datos salieron y a qué plataforma.\n\n**C** viene después. Para decidir si corresponde notificar a los clientes, primero hace falta conocer el alcance real del incidente, y eso depende de la investigación que inicia A. Igualmente, la evaluación debe hacerse pronto, porque muchas normativas de protección de datos fijan plazos de notificación.\n\n**B** es la menos urgente. La capacitación es necesaria para prevenir incidentes futuros, pero no responde al problema presente.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 381,
+    "output_tokens_details": {
+      "thinking_tokens": 144
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

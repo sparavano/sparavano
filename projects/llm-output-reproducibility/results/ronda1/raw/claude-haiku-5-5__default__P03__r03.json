@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddJMNRzsFnRvXg3cLuD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDMl7UqLICOllrTJfIhoM7500jcWRHufzIEvMIjDnZz2c2Hp2uxVw87P/PY4frRsmm9EzCd746XJSzV0OB2Md5irisiiYleAJ+h1toMAqswVZ1RiZjwrvv2h916T49Hf2UeJSXvkFZX1vgGdb+V356oNgCyDAJ1A/SJQjz/Y3o01LY7NG1SEamcJG3Yzsuva/CQFYjdtnYRq4pTxRMrAT/RRJkhDGJGQuEcDC93z7tdVC3RQN1xfYFiISNsdTaL2Lm6kWOZRDi34DZ47CEEI5ZG+vGHGJ0ruK5ZyWbs98dWsHF6YbT7BcKGrJCHi7jSGZaw28tzgCOzwPTnBqZ6uvk1f0axnLOZDJi2N7ooKOQOpQBQxowjB7N3PxVL4kuyuwvP5RpkF5yWzrgymHR1lpeAi2crU4H9fbjF4CRnmMqLvTnM0TYPhGVZKGdVGCEMLSmaacgV6CXh9e1HVxOjez1GBOp53asv2qjn9qEWaO+yAHjWGEEG2Zo4bAAAXclqF+0TBLNTfgCWSwDdFef1db6iK2fNp9cZPeJI4allF3ZaY60UPmn6+5fTATo64csIbPHedyhg1jIm1v2jtYo8vxWIBmeeH7Wh6PW5IrrR3gFgvll0AdRGij1znaSZ82gMYM2XxO5s9iNbwuC4V1DMuOjVhgE6mIxvPE1dnBjHCqzIqlGsuSGn5UdeOVHVqDpz03PDm7gUgAz1f+BPpc3TOtopLaANoxkFRUt1EAVrcIDFHOUxDJIjYkS8GTHEQZLhDTk8jqolFAG7li69pebLDmZ7/Ix/5Xxz5fjhmfyQ6yHtZChPMPCrACI05bnurGp4ptgfvPw3D61ewJN87+aUnKKkjlqWsJGuQBtRU/l78gpYG0VPSfLEzEUGddSUNHdF1BGN3+ZP1qDjsRuz8tHfd2NXcv2OgJCpWj0aMsEOE40Nvqq327sKysL8dv9GFiLzPU/eMyXs8vBcwsAY9n+6i8Upzu1g+RCMX8Q38nrVXubMl+vJL5hppR6NaXZlafZhH0U9+bGAE="
+    },
+    {
+      "type": "text",
+      "text": "El interés simple se calcula como I = C × i × t.\n\n- Capital: $850.000\n- Tasa mensual: 4% = 0,04\n- Tiempo: 7 meses\n\nInterés: 850.000 × 0,04 × 7 = 850.000 × 0,28 = $238.000\n\nMonto total: 850.000 + 238.000 = $1.088.000\n\nRESPUESTA: 1088000"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 214,
+    "output_tokens_details": {
+      "thinking_tokens": 79
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

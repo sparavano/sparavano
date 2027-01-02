@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidepCHCAxTrbHNNky9RR",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSngsKEAgkGAI4AUIIdGhpbmtpbmcSDO3i9B06Z1IP4AVUBBoMn/9QJ17ImSKRZTl2IjBwbJAaBRMa5yk2aY4K0RqU/mmeOIXujwgOsQHqIoW+hCenAsIJXn6plXjgwLSyUh4quwrpK6RPl8X91qEDzA4yBz1l393+g/oGqThTcrPhLMqTp609PrupAbic58hI2p3BmWeBhS1wFQBpHpqWZMOfiFVwLln9FS/Pk46XuDd9m5HXItDC3E60UTYOlGC7n/WBUdMaqoobXeIbJBZP5Dtbu9unm2Gku3CnLht3RU6Y/sNd4GEgMtIIQQ64tbm2AuP339IVZ84mhvB35Brz0CRpXkywwA1awfMw6VuOj2tlNQ7EVO/t3hZ3RxkWti49sTV5Qh69Y7z76dZUGqnOo4OIATRKsIlG3PM7T97VdNVtgfRDynWmDvet12C1mOqY1PDXktea/9MbWJ8937sfWHz+hUUv2htEQr4c9hwMZH0alCsKM5zCFOyFE1AwZR6X3aB4yB1gTMCXiCCmGMXDGoiJ35gHovyLzXDXgnRx4tDPDz0NLhGOApnmaQ38hb1WEpP7naedRCOyK4ec/flduY1GNoXgnbNaZCf8ftwWfSQ4Uxk5GkfUXoC3Zwnkfl0EchoDe/b+ipsueTS5IpDjuRHFEldcD9QEesgOI1Hh/FRt7X/LnWEA+pdXI+hWQQdo7AuQomdKY3ehFVwk0PJl/V88I4ab5H+PK45CGHplZkBLOJXJhY7L/GHfatWiMvz0t5efIQv/uOfBfSPNK0v8eW1WaG/ap/jeFy6dXrhnKKgGX2ctJPUqzNrrFuwR2sV4dSGLNIapUYGgNXoFxRSbuqrRs30l/AUfAv3n3elI7KX0sc89pXmWXieNazDrnIHn6iB3Exerawk+P6Hq+/iJnCcqj1Py3sxztAgi2DRz98TQ08kuMw7ccONisdPDQFuMdZs5mrO5RaHqsqNo47tGqKXxGZli+aKiFnzeYX2CYvlnpqi+PU7tLocNx+Bx6QX4RPwRFT65gO723KHiF+Rsaoe4YFARWCJiYn7QUgBlnZUXWg881d1kiqNBFvZ3TpTbNFPmufNgZHE5vwqbznzysrzB+SW+xWDqpeK8AZehBYX6QAz8Cf1wjSyHeTt6TgGJJDqpZQCh2sXUAMCcsEtYWVj4ZeSBrTqrJgtnjQn0XSfrgQU8V6lkrpedvkv+6HljufbZDkfEIkzkTr28tz4kxm/SvZjfY9Nuk+F343dkyVedaf2d/ghf4lEGMcAGKTtZB4P7OF3NfKhj+d8ywa/SunzfrKIBAYkbNi3cvPvRLXm1Oomn2vP7Xw/TrzycmZOn+NIiPpeAsnvJwHGovcWYmAB9FvL7fU/Ia9AVTA/ynMlJLV8+XztUNR+YaZU6iEiItFTe2Wn4iGUYfhnmOC3D+em3cT4AZm5GXuh89lTlqHYEYz3Zuj9Hsx+H+FXQKW3eODpGLrTPyfntyWVD38i8us0FdbB4xyD14IgoU3mg6PHwPQHeBRGu0TYmBvBbDsSUn5mB01BJiAEYibzRV/tDml0j5Go8QcCaiM1jRctM/myAoF9LV/6eCZ7MOfzEqAxpFiRTTCy0EBzEVFha/0NRG1KsSfAGJfDeewSYVri6+kqQlRPJ49KLEJCk0+ut4lzNkNkMEuJuUKWPD6lyUMpIqEYtQGTweRKI54bFnmcP8ww0fA+EO697bKwn2XEcyapqbpLq4fku9LOUwEd6A3mkFhbivSGnoNg1cN1a8AZ3rRiTLykIm8CIyQ5CcslFha5JXf8Epo9oB46cs/nLnLfFUsOKTQTYX/6AQtcH1aKu9kOZXLrkWTTSnEikkS+MYRUmP/jGD2im6Oaqr5XrOrq6KE1Yq1Aar9P7syosXWITCH/w3axGIAXtaKSxqX8/qIqbGAE="
+    },
+    {
+      "type": "text",
+      "text": "**Análisis:**\n\n- **Remitente:** El dominio `mi-banco-clientes.example` usa un nombre genérico y el TLD `.example`, reservado para pruebas. No puede verificarse como un banco real, lo que es motivo de cautela.\n- **Contenido:** No pide claves, no incluye enlaces ni adjuntos y no presiona con urgencia ni amenazas. Esto apunta contra un fraude evidente.\n- **Saludo:** \"Estimado cliente\" es genérico, no personalizado.\n- **Acción pedida:** Dirige al usuario a la app oficial (\"Mi Perfil\") en lugar de a un enlace externo, lo que reduce el riesgo. Aun así, pedir actualizar datos por correo es un pretexto común de phishing, y el remitente no permite confirmar su origen.\n\nNo hay señales claras de phishing, pero tampoco puede confirmarse que el mensaje sea legítimo. Lo prudente es no responder ni hacer clic en nada y verificar por un canal oficial (la app o el sitio del banco escrito manualmente).\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 693,
+    "output_tokens_details": {
+      "thinking_tokens": 304
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

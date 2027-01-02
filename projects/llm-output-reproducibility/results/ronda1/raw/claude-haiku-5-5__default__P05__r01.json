@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddL76kaUcShDX9BH9tx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No hubo consentimiento válido. Según el RGPD (art. 4.11 y considerando 32), el consentimiento debe ser libre, específico, informado e inequívoco, y requiere un acto afirmativo. Una casilla preseleccionada no cumple ese requisito, porque la inacción de la usuaria no equivale a a"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 589
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

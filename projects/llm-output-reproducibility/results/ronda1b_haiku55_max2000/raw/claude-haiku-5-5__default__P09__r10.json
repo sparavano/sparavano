@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevXrqXS8yNFaF6dzHa",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSygsKEAgkGAI4AUIIdGhpbmtpbmcSDKhZzQLZH8MsxZgDShoMQTNdz35P1LDiEx5kIjBGzyRGQHbax54uyoxYfTpaM9kiVNnc1cZQ/s2hhAs3xZDsaI2p7GcfIjQrES18mF4q5wqzSripG5yUoE8MAXPlLXw7Dg1GwbQNjPhf0enREo/EDtchrTdfPXDRXWqpyINX4xR7BUuPBoG6JeRKGcBurfWIkxaYdOG4A2WK6F5yV1mzq/OEe/YcYUw8hvjKd31SWWCpgpd57j9LD/lDuuIpMl2OjtfBNCwMQiFddaFuJHBP81ZYYSc/oc6QVdL1VUlXiOMa++zBJAO5P8FqMXa8rbB39L/4+9FMbV76N5xN65lVae9BM+2ilVt1KsTOx1/W+F69W0QLQ7VWYRfkwumTqGqZ5PeHi6KJrFLYA3TPBFOrRVPP7m6Hh4Mm/4Mb5gjD+MQmFL7kJDx4054mO99oOnL7HbacExMWX0YmdWIFLrqfLlNLMA2ql2FaDy9BE1Oa0ybpgRpw3w+dpb8yNkQ6lXxyCc7QW03dBxR9ykl27e/VBZych8QejIRvjghFow46LztqK+riSOXrHKZiIJYaWnD29HB9L7T6q6i4cpWiqRnJXFx3ehz9RJ+/vRz5Iw61w/uDcHIaPD9WCuenNZQrv2/M+KFviP+Hklnf+rEIhTTROTAx8O4X6zlpeqMrsm0NK5fK4FDoZ+yKsuluTiSgJazeyb6Rp+/GE0m66XGXAi4b2ntGlIZS3+qrAHNM9QdvaYuNrzDJ6E+/5L0292SwKivTr2zNALHiVpOzjkXvcwt4ohXfa4moQDsaviCiJ00vxSrlck5Th9k90QsNq1cAxnU/W5rBYdRwMJPOeo0HFc5dPGGoWsNK0qdyt2rRdo2jhdwpXEpm3k9w9bOOIihfN1keuFz+1CLHnjdvvPOAHbzFpAERHRPiGzM9o+sDSchSasiZ/C2tUC+bxHLHaW/n8B7jmKA9iOVdaUmz9+2BkQdEY8KwcnbU/6V1EevpkYx726T2+Gipd2kDIBfEZLWmFhbtyhtS1Ecq/CIfZQDZ88b43+dw63xf/twnBk88RmyBf3VbE6qd2t6s/mjjccjIuVp6Ndzvq01QMu7eXwtv1kOFWf4imuV1soJ0CrxEO/l5PbuFSeYx9vgfbGBx1e88JFTfqvfbTTkPB0jaNwKLnI2AG9FjNQo3DA4fCRW+13eOYYQFzZw8ngLQy3RHPxG/xTR8G43CBYcHEGFhlW07vWt6UbT13XI3G1QxY0pLgzqhzb/empN0oVzTrDiScOvCzn4wKxeb9auD6e/YRh7IeWw//Wh967xcAoiID5ftKo9atdmPks522TDLDkzx9iGgeEEdRWvTpi6TJOWtWOCYmcERS9I87t1FG4R4U3wN4Zut3MZjSRDjlpgJnnqDyTQZbXXmSlyWcnSxYiGfOyPU8YiV/jzTjR4nAqANWHTQKouOnfrTPiHedzuXFXk4zF/35stdUmKQ0PtCxvgod9lwdemHGxt006tbupKUKyCcaIM4/guEQME2H5z0dRV5T3tE6CEGeOi9nmKwL3FyytbOku0SWXH1N0kJs2Uule8GEZxng0hVnrD2ErjZKw5B3BqQLrb95xg3yQkoOnM7Ldw/vIJZ3/OId6Fi4d6dPAvcrdZdAIb7HNccwsObrsN13UChkClUKLDErecC6OkdZ6h7hcR50toLAB4kEeS2l7+6EwAR7baSxOc1vZzPnDZsrotphvrR/dUVVDKRo/cCS+Ps5kQF2DxW2I+MlMVfszHzgOeVjviper3v0fhMS86loCi0u8HmKSaZS/zMa/UTUaM8CW30O541rfgIDOTVC5XjB1dL8pXhZm2OAFbW2MNafNzxkwoaIY8fLQRaxO9fFwqSxMnoRkmgEetPTBZJ373QZ4e32V4jPldJtvup+wesulA4AxDZ30uASdajKMzlWpQzNhV13VknQfiwjZQYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa captura no alcanza para tener por probado lo que dijo el chatbot.\n\nPrimero, una captura es fácil de editar o fabricar, y sin exportación original ni metadatos no se puede verificar su autenticidad. Segundo, sin hash ni cadena de custodia no hay forma de demostrar que el archivo no cambió desde su creación. Tercero, aunque se acepte que la conversación existió, la captura no acredita qué generó exactamente el sistema ni que el contenido corresponda a la fecha y la cuenta alegadas. Cuarto, ante la negativa expresa de la contraparte, quien la presenta debe aportar elementos que la respalden, como un peritaje informático, registros del proveedor, una exportación con metadatos, testigos o un reconocimiento de la otra parte.\n\nCon esos respaldos el análisis podría cambiar, pero tal como se plantea, la prueba es insuficiente.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 663,
+    "output_tokens_details": {
+      "thinking_tokens": 331
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

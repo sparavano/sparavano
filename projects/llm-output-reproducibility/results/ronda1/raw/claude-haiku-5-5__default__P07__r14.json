@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddPAWiXYDG8BBiSHLdG",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "Priorizo la **(A)**, una política interna de uso.\n\nEn un estudio chico, el riesgo más probable es que alguien pegue datos de clientes en una herramienta gratu"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 640
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidewNdVGEo3WSoWrciv8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQShQkKEAgkGAI4AUIIdGhpbmtpbmcSDF+ljNkXeNEfaFHSThoMGMdRo30siL9ZciXhIjAQSRSZBsoQ1CvnXhfsc08WUdoOlfwBPWVMpAhHyB591bYx25wdJEftLCFEUQaWt9cqoghcaawvYWwq3UTdJn+2B4MU7mDw+jh4VYiqp3QSz3sjqD7713ZpMKPL+07e2aVGxNsc/OJ54IbmSO1tvp/X6YMBLr6Y19UPI6d8pMElexj6U+scThQfGlwPidS6xNwbGDM60I9H3AEdo/Oj7A9ECE02ltmd+jeg+Z29hTDsdWlGS3YasDNoE4dquyLUfLVnUWqU/AauH7a16njM4GoyY4YjLr6o0jkN37wtD4zEL9kLky7gORzcMdf20cN33uJOHAq+Dvi6tnHLSadTnX4fDLlUK0xkYzO1LoRsFz9RsdpT12xi+KXdh4cUYTORTG4wIQXEbK2S2RQiB/3pzovQTt17RsXBFaGYucwfh4p2w9vNAABsKKHP7h8S2MzbOdirSTEhr+DNMBOeoqpx1eTykCZCBrTUr4p1wjoKdwLdwBNY3G+vH5+N8UkUzgjKB65rg/CNnNM5jsfSarEYGNq2KW75NOsYPOvi6YcBdd5OX3anoOBm+1xCwBT4CBC7K+PgGNQB3yJkLAkkxjR+nMD/7IVrcBY7pbO6nxcumNveyhezjf89AmPR68nnEFsVTUFhhDW30gMLc6eCefY1tQ+cNE6mqP3RxHzQTp4OhjSOa/dmj0G8JQZ2McvTuYmk61vW8Nk9ns7Po31lRcGwzAUNuQm4G/RavL0B4emaguVE3YoFBVctDi4Wp2vtxaZKUfEBwmCs0nBrIn+n+0L1nLMyFUcvPCnomR4ALK0ViYcdMIlkvR1dIWU/hNOF0V+iqDbCyDQGL6mpkx24ZTMNU44jCCOYni6/DcIauPxDsqIXvJQdbWcLt2IT7bVhjfRszewEhVTRTQNi3s4m/LgypHQusD9h9N1HmaQnhqo3KufJ5AW9/GtypqS4PXwwRsr0R7d4Z/tcjwBC/K0n3Qpg86pjPT5Q5SoCjku63qlFrLozbGSA3MGTM5UWYjQcVwqJimM3jkuZx7GxmaijHAD0tPvyxJ9mRYBjbv/6qcBnPGm61pH4UO6Jq66EMmGB2h8qSd1o5/u0YsUjVwcAq/ZAsptQePr55nuBCLlvvOwhIpeQDXwiSfu0pTVOPwGThThnQnGfEw9OoCT05nq2SXYPbpoq1BjE2mNn/WzqwsAt/QbqF0rUcCQ4+KW5dp4NRf71w51qQkGpb6XgEKCmEA3kG2WWJ0/IO80MdE7fXEXAhz3yXKVlD+90yjgORHb2levEDSRp+ie4Tg8xj9aoZOZVwuPST+zFvSG/iuBKtPtBzFSwBLT222NJiBAvwhLlFkbjMz7CONF/wPVeTDPlQm1/K3oi0SpkGmn9VX4alOqKQrOFq69AmhE9l0fVs70XZgP46WD/hrf4Mqn8a0eBGovyaldfCwcx4I9oK68Bkck7QgAiglMPludatmiQy3s3O8m+u7Qk43HN3xgB"
+    },
+    {
+      "type": "text",
+      "text": "**Razonamiento:** Primero hay que avisar a seguridad y registrar el incidente (A). Sin eso no se puede contener la fuga, saber qué datos salieron ni documentar lo ocurrido, y todo lo demás depende de esa información. Después corresponde evaluar la notificación a los clientes (C). Es urgente porque puede tener plazos legales y exige decidir con base en el alcance real del incidente, que se establece en la etapa de investigación. Por último, la capacitación de todo el personal (B) es importante para prevenir casos futuros, pero no responde a una exposición que ya ocurrió, así que es la menos urgente.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 428,
+    "output_tokens_details": {
+      "thinking_tokens": 194
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

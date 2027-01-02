@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddS4pzcVGnoM6bfdW6J",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStQgKEAgkGAI4AUIIdGhpbmtpbmcSDPfnkXq8wFuhlpwKzRoMP8ah2Wot1wqpOGNhIjDXDOQnjNNgsgGoDx1MdZ8tYOBZEz7iUMdRPkP3TlL9fCsWWqmgu2CtHaXPbZYewygq0geRCl5sffkLBNTIf6J9BlBg3g035q+L1VhXq4NtB+vvmXJ7epY/Vs68E3AlgwkOWeUP7jp3fmFfrBn6GzxiQpZDgLK8yG81UdbPB9PU5I17Lt+OxGvs2OO5x/Kc9zYDaDpcs9NZaFmDHd+hg/Gku+JyLrYFEVzR+xAPkBR8Zgv6QV0khmFB8QnSuXaYRxUvqCEgo9cmoIt3oYdQ8cCExfp/t963foCE2g6uSSs+EX7dHfbqtWAMr3uC8+281NfFAgDxWcfKMnLe4AWcDV3hcgcpipjTnqZKr2/Sh/8GagMYU0NdbYK/eFMxKb0eqgAt6fi2sJzZG3uW31ODuyqiPwJsWHtAT1S+StHZWO96oUm4b07EtaToWPLZQPvMGk/59ATnJF+Z06sTu71ttUOvSheUPFEqmESwCwi0bI7k7HiMEj5+OQQqUhjHkTGdi/tcuWzQEgcvFod7AVh0lt6lVXZbVybUob2MidRnl7CIjP1js9bNV+diXlhIw7Cs0g7vCTzBj604spIDvDsOGbWr0BCgpnNqZwbwZvzQsvZzOHJcia2oOMrk092jBJz31CIBT9TtzWSnQ0WeVueAWqh5BdCvDwTqbohcB5a78COsQPFiKYkWjx8XrgTB65mcYxWLmE0lKiAYUAQsJbmzM/m4o6X1g4GMyoePzJF/9cyZqwtbkkyr0uDJ2gCHQ4ieUPge1z3iT0TXBb46GFzlQE++YSJ1KQsZ3LGrqzkT6JxbztcRr0+yrfJgTpozNgydCfAD2I/L10oaPqAtP/+/kzYn9duehQKY8eAWAA2f5pguHNLctTbh3fGMiGJ3BjOh2yb4gGCuatE4oyY0Xn8fFODsxqS1R31sHP1L7+euCfswvx84iEmYv7nFhtuoVkag2+sudtpqdwnJr8Oiejje4WNeqDEh+pLw/g82VtfO1OEmSELq6n0KXo+7uREGVPaH2efitUFGQmUin39KALSBek1mVwZv9fHREfYA/Z0Gc6s8bTdlMWUxqJn2Ge2vXXUHMNkVpmL53/kOb/MM8LRDCE73j2cA/mYlyf0h4gbHRZqbNJxCWNpxgi9WFPv6E5Z76Qy0/gvKRRkylB7tmpPY/m6M7YEDiQalMWlEwub+XZWS818Dz0IS61Wid6fTpJR7v79hl3kaBVJVz+gGGITdUnQ6x2kLszUVow3WSHBN2y959yR300zIc8UUz7j+BPtXFYNHfwbQHo1V7iOlszb07jl7/z6ZzZjptazWoP0ErFcWLNhg0ED971WqUpF1cfSBBKVmJCVBEZFPoUupVMaioQv1/Rkq1aQYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "**Orden: A-C-B**\n\n**A (más urgente):** Avisar a seguridad y registrar el incidente es el primer paso. Permite contener la exposición, por ejemplo revocando accesos o pidiendo al proveedor del chatbot que elimine los datos, y deja documentado lo ocurrido para todo lo que sigue.\n\n**C (intermedia):** Evaluar la notificación a clientes depende de lo que determine el análisis de A, como qué datos se expusieron y si son sensibles. Muchas normativas de protección de datos fijan plazos cortos desde que se detecta la fuga, así que conviene iniciarla pronto.\n\n**B (menos urgente):** Capacitar al personal es clave para prevenir casos futuros, pero no resuelve el incidente actual, así que puede planificarse después de contener el daño.\n\nRESPUESTA: A-C-B"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 453,
+    "output_tokens_details": {
+      "thinking_tokens": 156
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011CiddXVhrTLQGe1xG6B1XK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDFXSN4b7xmY1Gm8P7hoMhBe5EZ1FOWgHZiQDIjAid3J1Fjc7lwJBDlV4hadfIGDDp19X5/VzywQ2GRGTUz63iSURdXSaITZoXkUvdX4qgwjOSOc+q+XBf6C0d0rf93Rx5okgnox9jo+RanZ/9V/BdkBS1T+twnxez15ZMKB/lNc0LTey9+6ZClXxYaPe2l89siyIXZb95K/EUhFuM0+1/qwqz9xnZaGlqvrXW8D8fxv0K2OmaQkb/cysax24P83F7zyPDAZyY8pwV0vITBSSWhR3B9ianLcQNKxNPfcpzV+f94OpHhWs0r+nl/eonQE9Va/dzbI11DmcX9GYX4MbctRX9imNHU4e6LPcZAwEz4ZvClTIAdZgrcVOu+UvabX3zWxD9Bf8XmAAD3P0w2XN79GWs0i54BNN0RH+l26ygXn22J8lS7rq9hFt8VT2fed1FbOW/kmIxJZ/KCc/OuKezKdXOlokrim9Sy9a9HXx/1V9NAxVaE23hNtqpO2aizAEImEZJii5jIKBXRE3y0mcb7IJmD52TcKjmo0FrEl21bjtlXl3NQhAVwRVUFM1rKrVeJrKnTcocmsjnX6mrCsyovKzui+ci5uYZtLs0f0X+ncpKi8Z4jA/foIoTc38DKLFYIIUkhZgSQqmlx7ANKKae6+b3LAA14hxwrKwIOialEe9BQa3QpW+SEEtuSVqJHg//vPnrtJTNEeu6Zgs9Nlzbqms8RGR193U6l6xJiajSK3IQ+djCN1DI0MoHaQMO8/M6rdsIERoSC9syNERq854pOB/GY3a8v/dMppxqM09ydX3q8O9rtIQ33Ch5cPVTfeVk+ExUpMT0pW/m5q/Xvw6vL5VPhcI9zpoJ4QcXhCuzjhzzTcf6i0IX9UAIO5T0DAck/Wt9AAa1f9ozUHqMRXjVsft2iGV+hQhYLHEJoT2uJa2s0U3xyOeDpoLiPuQOeP2JAoOjXQTbLC8ZklMlo+fCGubHefKOsYZCX4Yh1DH4thchbzHush7IoEqLoz4XOxW1JI3A7Ag7H+QP+g4cxat4etrokg5ZJBY1vyJudO5hmz7BDY5+ai2fTtR1sCvYO5JudjatL8QpaxVXBRDslFAJ4Qps3rlVXtS9KC5DrHyY0ERWkY6wP5Lu1DDzNB86yuXI+q3s8vsm4jaLSENGs/C9/qKGL80GChC6pi3GfA6hD3/gPFMwsATKDm/DTTE52Ra/7IIxWB49Zmqgk+PbputM7KzHCcWETu17rhCA+65AoNp11ey4i0Sx6UN0X3gQhaHha3UvN1kV4oZ948iLg0e9MCETHH7zqTgtQEew4L23wFOgG28/Jaa9qeqNY2YaE2LqAX6jPX9PbhSJxPtqmQTm5SqyCTqW9khn1KH93DO0tPRxJjxo1orPeVQDMHOeg0sc4Cv64SbflPSh0mI7DbZ22DXJ/ogF6AEzXunT6Y0JZSjxRXJUvItksBY3HZnHWym8+btGAE="
+    },
+    {
+      "type": "text",
+      "text": "**Señales tranquilizadoras:** no trae enlaces ni adjuntos, no pide claves ni datos por correo, no presiona con urgencia o amenazas y remite a la app, un canal que usted controla.\n\n**Señales de cautela:** el dominio \"mi-banco-clientes\" podría no pertenecer al banco, el saludo es genérico y la \"actualización normativa\" no se especifica. Con solo esta información no puedo confirmar quién lo envió; faltan el dominio oficial y las cabeceras de autenticación (SPF, DKIM, DMARC).\n\n**Recomendación:** el riesgo del contenido es bajo. No responda; si quiere revisar sus datos, abra la app como siempre y confirme el aviso por los canales oficiales.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 487,
+    "output_tokens_details": {
+      "thinking_tokens": 213
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

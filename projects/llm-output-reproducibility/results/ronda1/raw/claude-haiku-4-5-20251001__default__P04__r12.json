@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddsLcDLDBRypr2zjUu6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Este correo presenta características de legitimidad: proviene de un dominio bancario, usa un asunto genérico sobre actualización normativa, y contiene advertencias de seguridad (no pide claves, no incluye enlaces ni adjuntos). Estas prácticas son consistentes con comunicaciones auténticas de instituciones financieras.\n\nSin embargo, hay un riesgo potencial: el dominio \"mi-banco-clientes.example\" podría ser falsificado, ya que los atacantes frecuentemente imitan direcciones bancarias reales. La ausencia de enlaces podría ser intencional para evitar detección automática.\n\nLa recomendación es acceder directamente a la app bancaria sin hacer clic en nada del correo, verificando cambios pendientes desde el dispositivo.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 194,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

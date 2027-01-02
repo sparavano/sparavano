@@ -1,0 +1,30 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "id": "msg_011CiddyV4syjNCjzfUm63CX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "No. Una captura de pantalla sin respaldo técnico es insuficiente como prueba única en un juicio civil. Es fácilmente manipulable y editable sin dejar rastro. La otra parte, al negar categóricamente su existencia, crea una controversia probatoria que no se resuelve con una imagen sin verificación.\n\nPara que fuera válida, se necesitaría: exportación del sistema, certificado de autenticidad, hash criptográfico, metadata íntegra, o testimonio pericial que corrobore su autenticidad técnica. Una captura aislada no supera el estándar de prueba requerido en materia civil donde debe acreditarse con claridad razonable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 178,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

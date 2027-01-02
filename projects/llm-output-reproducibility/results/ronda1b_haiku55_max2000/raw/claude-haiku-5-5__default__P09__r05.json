@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CidevEoujvpLKcbWwy6Fj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQSvAoKEAgkGAI4AUIIdGhpbmtpbmcSDG29tl9FGMTr2uZNrxoMPfOlMq/DjWXrKMPiIjCAFxOA3IhOMhhpQC4rlfJUmqflwB+jr843pRPkGyycqOc+a4f43MAAM2T1th///Xwq2QkfcaGnb+XJq22y3wRGKhdSj0MBOjWeEI6IqgCMnkX9QuVPCYgj9PIy6DVClU1aaH8ugueN+2mWkn0bFFZYTm96VAwEOZfbPOq0repODQAQi1Od/PRon86klJ3bQg6JIC3ioQ+q81ar+75l2eKA0hxKCy8EzhRO27P4+HBXSMGQVPoTK2G7BDfupdE++QqIev4dYD0K9s3aj7vhBnBuDAJrRMzEZNgNEb28N0qlfgy93Jz1Tlpe1w9vG6eal4gsGiVaDyd9bJtQcqlojWJknEN3stS8FniKLt7igx6F6hbjBcsUIA1khZoL8ZOE6gSi0UHVlpJDhagWyhg+ngahU7qPQQo+Z9/PLKQElGAsIc4eFKIKPmQTCbSdKE5jiIey5i2pyL7otVcW2AwBv3TXln+DSxt+MVxl/T9BhsveV77AoOjhL2uf5/gL1xwRNO/epaPFdQHxJoBsfUSSnoMjLvWmVwOKLF+fJCyHhvYmaykV2Lxe0KlLu1CCaKtqFhjxznO2rXqc6xJWSXsTHdMUWzKAtBSLw+SVYWH0/J7XlEwL3g6IAZGWImOt6KDbpWq0Bv9Hil0yD4ZgAHED4F8Gipo/016tX8Ayz/i1Xq2ZO7kd/63R1E952zB6mkMhNurTQc/Hlwxt7iTEoJdR4iuIgug2r6x6MgJSFNdMLogW90cYv1FMAlO8e7j0e2R8WIBK0nlSYHft+tlkLyxzV72QNiMue9oSka9nz3Z2LO6s274N6c4eFWF315bBnjNTVr82tIOnyx64APe0aAGUJoHqNnSwkH0IqoNvXAPg5k5eGuxr/nkNF8nwLgGY3ZLIesS3hgZf5xCHjOEQMBLJUiT+HaMoJJtvGKuxhDQmc7eV+e3vsmu0z4ZN7kvBM3c8fZhjnzQvGmzbPS9VinKsM8bxFoLuO/0cnoxEENo2AcaA7WxmcaHEEG/MZYmKm1OkKmTrsMrj3r0khm0n7vx1AFEVuH1+IOhb/GomI6He5FOtbotcil8mGXT5MptL+E7BR63mf/WP6t+GOuLz3Kwnh+OhZUPeIY49fk+nf+5927ZvmI/UXqqhtyumnwy8ZkrnPxDVynZe2gof3VAvHZz82w+IAQQMAP9vb2guYgrB+H4K3O3JeqFQ5ci542L3wB0hbQOuozaFY7UAscjB8hWqoVK3dTRla1ei0wLrK/iBGogkpMAENctlBWUUhmWWeJOziv7Fw/uuK9deyKyTLh99URq02vCDQDy/OpWrhUfDomMAtz4STZmzzIgDxOEnSS0MQ0w1gE4adc8UzaCVCFCavxxl0xOszF+6xAVtIfUI4Nj+RaWFwbt1BYqVHjEZkFtD6b+z+YxQAR/1B1JKbfW72JLUvdvloJnBk9hXAvauq7dDYTdAB0JlS+JOMWHolGWWGVcyATIdAK3OEQBwNNsY0NQR1O560AAZar3OrGZZK+899L+W35VY5YkwQ2+qO6YqRoiiT15Krf2eBQOeM3mAsvjGX5Olx5K23agiOyJw/MfSmHqKk7TeY6XUpD7BAKuoWNGGUBjIdMmttA+3LEbIlJcNznrIANHXgdDE9PFX3zNtXT7O7UTs15TkjtCbcectiNwvt1cBm80eK0oHXnwgJ2uNrIeG6tgNILRRMDEFE0BO3PzeSjFvPelkSG1hYBgB"
+    },
+    {
+      "type": "text",
+      "text": "No alcanza por sí sola. Una captura de pantalla es fácil de editar o fabricar, no acredita su origen ni su fecha, y no muestra el contexto completo de la conversación. Como la contraparte niega que exista, quien la presenta debe probar su autenticidad e integridad. Para eso no basta la imagen: hace falta otro respaldo, como una constatación notarial del contenido en un dispositivo o sitio web, una pericia informática que analice metadatos o registros, o un requerimiento a la empresa proveedora del servicio para que informe sobre esa sesión. Sin nada de eso, el juez difícilmente la tendrá por demostrada, y lo que dijo el chatbot quedaría sin prueba suficiente.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 518,
+    "output_tokens_details": {
+      "thinking_tokens": 255
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

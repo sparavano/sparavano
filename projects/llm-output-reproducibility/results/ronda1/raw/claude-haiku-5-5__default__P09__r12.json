@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011CiddR54c5wHzTQC59vxK8",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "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"
+    },
+    {
+      "type": "text",
+      "text": "No, por sí sola esa capt"
+    }
+  ],
+  "container": null,
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 690
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

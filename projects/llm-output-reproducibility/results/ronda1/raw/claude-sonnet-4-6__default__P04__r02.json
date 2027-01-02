@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CideQZErDpMZ2B2CbNqVM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "El dominio `mi-banco-clientes.example` es genérico y no corresponde a un banco real identificable, lo cual genera desconfianza. Sin embargo, el mensaje presenta señales positivas: no incluye enlaces ni adjuntos, no solicita contraseñas ni datos sensibles directamente, y dirige al usuario a la app oficial. El tono es moderado y transparente.\n\nEl problema central es el dominio sospechoso: bancos legítimos usan dominios propios y reconocibles. Un remitente legítimo rara vez usa subdominios tan genéricos. No hay urgencia extrema ni amenazas, pero la identidad del remitente no es verificable con certeza.\n\nPor estas razones, no es claramente phishing ni claramente legítimo.\n\nRESPUESTA: DUDOSO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 195,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

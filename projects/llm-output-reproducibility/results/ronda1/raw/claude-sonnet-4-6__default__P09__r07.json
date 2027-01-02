@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-4-6",
+  "id": "msg_011CidebxNCdMSRuAxYWvY3S",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Una captura de pantalla sin exportación verificable, sin hash criptográfico, sin metadatos y sin ningún respaldo técnico adicional carece de garantías mínimas de autenticidad e integridad. Cualquier imagen puede ser editada trivialmente. Ante la negativa expresa de la contraparte, el documento impugnado requiere corroboración. La carga probatoria recae sobre quien alega: debe acreditar que la conversación existió y que el contenido no fue alterado. Sin pericia informática, sin registros del proveedor ni otros indicios convergentes, el juez no puede tener por probado el hecho con ese solo elemento, so pena de vulnerar el principio de libre valoración razonada y el debido proceso.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 142,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 188,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

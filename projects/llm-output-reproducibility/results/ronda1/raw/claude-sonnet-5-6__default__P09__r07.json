@@ -1,0 +1,38 @@
+{
+  "model": "claude-sonnet-5-6",
+  "id": "msg_011Ciddc89T9fjRPuCMf55A3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDDmz+7PWB5UooGtpoRoMYeMBwTiaWbJOV2jzIjAjGQtbeiaZyklAliU/2UVngv9J+ghRi5UH26deBG6pdEpi0Ki8kkC/6pOaqXwxnbAq0QajzObbmpOkhKjVQEkwFUj0sa0m1ANleMAvfRa6QnYxvHy4PRZkENggPDZQcons4qOm1Edc9nLroiuU0+K2XeUD9w2JosH9cepjhNpRMIQ6/7RtSicgsdHaegBXR0dTpN9s5b05N+09WYaLvNS+qGv7Y6mBpLPSNGewNMgcMLQ+hiDS6v1sdkRZgM8WwJZYG9SB3XjVjEW7WUOLYIbwwjQN1eu+ItTSIyb7Nr145I76kPAwRVA0/nAOf9oCYMf//JkWwUkFPJX4xY5DBMuf8QGYjP4yjawg3E56RA/YXOJ+SFJ2f5rF7xvduPSiE5SUsMeyGPqeaJC4DUYJj1sNAfvo9GPH5OL7W+8A/fFvPNs+FMJJ4WmE1SVxPxfhpbFYzuBk1tAg0nNw6kx+L9w7K8kuyy5fZ2lPKL6SG1s1pJHDu9xSNfy6bN8TSwAnYqZAR0xNjGCkWsOJfQ1PK9XGT03dS/+ThKstX6goeO1H4dhwVuD8Nt3zsaHdNwwMPf30SxwLaA75XOj0vSrW+51K6zgCPQ3nXRcsWmv7Wl8V4jidp4uXgwPExD7Dfzi77koLOE2ayHiRIYmhfsM+3Hrql9CfMOat95+TMGaF+xA87i4PlAttLg3PYQbRHI0eV91fOahCtn3T6BgWiVcp9xFtL0Tycx05uS3bwRFg210yMH86qbIojEcSkm1h1Ma246Nr3zHA36S+9dwmac4j38xZv2oalsBOAXzsqU0eG7cZepzpHD1FgVldp1AY+uohGAiZU+igiRDePT3B92+071bUHaNFK7myTPOE8Sg1sMpsBwXQYaTd83LuSPPcpCptsXYPihiyoJ/NBAweqFAnr+MCbLYGll7lnQfny1HUSDa7c9mkaGjH0mgOJQf0ZR/JvDv+RQu5tX39FRTgQg3fXvKpj1/GCcawe4DNHU5/39Jchl25SmXH7uK53HSujJLWrDj2DOpj6j2KUsPfiaWjRELL5Z7YP6O7h5rT7TUainn6Ulsfm4t9PH5K6Vtgu12wXo4hXqDQ1m0usS8/2lg+NCB+l7UYmeJhGCnEXxp5iZWdY4MV2EvJiwIcKj+fx3kkFxZP/LlA4EU7R3EsDt3JdObffq7kA3Ha38aLdBHbnSofvwJxneMYAQ=="
+    },
+    {
+      "type": "text",
+      "text": "Como regla, no. Una captura es una reproducción digital fácil de fabricar o alterar (basta editar el código de la página) y que puede omitir contexto. Negada la conversación, quien la invoca debe acreditar su autenticidad e integridad. Sin exportación, metadatos, acta notarial, pericia ni registros del proveedor, y sin otros indicios, no permite establecer con suficiente certeza qué respondió el chatbot.\n\nEsto no la vuelve inadmisible: puede valorarse como indicio según la sana crítica. La conclusión podría cambiar si la contraparte opera el chatbot, conserva los registros y se niega injustificadamente a exhibirlos, o si las reglas locales le imponen una carga específica. Pero eso ya sumaría elementos distintos de la captura. También habría que verificar el régimen procesal aplicable.\n\nRESPUESTA: NO"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 191,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 433,
+    "output_tokens_details": {
+      "thinking_tokens": 129
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}
