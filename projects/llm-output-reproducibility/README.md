@@ -1,6 +1,8 @@
 # ¿Se puede reproducir lo que dijo un chatbot?
 
 Segundo ejercicio de la serie **evidencia digital e inteligencia artificial**.
+
+Artículo completo: [Le hice la misma pregunta veinte veces](https://santiagoparavano.substack.com/p/le-hice-la-misma-pregunta-veinte)
 El primero fue [chatbot-evidence-preservation](../chatbot-evidence-preservation/README.md): cómo preservar una conversación con una IA.
 
 ## La pregunta
